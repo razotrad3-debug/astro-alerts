@@ -1,13 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1964808462208205043",
-      "2121452667457384799",
-      "2121453145780056144",
-      "1965359645369008452",
-      "1966302080236450203",
-      "1966614042497478899",
-      "1967025520266408177",
       "1969717906255863910",
       "1972534321664979269",
       "1972778512462623026",
@@ -200,16 +193,16 @@
       "2128209346509328749",
       "2128209859955085519",
       "2128236348331233432",
-      "2128236836598477173"
+      "2128236836598477173",
+      "1959679695366275143",
+      "1959683892614766599",
+      "1959788212345610671",
+      "1960264456904249647",
+      "1960358009093448016",
+      "1960712018119549333",
+      "1960736163515523337"
     ],
     "empreintes": [
-      "img:GzhmUnzbkAUA2pL",
-      "img:GzteZjYa8AA2ifY",
-      "img:GzwpUT6a0AAGioq",
-      "img:Gz0YutpbIAA4CiZ",
-      "img:Gz4Y4VybsAAzRpE",
-      "img:HXCts7gawAAP2sn",
-      "img:G0CthWxacAA3xqW",
       "img:G0FanUya0AAs-g9",
       "img:G0RiiJJaoAAd0aK",
       "img:HXDp0QUbsAAfjXu",
@@ -402,7 +395,14 @@
       "img:HYjnJGObYAAnkm5",
       "img:HYjrZ98bUAEoub3",
       "img:HYkC7i5aAAAixrV",
-      "img:HYkD-bebMAABxUm"
+      "img:HYkD-bebMAABxUm",
+      "img:GzIpJOQbQAAR8gf",
+      "txt:58f78e6538924ae7",
+      "img:GzKQgyWbIAAoSYj",
+      "img:GzRAu6_bYAAW6IP",
+      "img:GzSVT-5bEAAxTHS",
+      "img:GzXW9Uaa4AIfTnd",
+      "img:GzXbuB8acAAV3k1"
     ],
     "trades": [
       {
