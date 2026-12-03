@@ -1,11 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2121717438442246243",
-      "2121718152421863862",
-      "2121753039551996182",
-      "2121795320757510651",
-      "2121926494649999526",
       "2122063666266964155",
       "tg-10036",
       "tg-10037",
@@ -200,14 +195,14 @@
       "1979869966473281876",
       "1980121781399941276",
       "1980758367372292607",
-      "1981616754443919742"
+      "1981616754443919742",
+      "1982055032557297919",
+      "1982385715548967026",
+      "1982729934260080942",
+      "1983145536158142760",
+      "1983637724684022092"
     ],
     "empreintes": [
-      "img:G4f712pagAAgNet",
-      "img:G46NT4fbQAMUbXW",
-      "img:G48T5-Yb0AAk8o7",
-      "img:G5OCkCwbwAAAAi4",
-      "img:G5WEhFYboAAbtSt",
       "img:G5bhi_YbcAAn7dm",
       "img:G5tn8JoawAAuiNU",
       "txt:d4458e142d740da0",
@@ -402,7 +397,12 @@
       "img:G3nm9C5XwAAMiz_",
       "txt:09aa65d8bce71b73",
       "img:G30MaYdW4AI2yRj",
-      "img:G4AdXoKWYAAeXIx"
+      "img:G4AdXoKWYAAeXIx",
+      "img:G4Gjz4iWoAAjiQe",
+      "img:G4LXwXjWUAAqMIh",
+      "img:G4QJzG_XMAAbi6W",
+      "img:G4WKLkwasAAlqjT",
+      "img:G4dIzx7bMAAWsxn"
     ],
     "trades": [
       {
