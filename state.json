@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2124420657857401104",
       "2124456965414047789",
       "2124588711769956794",
       "2124658364580077894",
@@ -200,10 +199,10 @@
       "2128438458637324771",
       "tg-10072",
       "2128469052800790610",
-      "2128488040314319240"
+      "2128488040314319240",
+      "2128493074523505005"
     ],
     "empreintes": [
-      "img:HXjG7NUa4AAKWKq",
       "txt:15403676ecf42f8d",
       "img:HXmm4HJbYAArdx3",
       "img:HXnRhP4aMAAQHNo",
@@ -402,7 +401,8 @@
       "img:HYm7VbBagAAv7J9",
       "txt:4aeb2b7faf652f6a",
       "img:HYnVJHxbIAAmFI1",
-      "img:HYnnnDhbYAAiJ_l"
+      "img:HYnnnDhbYAAiJ_l",
+      "img:HYns29sbQAAWo7g"
     ],
     "trades": [
       {
@@ -746,11 +746,18 @@
         "instant": 1796301541.0,
         "message_id": 504,
         "tweet_id": "2128469052800790610"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": 52000.0,
+        "instant": 1796307269.0,
+        "message_id": 506,
+        "tweet_id": "2128493074523505005"
       }
     ],
-    "essais": {
-      "2128493074523505005": 1
-    }
+    "essais": {}
   },
   "_horodatages": {
     "apify": 1793241882.9528658,
