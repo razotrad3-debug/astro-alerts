@@ -12,25 +12,32 @@ import * as L from "./lib.js";
 const { h, px, qt, pct, baseDe, symboleDe, bouton, g } = L;
 // Tous les montants affichés en USDT.
 const usd = (x, signe = false) => L.usd(x, signe).replace(" $", " USDT");
+function avecVersion(url, init = {}) {
+  return new Request(url, { ...init, headers: { ...(init.headers || {}), "x-version": VERSION } });
+}
+
+// Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
+// encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
+const VERSION = "2026-12-10.4";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
-    const stub = env.COPIEUR.get(env.COPIEUR.idFromName("copieur-2"));
+    const stub = env.COPIEUR.get(env.COPIEUR.idFromName("copieur-3"));
     if (req.method === "POST" && url.pathname === "/telegram") {
       if (req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.COPY_SECRET) return new Response("non", { status: 403 });
-      return stub.fetch(new Request("https://do/telegram", { method: "POST", body: await req.text() }));
+      return stub.fetch(avecVersion("https://do/telegram", { method: "POST", body: await req.text() }));
     }
     if (req.method === "POST" && url.pathname === "/signal") {
       if (req.headers.get("Authorization") !== "Bearer " + env.COPY_SECRET) return new Response("non", { status: 403 });
-      return stub.fetch(new Request("https://do/signal", { method: "POST", body: await req.text() }));
+      return stub.fetch(avecVersion("https://do/signal", { method: "POST", body: await req.text() }));
     }
-    if (url.pathname === "/sante") return stub.fetch(new Request("https://do/sante"));
+    if (url.pathname === "/sante") return stub.fetch(avecVersion("https://do/sante"));
     if (url.pathname === "/adopter" && url.searchParams.get("cle") === env.COPY_SECRET)
-      return stub.fetch(new Request("https://do/adopter", { method: "POST", body: JSON.stringify(Object.fromEntries(url.searchParams)) }));
+      return stub.fetch(avecVersion("https://do/adopter", { method: "POST", body: JSON.stringify(Object.fromEntries(url.searchParams)) }));
     if (url.pathname === "/nettoyer" && url.searchParams.get("cle") === env.COPY_SECRET)
-      return stub.fetch(new Request("https://do/nettoyer", { method: "POST" }));
+      return stub.fetch(avecVersion("https://do/nettoyer", { method: "POST" }));
     if (url.pathname === "/installer" && url.searchParams.get("cle") === env.COPY_SECRET) {
       // Branche le webhook Telegram sur ce Worker.
       const r = await fetch("https://api.telegram.org/bot" + env.TELEGRAM_BOT_TOKEN + "/setWebhook", {
@@ -41,7 +48,7 @@ export default {
       // Installe aussi le groupe tout de suite (sujets + messages d'accueil).
       const chat = url.searchParams.get("chat");
       let groupe = null;
-      if (chat) groupe = await (await stub.fetch(new Request("https://do/installer", { method: "POST", body: chat }))).text();
+      if (chat) groupe = await (await stub.fetch(avecVersion("https://do/installer", { method: "POST", body: chat }))).text();
       return Response.json({ webhook, groupe });
     }
     return new Response("Astro Copy Trading");
@@ -176,6 +183,8 @@ export class Copieur extends DurableObject {
   id() { this.e.compteur += 1; return String(this.e.compteur); }
 
   async fetch(req) {
+    const v = req.headers.get("x-version");
+    if (v && v !== VERSION) { this.ctx.abort("nouvelle version"); }
     await this.charger();
     const url = new URL(req.url);
     try {
@@ -207,7 +216,7 @@ export class Copieur extends DurableObject {
       else if (url.pathname === "/sante") {
         let solde = null, err = null;
         try { solde = await this.bx.solde(); } catch (e) { err = e.message; }
-        return Response.json({ ok: true, code: "v-sources", groupe: !!this.e.chat, sujets: Object.keys(this.e.sujets),
+        return Response.json({ ok: true, code: VERSION, groupe: !!this.e.chat, sujets: Object.keys(this.e.sujets),
                                bitunix: err ? "ERREUR : " + err : "ok", solde, simulation: this.cfg.simulation,
                                offres: Object.values(this.e.offres).filter(o => ACTIVES.includes(o.etape)).length,
                                positions: Object.keys(this.e.cartes).length });
@@ -291,7 +300,7 @@ export class Copieur extends DurableObject {
   effacer(...mids) { return Promise.all(mids.filter(Boolean).map(m => this.tg("deleteMessage", { chat_id: this.e.chat, message_id: m }))); }
   async demander(sujet, question, saisie) {
     const mid = await this.envoyer(sujet, question, { saisie: true });
-    if (mid) this.e.saisies[String(mid)] = saisie;
+    if (mid) this.e.saisies[String(mid)] = { ...saisie, cree: Date.now() };
   }
 
   // ── installation ──
@@ -785,7 +794,16 @@ export class Copieur extends DurableObject {
       else await this.envoyer("astro", "Aucun trade d'Astro reçu pour l'instant : /test marchera dès le prochain.");
       return this.effacer(m.message_id);
     }
-    const rep = m.reply_to_message?.message_id;
+    // La réponse peut arriver sans « Répondre » : on prend alors la dernière question
+    // en attente dans ce sujet (moins de 15 min).
+    let rep = m.reply_to_message?.message_id;
+    if (!rep || !this.e.saisies[String(rep)]) {
+      const fil = m.message_thread_id;
+      const enAttente = Object.entries(this.e.saisies)
+        .filter(([, x]) => Date.now() - (x.cree || 0) < 15 * 60e3 && (!fil || this.e.sujets[x.sujet || "trades"] === fil))
+        .sort((a, b) => (b[1].cree || 0) - (a[1].cree || 0));
+      rep = enAttente.length ? Number(enAttente[0][0]) : null;
+    }
     const saisie = rep ? this.e.saisies[String(rep)] : null;
     if (!saisie) return;
     delete this.e.saisies[String(rep)];
