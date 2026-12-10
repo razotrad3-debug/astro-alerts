@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.16";
+const VERSION = "2026-12-10.17";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -708,6 +708,8 @@ export class Copieur extends DurableObject {
       return "TP" + (++k) + part(t) + " : <b>" + px(t.prix) + " $</b>" + (note ? "  <i>(" + note + ")</i>" : "");
     });
     l.push("\n" + this.echelle(n));
+    // Liquidation : ne bouge pas avec le SL (dépend de l'entry, du levier et de la marge).
+    if (pos.liq > 0) l.push("Liquidation : <b>" + px(pos.liq) + " $</b>" + (live ? "  <i>(" + pct((pos.sens === "long" ? live - pos.liq : pos.liq - live) / live * 100, false) + " du prix actuel)</i>" : ""));
     const ligneP = [];
     if (live) ligneP.push("Prix actuel : <b>" + px(live) + " $</b>"
       + (pos.entree ? "  <i>(" + pct(sg * (live - pos.entree) / pos.entree * 100) + ")</i>" : ""));
@@ -815,6 +817,8 @@ export class Copieur extends DurableObject {
     const live = await this.prix(pos.symbole);
     if (live && ((pos.sens === "long" && prix >= live) || (pos.sens === "short" && prix <= live)))
       return "un SL de " + pos.sens + " doit être " + (pos.sens === "long" ? "sous le" : "au-dessus du") + " prix actuel (" + px(live) + ")";
+    if (pos.liq > 0 && (pos.sens === "long" ? prix <= pos.liq : prix >= pos.liq))
+      return "ce SL est au-delà de ta liquidation (" + px(pos.liq) + " $) : tu serais liquidé avant qu'il se déclenche";
     try {
       const p = await this.paire(pos.symbole);
       prix = L.caler(prix, p.tick);
