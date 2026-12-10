@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.14";
+const VERSION = "2026-12-10.15";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -811,7 +811,17 @@ export class Copieur extends DurableObject {
       prix = L.caler(prix, p.tick);
       if (pos.test) this.e.tests[pid].sl = prix; else await this.bx.deplacerStop(pos.symbole, pid, prix);
     } catch (e) { return e.message; }
-    carte.action = { note: "SL déplacé à <b>" + px(prix) + "</b>" };
+    carte.action = null;
+    const copie = this.copieDe(pos);
+    if (copie) copie.stopInit = prix;
+    // Le TP break-even suit le nouveau SL (s'il était posé et que le SL reste en perte).
+    if (this.aBe(pos, carte) && L.breakEven(pos.sens, pos.entree, prix, pos.qte, this.cfg.bePart, true)) {
+      try {
+        await this.retirerBe(pid, carte, pos);
+        const err = await this.poserBe(pid, carte, { ...pos, stop: prix }, prix);
+        if (err) carte.action = { note: "<b>TP break-even non recalculé :</b> " + h(err) };
+      } catch (e) { carte.action = { note: "<b>TP break-even non recalculé :</b> " + h(e.message) }; }
+    }
     return null;
   }
 
@@ -831,40 +841,49 @@ export class Copieur extends DurableObject {
     return !!b && pos.tps.some(t => Math.abs(t.prix - b) < 1e-9 * b + 1e-9);
   }
 
+  // TP break-even calculé sur le SL ACTUEL de la position, son entry et sa quantité :
+  // il suit donc chaque ajout et chaque déplacement du SL.
+  async poserBe(pid, carte, pos, stop) {
+    if (!stop) return "pas de SL : impossible de calculer le break-even";
+    const be = L.breakEven(pos.sens, pos.entree, stop, pos.qte, this.cfg.bePart, true);
+    if (!be) return "le SL est déjà en gain : pas besoin de TP break-even";
+    const p = await this.paire(pos.symbole);
+    const prix = L.calerLoin(be.prix, p.tick, pos.sens);
+    const live = await this.prix(pos.symbole);
+    if (live && ((pos.sens === "long" && live >= prix) || (pos.sens === "short" && live <= prix)))
+      return "le prix a déjà passé le break-even (" + px(prix) + ") : ferme 50 % directement";
+    const q = L.caler(pos.qte * this.cfg.bePart, p.pas);
+    if (q <= 0) return "quantité trop petite";
+    const id = await this.bxPour(pos.test).limiteReduce(pos.symbole, pos.sens === "long" ? "SELL" : "BUY", q, prix);
+    if (pos.test) (this.e.tests[pid].tps ||= []).push({ id, prix, qte: q });
+    const copie = this.copieDe(pos);
+    if (copie) { copie.beId = id; copie.bePrix = prix; copie.bePris = false; } else carte.bePrix = prix;
+    return null;
+  }
+
+  async retirerBe(pid, carte, pos) {
+    const copie = this.copieDe(pos);
+    const b = copie?.bePrix || carte.bePrix;
+    const deja = b ? pos.tps.find(t => Math.abs(t.prix - b) < 1e-9 * b + 1e-9) : null;
+    if (!deja) return false;
+    if (pos.test) this.e.tests[pid].tps = (this.e.tests[pid].tps || []).filter(t => t.id !== deja.id);
+    else await this.bx.annuler(pos.symbole, deja.id);
+    if (copie) { copie.beId = ""; copie.bePrix = null; } else carte.bePrix = null;
+    return true;
+  }
+
   async actTpBe(pid) {
     const [carte, pos] = this.pos(pid);
     if (!pos?.entree) return "position introuvable";
-    const copie = this.copieDe(pos);
-    const stop = copie?.stopInit || pos.stop;
-    if (!stop) return "pas de SL : impossible de calculer le break-even";
-    const qInit = copie?.qteInit || pos.qte;
-    const be = L.breakEven(pos.sens, pos.entree, stop, qInit, this.cfg.bePart, true);
-    if (!be) return "le SL est déjà en gain : pas besoin de TP break-even";
     try {
-      const p = await this.paire(pos.symbole);
-      const prix = L.calerLoin(be.prix, p.tick, pos.sens);
-      // Déjà posé : le bouton l'enlève (interrupteur).
-      const deja = pos.tps.find(t => Math.abs(t.prix - prix) <= p.tick || (copie?.bePrix && Math.abs(t.prix - copie.bePrix) <= p.tick));
-      if (deja) {
-        if (pos.test) this.e.tests[pid].tps = (this.e.tests[pid].tps || []).filter(t => t.id !== deja.id);
-        else await this.bx.annuler(pos.symbole, deja.id);
-        if (copie) { copie.beId = ""; copie.bePrix = null; } else carte.bePrix = null;
-        carte.action = null;
-        return null;
-      }
-      const live = await this.prix(pos.symbole);
-      if (live && ((pos.sens === "long" && live >= prix) || (pos.sens === "short" && live <= prix)))
-        return "le prix a déjà passé le break-even (" + px(prix) + ") : ferme 50 % directement";
-      const q = L.caler(Math.min(pos.qte, qInit * this.cfg.bePart), p.pas);
-      if (q <= 0) return "quantité trop petite";
-      const id = await this.bxPour(pos.test).limiteReduce(pos.symbole, pos.sens === "long" ? "SELL" : "BUY", q, prix);
-      if (pos.test) (this.e.tests[pid].tps ||= []).push({ id, prix, qte: q });
-      if (copie) { copie.beId = id; copie.bePrix = prix; copie.bePris = false; }
-      else carte.bePrix = prix;
+      // Interrupteur : posé → on l'enlève ; absent → on le pose sur le SL actuel.
+      if (await this.retirerBe(pid, carte, pos)) { carte.action = null; return null; }
+      const err = await this.poserBe(pid, carte, pos, pos.stop || this.copieDe(pos)?.stopInit);
       carte.action = null;
+      return err;
     } catch (e) { return e.message; }
-    return null;
   }
+
 
   async actTp(pid, prix, part) {
     const [carte, pos] = this.pos(pid);
