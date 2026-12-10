@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.10";
+const VERSION = "2026-12-10.11";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -337,7 +337,7 @@ export class Copieur extends DurableObject {
         + "\n\n📈 <b>Trades d'Astro</b> : ses trades, avec le bouton pour entrer.\n💼 <b>Mes trades</b> : tes positions en direct, et de quoi les gérer."
         + "\n\n/test — essai sur son dernier trade, sans ordre réel" });
       await this.envoyer("astro", "Ici arrivent les trades d'Astro. Tu choisis d'entrer ou non, et combien tu risques.");
-      await this.envoyer("trades", "Ici, une carte par position ouverte sur Bitunix, mise à jour en direct.\nStop, TP, break-even, clôture : tout se fait avec les boutons.");
+      await this.envoyer("trades", "Ici, une carte par position ouverte sur Bitunix, mise à jour en direct.\nSL, TP, break-even, clôture : tout se fait avec les boutons.");
     } else {
       await this.tg("sendMessage", { chat_id: chat, parse_mode: "HTML", text: intro
         + "\n\nPour séparer Trades d'Astro et Mes trades : active les <b>Sujets</b> du groupe, mets-moi <b>administrateur</b> (droit « Gérer les sujets »), puis renvoie /start." });
@@ -399,7 +399,7 @@ export class Copieur extends DurableObject {
   niveauxOffre(s, live) {
     const n = [];
     const e = Number(s.entree) || Number(String(s.zone_entree || "").replace(/[^0-9.]+/g, " ").trim().split(" ")[0]);
-    if (s.stop) n.push({ nom: "Stop", prix: Number(s.stop), texte: (s.stop_source === "estime" ? "~" : "") + px(s.stop),
+    if (s.stop) n.push({ nom: "SL", prix: Number(s.stop), texte: (s.stop_source === "estime" ? "~" : "") + px(s.stop),
                          note: this.sourceDe(s, "Stop") || ({ estime: "estimé 0,9 %", chart: "chart" }[s.stop_source] || "") });
     if (e) n.push({ nom: "Entry", prix: e, texte: s.entree ? px(s.entree) : h(s.zone_entree), note: this.sourceDe(s, "Entry") });
     return n;
@@ -447,7 +447,7 @@ export class Copieur extends DurableObject {
       const qT = pos.qte + q, avg = (pos.qte * pos.entree + q * live) / qT;
       const liq = L.liquidation(sens, avg, d.levier);
       if (sens === "long" ? liq >= stop : liq <= stop)
-        return [null, "avec ton levier actuel (" + d.levier + "x), la liquidation tomberait avant le stop"];
+        return [null, "avec ton levier actuel (" + d.levier + "x), la liquidation tomberait avant le SL"];
       const risqueTotal = Math.max(0, qT * (sens === "long" ? avg - stop : stop - avg) + qT * L.TAKER * (avg + stop));
       d.ajout = { pid: pos.pid, qT, avg, risqueTotal };
       d.marge = q * live / d.levier;
@@ -476,8 +476,8 @@ export class Copieur extends DurableObject {
     const partiel = o.mode === "partiel" && live && ["montant", "confirmation"].includes(o.etape);
     if (partiel) {
       const st = this.stopOffre(o, live);
-      const k = niveaux.findIndex(x => x.nom === "Stop");
-      const item = { nom: "Stop", prix: st, texte: px(st), note: "entrée partielle " + g(this.cfg.partielPct * 100) + " %" };
+      const k = niveaux.findIndex(x => x.nom === "SL");
+      const item = { nom: "SL", prix: st, texte: px(st), note: "entrée partielle " + g(this.cfg.partielPct * 100) + " %" };
       if (k >= 0) niveaux[k] = item; else niveaux.push(item);
     }
     if (live && s.stop && !partiel && !posOuv) {
@@ -504,7 +504,7 @@ export class Copieur extends DurableObject {
         const p = await this.paire(sym).catch(() => ({ levMax: 100 }));
         const plafond = Math.min(live ? L.risqueMax(sens, live, this.stopOffre(o, live), sol || 0,
           o.mode === "partiel" ? Math.min(p.levMax, this.cfg.partielLev) : p.levMax) : 0, sol || 0);
-        if (o.mode === "partiel") bas.push("<b>Entrée partielle</b>  <i>(stop à " + g(this.cfg.partielPct * 100) + " % du prix)</i>");
+        if (o.mode === "partiel") bas.push("<b>Entrée partielle</b>  <i>(SL à " + g(this.cfg.partielPct * 100) + " % du prix)</i>");
         if (posOuv) bas.push("<i>Ajout à ta position " + sens.toUpperCase() + " " + h(baseDe(sym)) + ".</i>");
         bas.push("<b>Combien tu risques ?</b>");
         const choix = this.cfg.risques.filter(r => r <= plafond).map(r => bouton(g(r) + " USDT", "r:" + id + ":" + g(r)));
@@ -520,7 +520,7 @@ export class Copieur extends DurableObject {
           boutons = [[bouton("Autre montant", "o:" + id), bouton("Non", "n:" + id)]];
         } else {
           bas.push((o.mode === "partiel" ? "<b>Entrée partielle</b>\n" : "") + "Risque : <b>" + g(o.risque) + " USDT</b>"
-            + (d.ajout ? "\n\nAprès cet ajout :\nStop de la position : <b>" + px(d.stop) + " $</b>\nRisque total : <b>" + usd(d.ajout.risqueTotal) + "</b>" : ""));
+            + (d.ajout ? "\n\nAprès cet ajout :\nSL de la position : <b>" + px(d.stop) + " $</b>\nRisque total : <b>" + usd(d.ajout.risqueTotal) + "</b>" : ""));
           boutons = [[bouton("Entrer", "c:" + id)], [bouton("Changer le montant", "o:" + id), bouton("Non", "n:" + id)]];
         }
         break;
@@ -613,8 +613,8 @@ export class Copieur extends DurableObject {
       } catch {}
     }
     o.ajout = true;
-    if (stopErr) await this.envoyer("trades", "<b>Attention :</b> ajout fait sur " + h(baseDe(sym)) + ", mais le stop de la position n'a pas pu être posé : "
-      + h(stopErr) + "\nPose-le avec « Déplacer le stop » (" + px(d.stop) + " $).");
+    if (stopErr) await this.envoyer("trades", "<b>Attention :</b> ajout fait sur " + h(baseDe(sym)) + ", mais le SL de la position n'a pas pu être posé : "
+      + h(stopErr) + "\nPose-le avec « Déplacer le SL » (" + px(d.stop) + " $).");
     return null;
   }
 
@@ -674,7 +674,7 @@ export class Copieur extends DurableObject {
     const n = [];
     // Distance du stop au prix actuel, en % (négatif si le prix a déjà passé le stop).
     const dStop = pos.stop && live ? (pos.sens === "long" ? live - pos.stop : pos.stop - live) / live * 100 : null;
-    if (pos.stop) n.push({ nom: "Stop", prix: pos.stop, texte: px(pos.stop),
+    if (pos.stop) n.push({ nom: "SL", prix: pos.stop, texte: px(pos.stop),
                            note: dStop === null ? "" : pct(dStop, false) + " du prix actuel" });
     const nE = this.copieDe(pos)?.entrees || 1;
     if (pos.entree) n.push({ nom: nE > 1 ? "Entry moyenne (" + nE + " entrées)" : "Entry", prix: pos.entree, texte: px(pos.entree) });
@@ -703,7 +703,7 @@ export class Copieur extends DurableObject {
     ligneP.push("PnL : <b>" + L.usd(pos.pnl, true) + "</b>");
     l.push("\n" + ligneP.join("\n"));
     const r = this.risqueRestant(pos);
-    l.push("\nRisque : <b>" + (r === null ? "aucun stop" : r === 0 ? "0 $</b>  <i>(stop en gain)</i><b>" : L.usd(r)) + "</b>");
+    l.push("\nRisque : <b>" + (r === null ? "aucun SL" : r === 0 ? "0 $</b>  <i>(SL en gain)</i><b>" : L.usd(r)) + "</b>");
     const a = carte.action || {}, pid = pos.pid;
     let boutons;
     if (a.type === "fermer") {
@@ -715,7 +715,7 @@ export class Copieur extends DurableObject {
       l.push("\nTP à <b>" + px(a.prix) + " $</b> : quelle part fermer à ce prix ?");
       boutons = [[["25 %", "25"], ["50 %", "50"], ["Tout", "100"]].map(([t, v]) => bouton(t, "q:" + pid + ":" + v)), [bouton("Annuler", "z:" + pid)]];
     } else {
-      boutons = [[bouton("Déplacer le stop", "s:" + pid), bouton(this.aBe(pos, carte) ? "TP break-even ✓" : "TP break-even", "e:" + pid)],
+      boutons = [[bouton("Déplacer le SL", "s:" + pid), bouton(this.aBe(pos, carte) ? "TP break-even ✓" : "TP break-even", "e:" + pid)],
                  [bouton("Ajouter un TP", "t:" + pid), ...(pos.tps.length ? [bouton("Annuler les TP", "u:" + pid)] : [])],
                  [bouton("Fermer 25 %", "k:" + pid + ":25"), bouton("Fermer 50 %", "k:" + pid + ":50"), bouton("Tout fermer", "k:" + pid + ":100")]];
     }
@@ -793,13 +793,13 @@ export class Copieur extends DurableObject {
     if (!pos) return "position introuvable";
     const live = await this.prix(pos.symbole);
     if (live && ((pos.sens === "long" && prix >= live) || (pos.sens === "short" && prix <= live)))
-      return "un stop de " + pos.sens + " doit être " + (pos.sens === "long" ? "sous le" : "au-dessus du") + " prix actuel (" + px(live) + ")";
+      return "un SL de " + pos.sens + " doit être " + (pos.sens === "long" ? "sous le" : "au-dessus du") + " prix actuel (" + px(live) + ")";
     try {
       const p = await this.paire(pos.symbole);
       prix = L.caler(prix, p.tick);
       if (pos.test) this.e.tests[pid].sl = prix; else await this.bx.deplacerStop(pos.symbole, pid, prix);
     } catch (e) { return e.message; }
-    carte.action = { note: "Stop déplacé à <b>" + px(prix) + "</b>" };
+    carte.action = { note: "SL déplacé à <b>" + px(prix) + "</b>" };
     return null;
   }
 
@@ -824,10 +824,10 @@ export class Copieur extends DurableObject {
     if (!pos?.entree) return "position introuvable";
     const copie = this.copieDe(pos);
     const stop = copie?.stopInit || pos.stop;
-    if (!stop) return "pas de stop : impossible de calculer le break-even";
+    if (!stop) return "pas de SL : impossible de calculer le break-even";
     const qInit = copie?.qteInit || pos.qte;
     const be = L.breakEven(pos.sens, pos.entree, stop, qInit, this.cfg.bePart, true);
-    if (!be) return "le stop est déjà en gain : pas besoin de TP break-even";
+    if (!be) return "le SL est déjà en gain : pas besoin de TP break-even";
     try {
       const p = await this.paire(pos.symbole);
       const prix = L.calerLoin(be.prix, p.tick, pos.sens);
@@ -1013,7 +1013,7 @@ export class Copieur extends DurableObject {
     } else if (action === "z") carte.action = null;
     else if (action === "s") {
       await this.repondre(cb);
-      return this.demander("trades", "Nouveau stop pour " + h(baseDe(pos.symbole)) + " " + pos.sens.toUpperCase()
+      return this.demander("trades", "Nouveau SL pour " + h(baseDe(pos.symbole)) + " " + pos.sens.toUpperCase()
         + " ? <i>Réponds avec le prix (actuel " + px(await this.prix(pos.symbole)) + ")</i>", { type: "stop", pid, sujet: "trades" });
     } else if (action === "t") {
       await this.repondre(cb);

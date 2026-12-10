@@ -23,9 +23,9 @@ export function devis(sens, entree, stop, risque, solde, levierMax, fraisInclus 
   if (!(risque > 0)) throw new ErreurCalcul("le risque doit être positif");
   if (!(solde > 0)) throw new ErreurCalcul("solde nul sur Bitunix");
   if ((sens === "long" && stop >= entree) || (sens === "short" && stop <= entree))
-    throw new ErreurCalcul("le prix a déjà passé le stop");
+    throw new ErreurCalcul("le prix a déjà passé le SL");
   const levMax = levierMaxSur(sens, entree, stop, levierMax);
-  if (levMax === null) throw new ErreurCalcul("aucun levier ne garde la liquidation après le stop");
+  if (levMax === null) throw new ErreurCalcul("aucun levier ne garde la liquidation après le SL");
   const dist = Math.abs(entree - stop);
   const fraisUnit = TAKER * (entree + stop);
   const risquePrix = fraisInclus ? (dist + fraisUnit > 0 ? risque * dist / (dist + fraisUnit) : risque) : risque;
