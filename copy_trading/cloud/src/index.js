@@ -299,6 +299,7 @@ export class Copieur extends DurableObject {
 
   // ── signaux du watcher ──
   async signal(s) {
+    if (s.test) { delete s.test; return this.proposer({ ...s, recu: Date.now() }, true); }   // essai, rien d'enregistré
     const tid = String(s.tweet_id || "");
     if (!tid || this.e.vus.includes(tid)) return;
     this.e.vus = [...this.e.vus, tid].slice(-300);
