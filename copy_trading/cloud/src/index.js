@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.5";
+const VERSION = "2026-12-10.6";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -604,7 +604,7 @@ export class Copieur extends DurableObject {
       l.push("\nTP à <b>" + px(a.prix) + " $</b> : quelle part fermer à ce prix ?");
       boutons = [[["25 %", "25"], ["50 %", "50"], ["Tout", "100"]].map(([t, v]) => bouton(t, "q:" + pid + ":" + v)), [bouton("Annuler", "z:" + pid)]];
     } else {
-      boutons = [[bouton("Déplacer le stop", "s:" + pid), bouton("TP break-even", "e:" + pid)],
+      boutons = [[bouton("Déplacer le stop", "s:" + pid), bouton(this.aBe(pos, carte) ? "TP break-even ✓" : "TP break-even", "e:" + pid)],
                  [bouton("Ajouter un TP", "t:" + pid), ...(pos.tps.length ? [bouton("Annuler les TP", "u:" + pid)] : [])],
                  [bouton("Fermer 25 %", "k:" + pid + ":25"), bouton("Fermer 50 %", "k:" + pid + ":50"), bouton("Tout fermer", "k:" + pid + ":100")]];
     }
@@ -703,6 +703,11 @@ export class Copieur extends DurableObject {
 
   // TP break-even : ferme une part (50 %) au prix où le gain couvre la perte du reste
   // si le stop initial est touché (calcul de Bitunix Assistant, frais inclus).
+  aBe(pos, carte) {
+    const b = this.copieDe(pos)?.bePrix || carte.bePrix;
+    return !!b && pos.tps.some(t => Math.abs(t.prix - b) < 1e-9 * b + 1e-9);
+  }
+
   async actTpBe(pid) {
     const [carte, pos] = this.pos(pid);
     if (!pos?.entree) return "position introuvable";
@@ -715,7 +720,15 @@ export class Copieur extends DurableObject {
     try {
       const p = await this.paire(pos.symbole);
       const prix = L.calerLoin(be.prix, p.tick, pos.sens);
-      if (pos.tps.some(t => Math.abs(t.prix - prix) <= p.tick)) return "le TP break-even est déjà posé";
+      // Déjà posé : le bouton l'enlève (interrupteur).
+      const deja = pos.tps.find(t => Math.abs(t.prix - prix) <= p.tick || (copie?.bePrix && Math.abs(t.prix - copie.bePrix) <= p.tick));
+      if (deja) {
+        if (pos.test) this.e.tests[pid].tps = (this.e.tests[pid].tps || []).filter(t => t.id !== deja.id);
+        else await this.bx.annuler(pos.symbole, deja.id);
+        if (copie) { copie.beId = ""; copie.bePrix = null; } else carte.bePrix = null;
+        carte.action = { note: "TP break-even retiré." };
+        return null;
+      }
       const live = await this.prix(pos.symbole);
       if (live && ((pos.sens === "long" && live >= prix) || (pos.sens === "short" && live <= prix)))
         return "le prix a déjà passé le break-even (" + px(prix) + ") : ferme 50 % directement";
