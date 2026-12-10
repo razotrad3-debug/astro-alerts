@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.20";
+const VERSION = "2026-12-10.21";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -960,10 +960,12 @@ export class Copieur extends DurableObject {
         let err;
         if (part >= 100) err = await this.actFermer(c.position, 100, "Astro ferme tout" + lien);
         else {
-          // Sa part se compte sur la position de depart, pas sur ce qu'il reste.
-          const p = await this.paire(sym);
-          const voulu = L.caler(c.qteInit * part / 100, p.pas);
-          err = await this.actFermer(c.position, pos.qte ? Math.min(100, voulu / pos.qte * 100) : 100, "Astro ferme " + g(part) + " %" + lien);
+          // Fermeture partielle : on demande (le TP break-even a peut-être déjà fermé une partie).
+          const pc = Math.round(part);
+          await this.envoyer("trades", "Astro ferme <b>" + pc + " %</b> de son " + c.sens.toUpperCase() + " " + h(baseDe(sym)) + "." + lien
+            + "\n\n<b>Tu fermes autant ?</b>  <i>(" + pc + " % de ta position)</i>",
+            { boutons: [[bouton("Oui", "j:" + c.position + ":" + pc), bouton("Non", "l:" + c.position)]], reponseA: carte.message_id });
+          continue;
         }
         if (err) await this.envoyer("trades", "Astro ferme une partie, mais ma fermeture a échoué : " + h(err) + "\nFerme avec les boutons de la carte.", { reponseA: carte.message_id });
       } else {
@@ -1034,7 +1036,7 @@ export class Copieur extends DurableObject {
     if (!this.proprio(cb.from)) return this.repondre(cb, "Réservé au propriétaire du compte.", true);
     const parts = String(cb.data || "").split(":");
     const [action, ident] = parts;
-    if ("kyzsetquwxmv".includes(action) && action.length === 1) return this.clicPosition(cb, action, ident, parts);
+    if ("kyzsetquwxmvjl".includes(action) && action.length === 1) return this.clicPosition(cb, action, ident, parts);
     const o = this.e.offres[ident];
     if (!o || !ACTIVES.includes(o.etape)) return this.repondre(cb, "Cette offre est terminée.");
     if (action === "n") {
@@ -1091,6 +1093,11 @@ export class Copieur extends DurableObject {
     } else if (action === "e") err = await this.actTpBe(pid);
     else if (action === "u") err = await this.actAnnulerTp(pid);
     else if (action === "w") carte.action = { type: "annulerTp" };
+    else if (action === "j" || action === "l") {
+      // Réponse à « Astro ferme X % : tu fermes autant ? » : la question s'efface.
+      if (cb.message?.message_id) await this.effacer(cb.message.message_id);
+      if (action === "j") { err = await this.actFermer(pid, Math.min(100, Number(parts[2]) || 0)); info = err ? "" : "Ordre envoyé"; }
+    }
     else if (action === "x") { carte.action = null; err = parts[2] === "tous" ? await this.actAnnulerTp(pid) : await this.actAnnulerUnTp(pid, Number(parts[2])); }
     else if (action === "m") {
       await this.repondre(cb);
@@ -1112,7 +1119,9 @@ export class Copieur extends DurableObject {
     const now = Date.now();
     for (const o of Object.values(this.e.offres)) {
       if (!ACTIVES.includes(o.etape)) continue;
-      if (now - o.cree > this.cfg.offreMin * 60e3) { await this.effacer(o.message_id); delete this.e.offres[o.id]; continue; }
+      // Plus d'expiration : la carte reste jusqu'à Oui/Non. Le prix n'est rafraîchi que les
+      // premières heures (au clic, tout est recalculé au prix du moment de toute façon).
+      if (now - o.cree > this.cfg.offreMin * 60e3 * 12) continue;
       else await this.majOffre(o);
     }
     for (const [k, o] of Object.entries(this.e.offres))
