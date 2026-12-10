@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1899317290681925730",
       "1906605081711296939",
       "1908757460212736280",
       "1910202783560843602",
@@ -200,10 +199,10 @@
       "2130954453092339775",
       "2130986855713915263",
       "2131010772381897150",
-      "2131028697662812610"
+      "2131028697662812610",
+      "2131138988618711287"
     ],
     "empreintes": [
-      "txt:0c6173fe319e5117",
       "img:HYh-dYqbwAAxrHA",
       "img:GNnuoZla0AANHHC",
       "img:GcLRM-ba0AAnvYQ",
@@ -402,7 +401,8 @@
       "img:HZKrwm-bcAAx8Rz",
       "img:HZLJAAmboAAyOnR",
       "txt:b3199242aeb2ce03",
-      "txt:e5aa14eba073cf61"
+      "txt:e5aa14eba073cf61",
+      "img:HZNSZbSbwAA5vUL"
     ],
     "trades": [
       {
@@ -766,10 +766,34 @@
         "tweet_id": "2130842726048624647"
       }
     ],
-    "essais": {}
+    "essais": {},
+    "signaux": [
+      {
+        "tweet_id": "2131138988618711287",
+        "url": "https://x.com/astronomer_zero/status/2131138988618711287",
+        "image": "https://pbs.twimg.com/media/HZNSZbSbwAA5vUL?format=jpg&name=orig",
+        "date": "Thu Dec 10 21:28:24 +0000 2026",
+        "texte": "$btc btc shorts \n\nTo address some comments, with this short, I aimed for a bigger move down as shown below, and so far, since the low, we have seen the biggest move down already.\n\nBut I still expect more.\n\nThat's why I have been TP'ing slower, am still hold 50% even after TP 2. https://t.co/LR2vU6ZR7W",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "en_cours",
+        "entree": 50757.6,
+        "zone_entree": null,
+        "stop": 51479.31,
+        "stop_source": "chart",
+        "take_profits": [
+          47232.52
+        ],
+        "cloture_pct": null,
+        "resume": "Je vise un mouvement baissier plus important sur ce trade et j'observe déjà la plus forte baisse depuis le plus bas récent.\n\nJe reste confiant pour la suite et je prends mes profits plus lentement.\n\nJe garde encore 50 % de ma position active après avoir pris mes TP.",
+        "confiance": "moyenne",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>50 757.6</b> <i>(chart)</i>\nStop : <b>51 479.31</b> <i>(chart)</i>\nTP : 47 232.52 <i>(chart)</i>\n\nJe vise un mouvement baissier plus important sur ce trade et j'observe déjà la plus forte baisse depuis le plus bas récent.\n\nJe reste confiant pour la suite et je prends mes profits plus lentement.\n\nJe garde encore 50 % de ma position active après avoir pris mes TP.\n\n<a href=\"https://x.com/astronomer_zero/status/2131138988618711287\">X</a>  ·  <i>10/12/2026 a 22h28</i>",
+        "vu": 1796943768.9724214
+      }
+    ]
   },
   "_horodatages": {
-    "apify": 1796935122.3915331,
+    "apify": 1796943765.6059284,
     "x_429": 1796943096.460441
   },
   "_compteurs": {
