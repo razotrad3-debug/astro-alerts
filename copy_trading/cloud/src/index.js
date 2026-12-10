@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.12";
+const VERSION = "2026-12-10.13";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -452,8 +452,11 @@ export class Copieur extends DurableObject {
       d.ajout = { pid: pos.pid, qT, avg, risqueTotal };
       d.marge = q * live / d.levier;
     }
+    // TP break-even : toujours calculé depuis l'entrée réelle et le SL de CETTE entrée
+    // (0,9 % ou chart, ou 5 % en partielle). Sur un ajout : recalculé sur la position
+    // entière (entry moyenne, quantité totale, nouveau SL).
     let be = null;
-    if (o.mode !== "partiel") {
+    if (o.mode !== "partiel" || pos) {
       const [e0, q0] = pos ? [d.ajout.avg, d.ajout.qT] : [live, q];
       be = L.breakEven(sens, e0, stop, q0, this.cfg.bePart, true);
       if (be) { be.prix = L.calerLoin(be.prix, p.tick, sens); be.qte = L.caler(q0 * this.cfg.bePart, p.pas); }
@@ -601,7 +604,10 @@ export class Copieur extends DurableObject {
     let c = Object.values(this.e.copies).find(x => x.position === pid);
     if (!c) { c = { id: this.id(), symbole: sym, sens, position: pid, test: !!o.test, entrees: 1, bePris: false, ouvertA: Date.now() }; this.e.copies[c.id] = c; }
     c.entrees = (c.entrees || 1) + 1; c.qteInit = d.ajout.qT; c.stopInit = d.stop; c.risque = d.ajout.risqueTotal;
-    if (d.be && d.be.qte > 0) {
+    // Entrée normale : TP break-even posé/recalculé. Entrée partielle : recalculé seulement
+    // s'il y en avait déjà un (sinon on n'en ajoute pas, comme à la première partielle).
+    const beActif = !!c.beId && (o.test ? (this.e.tests[pid]?.tps || []).some(x => x.id === c.beId) : true);
+    if (d.be && d.be.qte > 0 && (o.mode !== "partiel" || beActif)) {
       // Ancien TP break-even remplacé par celui de la position entière.
       if (c.beId) {
         if (o.test) { const t = this.e.tests[pid]; if (t) t.tps = (t.tps || []).filter(x => x.id !== c.beId); }
