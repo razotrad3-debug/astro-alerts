@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10055",
       "tg-10056",
       "tg-10057",
       "2128090816262664453",
@@ -200,10 +199,10 @@
       "2130748717439574256",
       "2130795417956950264",
       "2130836183672607163",
-      "2130842726048624647"
+      "2130842726048624647",
+      "2130846289445466213"
     ],
     "empreintes": [
-      "img:HYgIS3DbkAE__J4",
       "txt:9a3298e4d9a84401",
       "txt:02902f3ddc1b2ad9",
       "txt:154c684a70fd0334",
@@ -402,7 +401,8 @@
       "img:HZG37IgbQAAoavq",
       "img:HZHwqWaa4AABYP0",
       "txt:fe85f23345df7a01",
-      "img:HZJF8e0bEAAEW3j"
+      "img:HZJF8e0bEAAEW3j",
+      "img:HZJHS57aYAANooV"
     ],
     "trades": [
       {
