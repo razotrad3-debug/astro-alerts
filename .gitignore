@@ -2,3 +2,8 @@
 __pycache__/
 *.pyc
 .venv/
+
+# Copy trading : memoire locale, journal, reglages
+copy_trading/etat_copy.json*
+copy_trading/bot.log
+copy_trading/.env

@@ -122,6 +122,15 @@ c'est la nouvelle entree qui interesse. Mentionne la fermeture dans le resume.
 Une simple prevision de prix n'est PAS une intention : il faut qu'il dise
 vouloir prendre la position.
 
+QUELLE PART IL FERME (champ cloture_pct)
+Quand il prend des profits ou sort, note la part de la position fermee DANS
+CE POST, en pourcentage :
+  "TP 20% here" -> 20        "closed half" -> 50      "took a third off" -> 33
+  "fully closed the longs" -> 100       "closed the rest here" -> 100
+Un flip ferme toute l'ancienne position, mais c'est la nouvelle qui compte :
+laisse cloture_pct a null. "TP some here" sans chiffre -> null (on ne devine
+pas). Aucune fermeture dans le post -> null.
+
 LE TEST DECISIF POUR "ouverture"
 Demande-toi : ce message est-il l'ANNONCE de l'entree, ou un commentaire sur
 une position qu'il a DEJA annoncee ailleurs ?
@@ -241,6 +250,10 @@ _OUTIL = {
                 "type": ["string", "null"],
                 "description": "PnL affiche, ex: +1240 USDT (+18.2%).",
             },
+            "cloture_pct": {
+                "type": ["number", "null"],
+                "description": "Part de la position qu'il ferme dans CE post, en % (TP 20% -> 20, moitie -> 50, tout -> 100). null s'il ne ferme rien ou ne chiffre pas.",
+            },
             "statut": {
                 "type": "string",
                 "enum": ["ouverture", "intention", "en_cours", "cloture", "analyse", "inconnu"],
@@ -263,7 +276,7 @@ _OUTIL = {
         "required": [
             "position_annoncee", "ticker", "sens", "entree", "zone_entree",
             "stop_loss", "take_profits", "levier", "taille", "exchange",
-            "timeframe", "pnl", "statut", "confiance", "indices", "resume",
+            "timeframe", "pnl", "cloture_pct", "statut", "confiance", "indices", "resume",
         ],
     },
 }

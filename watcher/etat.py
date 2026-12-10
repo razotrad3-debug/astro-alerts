@@ -5,6 +5,7 @@ Sans ca, chaque passage du cron re-alerterait sur les memes tweets. Le
 fichier est volontairement minuscule et lisible a la main : sur GitHub
 Actions il est commite dans le repo apres chaque run.
 """
+import time
 import hashlib
 import json
 import os
@@ -192,6 +193,16 @@ def fusionner(local: dict, distant: dict) -> dict:
             fiches.sort(key=lambda f: f.get("instant") or 0)
             ref["trades"] = fiches[-_MAX_TRADES:]
 
+        signaux = list(ref.get("signaux", []))
+        vus = {str(f.get("tweet_id")) for f in signaux if isinstance(f, dict)}
+        for f in bloc.get("signaux", []):
+            if isinstance(f, dict) and str(f.get("tweet_id")) not in vus:
+                vus.add(str(f.get("tweet_id")))
+                signaux.append(f)
+        if signaux:
+            signaux.sort(key=lambda f: f.get("vu") or 0)
+            ref["signaux"] = signaux[-_MAX_SIGNAUX:]
+
         sortie[cle_] = ref
 
     for champ in ("_horodatages", "_compteurs"):
@@ -215,6 +226,7 @@ def fusionner(local: dict, distant: dict) -> dict:
 
 
 _MAX_TRADES = 40
+_MAX_SIGNAUX = 40
 
 
 def signature_trade(analyse: dict):
@@ -280,6 +292,52 @@ def noter_trade(etat: dict, handle: str, analyse: dict, instant,
                tweet_id=str(tweet_id or ""))
     bloc = etat.setdefault(handle, {})
     bloc["trades"] = (list(bloc.get("trades", [])) + [sig])[-_MAX_TRADES:]
+
+
+def noter_signal(etat: dict, handle: str, tweet: dict, analyse: dict,
+                 alerte: str = "") -> None:
+    """Publie le trade lu dans un post, pour le bot de copy trading.
+
+    Le bot tourne sur le PC et lit state.json sur GitHub : c'est le seul
+    canal entre les deux. On y met une entree (sens + stop) ou une sortie
+    (part fermee), avec de quoi l'afficher. Le reste ne l'interesse pas.
+    """
+    if not isinstance(analyse, dict) or analyse.get("erreur"):
+        return
+    statut = (analyse.get("statut") or "").lower()
+    sens = (analyse.get("sens") or "").lower()
+    if sens not in ("short", "long"):
+        return
+    entree_ok = statut in ("ouverture", "intention") and analyse.get("stop_loss")
+    sortie_ok = statut in ("en_cours", "cloture") and (
+        analyse.get("cloture_pct") or statut == "cloture"
+        or "tp" in (analyse.get("resume") or "").lower())
+    if not (entree_ok or sortie_ok):
+        return
+    images = tweet.get("images") or []
+    fiche = {
+        "tweet_id": str(tweet.get("id") or ""),
+        "url": tweet.get("url") or "",
+        "image": images[0] if images else "",
+        "date": tweet.get("date") or "",
+        "texte": (tweet.get("texte") or tweet.get("text") or "")[:600],
+        "ticker": (analyse.get("ticker") or "BTC").upper(),
+        "sens": sens,
+        "statut": statut,
+        "entree": analyse.get("entree"),
+        "zone_entree": analyse.get("zone_entree"),
+        "stop": analyse.get("stop_loss"),
+        "stop_source": analyse.get("stop_source"),
+        "take_profits": analyse.get("take_profits") or [],
+        "cloture_pct": analyse.get("cloture_pct"),
+        "resume": analyse.get("resume") or "",
+        "confiance": analyse.get("confiance"),
+        "alerte": alerte or "",
+        "vu": time.time(),
+    }
+    bloc = etat.setdefault(handle, {})
+    liste = [f for f in bloc.get("signaux", []) if f.get("tweet_id") != fiche["tweet_id"]]
+    bloc["signaux"] = (liste + [fiche])[-_MAX_SIGNAUX:]
 
 
 def maj_trade(etat: dict, handle: str, fiche: dict, analyse: dict,

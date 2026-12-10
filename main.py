@@ -159,6 +159,15 @@ def _traiter_tweet(tweet: dict, etat=None, marque="") -> bool:
               + str(analyse.get("statut"))
               + " / confiance " + str(analyse.get("confiance")))
 
+    if etat is not None:
+        # Pour le bot de copy trading, alerte ou pas : une prise de profit
+        # partielle ne declenche pas d'alerte, mais il doit la copier.
+        try:
+            alerte = message.construire(tweet, analyse)
+        except Exception:
+            alerte = ""
+        memoire.noter_signal(etat, marque, tweet, analyse, alerte)
+
     statut = (analyse.get("statut") or "inconnu").lower()
     interessant = statut in config.STATUTS_ALERTE or bool(analyse.get("erreur"))
     if not interessant and not config.ALERTER_SANS_TRADE:
