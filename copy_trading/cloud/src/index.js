@@ -360,7 +360,6 @@ export class Copieur extends DurableObject {
     if (s.stop) n.push({ nom: "Stop", prix: Number(s.stop), texte: (s.stop_source === "estime" ? "~" : "") + px(s.stop),
                          note: s.stop_source === "estime" ? "estimé" : "" });
     if (e) n.push({ nom: "Entry", prix: e, texte: s.entree ? px(s.entree) : h(s.zone_entree) });
-    (s.take_profits || []).slice(0, 4).forEach((t, i, a) => n.push({ nom: a.length > 1 ? "TP" + (i + 1) : "TP", prix: Number(t), texte: px(t) }));
     return n;
   }
 
@@ -390,7 +389,18 @@ export class Copieur extends DurableObject {
     const live = o.etape === "prise" ? null : await this.prix(sym);
     const tete = this.titre(sens, sym, s.statut === "intention" ? "   <i>à venir</i>" : "");
     let resume = this.resumeDe(s);
-    const prix = this.echelle(this.niveauxOffre(s, live)) + (live ? "\n\nPrix actuel : <b>" + px(live) + "</b>" : "");
+    // Le seul TP posé à l'entrée : le TP break-even (50 % fermés), calculé depuis le prix
+    // d'entrée réel (au marché) et le stop d'Astro.
+    const niveaux = this.niveauxOffre(s, live);
+    if (live && s.stop) {
+      const be = L.breakEven(sens, live, Number(s.stop), 1, this.cfg.bePart, true);
+      if (be) {
+        const p = await this.paire(sym).catch(() => null);
+        const bp = p ? L.calerLoin(be.prix, p.tick, sens) : be.prix;
+        niveaux.push({ nom: "TP break-even (" + g(this.cfg.bePart * 100) + " %)", prix: bp, texte: px(bp) });
+      }
+    }
+    const prix = this.echelle(niveaux) + (live ? "\n\nPrix actuel : <b>" + px(live) + "</b>" : "");
     const bas = []; let boutons = [];
     const id = o.id;
     switch (o.etape) {
@@ -535,7 +545,8 @@ export class Copieur extends DurableObject {
     if (pos.stop) n.push({ nom: "Stop", prix: pos.stop, texte: px(pos.stop) });
     if (pos.entree) n.push({ nom: "Entry", prix: pos.entree, texte: px(pos.entree) });
     const bePrix = this.copieDe(pos)?.bePrix || carte.bePrix;
-    pos.tps.slice(0, 4).forEach(t => n.push({ nom: bePrix && Math.abs(t.prix - bePrix) < 1e-9 * bePrix + 1e-9 ? "TP break-even" : "TP", prix: t.prix, texte: px(t.prix) }));
+    pos.tps.slice(0, 4).forEach(t => n.push({ nom: bePrix && Math.abs(t.prix - bePrix) < 1e-9 * bePrix + 1e-9 ? "TP break-even (" + g(this.cfg.bePart * 100) + " %)"
+      : "TP" + (t.qte && pos.qte ? " (" + g(Math.round(t.qte / pos.qte * 100)) + " %)" : ""), prix: t.prix, texte: px(t.prix) }));
     l.push("\n" + this.echelle(n));
     if (live) l.push("\nPrix actuel : <b>" + px(live) + "</b>");
     l.push("\nPnL : <b>" + usd(pos.pnl, true) + "</b>");
