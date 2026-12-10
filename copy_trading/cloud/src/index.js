@@ -17,7 +17,7 @@ const ACTIVES = ["proposee", "montant", "confirmation"];
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
-    const stub = env.COPIEUR.get(env.COPIEUR.idFromName("unique"));
+    const stub = env.COPIEUR.get(env.COPIEUR.idFromName("copieur-2"));
     if (req.method === "POST" && url.pathname === "/telegram") {
       if (req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.COPY_SECRET) return new Response("non", { status: 403 });
       return stub.fetch(new Request("https://do/telegram", { method: "POST", body: await req.text() }));
@@ -27,6 +27,8 @@ export default {
       return stub.fetch(new Request("https://do/signal", { method: "POST", body: await req.text() }));
     }
     if (url.pathname === "/sante") return stub.fetch(new Request("https://do/sante"));
+    if (url.pathname === "/adopter" && url.searchParams.get("cle") === env.COPY_SECRET)
+      return stub.fetch(new Request("https://do/adopter", { method: "POST", body: JSON.stringify(Object.fromEntries(url.searchParams)) }));
     if (url.pathname === "/nettoyer" && url.searchParams.get("cle") === env.COPY_SECRET)
       return stub.fetch(new Request("https://do/nettoyer", { method: "POST" }));
     if (url.pathname === "/installer" && url.searchParams.get("cle") === env.COPY_SECRET) {
@@ -179,6 +181,14 @@ export class Copieur extends DurableObject {
     try {
       if (url.pathname === "/telegram") await this.traiter(JSON.parse(await req.text()));
       else if (url.pathname === "/signal") await this.signal(JSON.parse(await req.text()));
+      else if (url.pathname === "/adopter") {
+        // Reprend un groupe déjà installé (sujets existants), sans rien recréer.
+        const q = JSON.parse(await req.text());
+        this.e.chat = String(q.chat);
+        this.e.sujets = { astro: Number(q.astro), trades: Number(q.trades) };
+        await this.sauver(); await this.planifier();
+        return Response.json(this.e.sujets);
+      }
       else if (url.pathname === "/nettoyer") {
         // Efface toutes les offres et les positions de test du groupe.
         for (const o of Object.values(this.e.offres)) await this.effacer(o.message_id);
@@ -197,7 +207,7 @@ export class Copieur extends DurableObject {
       else if (url.pathname === "/sante") {
         let solde = null, err = null;
         try { solde = await this.bx.solde(); } catch (e) { err = e.message; }
-        return Response.json({ ok: true, groupe: !!this.e.chat, sujets: Object.keys(this.e.sujets),
+        return Response.json({ ok: true, code: "v-sources", groupe: !!this.e.chat, sujets: Object.keys(this.e.sujets),
                                bitunix: err ? "ERREUR : " + err : "ok", solde, simulation: this.cfg.simulation,
                                offres: Object.values(this.e.offres).filter(o => ACTIVES.includes(o.etape)).length,
                                positions: Object.keys(this.e.cartes).length });
