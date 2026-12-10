@@ -283,14 +283,14 @@ export class Copieur extends DurableObject {
     if (!forum) sujets = {};
     this.e.sujets = sujets; this.e.chatSujets = chat;
     const sol = await this.solde(true);
-    const intro = "✅ <b>Astro Copy Trading</b> est branché.\n\n💰 Solde futures dispo : <b>" + (sol === null ? "illisible" : usd(sol)) + "</b>"
+    const intro = "<b>Astro Copy Trading</b> est branché.\n\nSolde futures disponible   <b>" + (sol === null ? "illisible" : usd(sol)) + "</b>"
       + (this.cfg.simulation ? "\n🧪 Mode simulation : aucun ordre réel." : "");
     if (forum) {
       await this.tg("sendMessage", { chat_id: chat, parse_mode: "HTML", text: intro
         + "\n\n📈 <b>Trades d'Astro</b> : ses trades, avec le bouton pour entrer.\n💼 <b>Mes trades</b> : tes positions en direct, et de quoi les gérer."
         + "\n\n/test — essai sur son dernier trade, sans ordre réel" });
-      await this.envoyer("astro", "📈 Ici arrivent les trades d'Astro. Tu choisis d'entrer ou non, et combien tu risques.");
-      await this.envoyer("trades", "💼 Ici, une carte par position ouverte sur Bitunix, mise à jour en direct.\nStop, TP, break-even, clôture : tout se fait avec les boutons.");
+      await this.envoyer("astro", "Ici arrivent les trades d'Astro. Tu choisis d'entrer ou non, et combien tu risques.");
+      await this.envoyer("trades", "Ici, une carte par position ouverte sur Bitunix, mise à jour en direct.\nStop, TP, break-even, clôture : tout se fait avec les boutons.");
     } else {
       await this.tg("sendMessage", { chat_id: chat, parse_mode: "HTML", text: intro
         + "\n\nPour séparer Trades d'Astro et Mes trades : active les <b>Sujets</b> du groupe, mets-moi <b>administrateur</b> (droit « Gérer les sujets »), puis renvoie /start." });
@@ -319,21 +319,34 @@ export class Copieur extends DurableObject {
     this.e.offres[o.id] = o;
   }
 
-  alerte(s) {
-    const a = String(s.alerte || "").trim();
-    if (a) {
-      const b = a.split("\n\n");
-      if (b.length >= 2) return [b[0], b.slice(1, -1).join("\n\n"), b[b.length - 1]];
-    }
-    const sens = s.sens || "";
-    const t = [(sens === "long" ? "🟢" : "🔴") + " <b>" + h(baseDe(symboleDe(s.ticker))) + " : " + sens.toUpperCase() + "</b>"
-               + (s.statut === "intention" ? " — <i>a venir</i>" : "")];
-    if (s.entree) t.push("Entry : <b>" + px(s.entree) + "</b>");
-    else if (s.zone_entree) t.push("Entry : <b>" + h(s.zone_entree) + "</b>");
-    if (s.stop) t.push("Stop : <b>" + (s.stop_source === "estime" ? "~" : "") + px(s.stop) + "</b>"
-                       + ({ estime: " <i>(est. 0,9 %)</i>", chart: " <i>(chart)</i>" }[s.stop_source] || ""));
-    if (s.take_profits?.length) t.push("TP : " + s.take_profits.map(px).join(" · "));
-    return [t.join("\n"), h(s.resume || ""), s.url ? '<a href="' + h(s.url) + '">X</a>' : ""];
+  // Titre + échelle de prix triée du plus haut au plus bas, comme sur le graphique :
+  // short → stop, entrée, TP ; long → TP, entrée, stop. Le prix actuel se place à son rang.
+  titre(sens, sym, extra = "") {
+    return (sens === "long" ? "🟢" : "🔴") + " <b>" + h(baseDe(sym)) + "  " + String(sens || "").toUpperCase() + "</b>" + extra;
+  }
+
+  echelle(niveaux) {
+    const n = niveaux.filter(x => x && x.prix > 0);
+    n.sort((a, b) => b.prix - a.prix);
+    return n.map(x => x.nom + "   " + (x.gras === false ? x.texte : "<b>" + x.texte + "</b>") + (x.note ? "   <i>" + x.note + "</i>" : "")).join("\n");
+  }
+
+  resumeDe(s) {
+    const a = String(s.alerte || "").trim().split("\n\n");
+    if (a.length >= 3) return a.slice(1, -1).join("\n\n");
+    return h(s.resume || "");
+  }
+
+  niveauxOffre(s, live) {
+    const n = [];
+    const e = Number(s.entree) || Number(String(s.zone_entree || "").replace(/[^0-9.]+/g, " ").trim().split(" ")[0]);
+    if (s.stop) n.push({ nom: "Stop", prix: Number(s.stop), texte: (s.stop_source === "estime" ? "~" : "") + px(s.stop),
+                         note: s.stop_source === "estime" ? "estimé" : "" });
+    if (e) n.push({ nom: "Entry", prix: e, texte: s.entree ? px(s.entree) : h(s.zone_entree) });
+    (s.take_profits || []).slice(0, 4).forEach((t, i, a) => n.push({ nom: a.length > 1 ? "TP" + (i + 1) : "TP", prix: Number(t), texte: px(t) }));
+    if (live) n.push({ nom: "<i>Prix actuel</i>", prix: live, texte: "<i>" + px(live) + "</i>", gras: false,
+                       note: e ? pct((live - e) / e * 100) : "" });
+    return n;
   }
 
   soldeOffre(o, sol) { return o.test && (sol || 0) < 1 ? 1000 : sol; }
@@ -357,70 +370,75 @@ export class Copieur extends DurableObject {
 
   async carteOffre(o) {
     const s = o.signal, sens = s.sens, sym = symboleDe(s.ticker), stop = Number(s.stop);
-    const live = await this.prix(sym);
-    let [tete, resume, pied] = this.alerte(s);
-    if (o.test) tete = "🧪 <i>Test — aucun ordre réel</i>\n" + tete;
-    let direct = "";
+    const fini = ["prise", "refusee", "expiree"].includes(o.etape);
+    const live = fini ? null : await this.prix(sym);
+    const tete = this.titre(sens, sym, (s.statut === "intention" ? "   <i>à venir</i>" : "") + (o.test ? "   <i>test, sans ordre réel</i>" : ""));
+    const lignes = this.echelle(this.niveauxOffre(s, live));
+    let resume = this.resumeDe(s);
+    let etat = "";
     if (live) {
-      direct = "📡 <b>" + px(live) + "</b> sur Bitunix  <i>" + this.heure() + "</i>";
-      if (s.entree) direct += "\n" + pct((live - s.entree) / s.entree * 100) + " vs son entrée";
       const dist = (live - stop) / live * 100 * (sens === "long" ? 1 : -1);
-      direct += dist > 0 ? "  ·  stop à " + pct(dist, false) : "\n⛔ <b>Le prix a déjà passé le stop</b>";
+      etat = dist > 0 ? "<i>Stop à " + pct(dist, false) + " du prix  ·  " + this.heure() + "</i>" : "<b>Le prix a déjà passé le stop.</b>";
     }
     const bas = []; let boutons = [];
     const id = o.id;
     switch (o.etape) {
       case "proposee":
-        bas.push("<b>Tu rentres dans ce trade ?</b>");
-        boutons = [[bouton("✅ Oui, je rentre", "o:" + id), bouton("✖️ Non", "n:" + id)]];
+        bas.push("<b>Tu prends ce trade ?</b>");
+        boutons = [[bouton("Oui, j'entre", "o:" + id), bouton("Non", "n:" + id)]];
         break;
       case "montant": {
         const sol = this.soldeOffre(o, await this.solde());
         const p = await this.paire(sym).catch(() => ({ levMax: 100 }));
         const plafond = Math.min(live ? L.risqueMax(sens, live, stop, sol || 0, p.levMax) : 0, sol || 0);
-        bas.push("💰 Dispo <b>" + (sol === null ? "?" : usd(sol)) + "</b>  ·  risque max ≈ " + usd(plafond)
-                 + "\n<b>Combien tu risques ?</b> <i>(frais " + (o.frais ? "inclus" : "non inclus") + ")</i>");
+        bas.push("Disponible   <b>" + (sol === null ? "?" : usd(sol)) + "</b>\nRisque max   " + usd(plafond)
+                 + "\n\n<b>Combien tu risques ?</b>  <i>frais " + (o.frais ? "inclus" : "non inclus") + "</i>");
         const choix = this.cfg.risques.filter(r => r <= plafond).map(r => bouton(g(r) + " $", "r:" + id + ":" + g(r)));
         for (let i = 0; i < choix.length; i += 3) boutons.push(choix.slice(i, i + 3));
-        boutons.push([bouton("✏️ Autre montant", "a:" + id), bouton((o.frais ? "☑️" : "⬜") + " Frais inclus", "f:" + id)]);
-        boutons.push([bouton("↩️ Retour", "b:" + id), bouton("✖️ Non", "n:" + id)]);
+        boutons.push([bouton("Autre montant", "a:" + id), bouton(o.frais ? "Frais inclus ✓" : "Frais non inclus", "f:" + id)]);
+        boutons.push([bouton("Retour", "b:" + id), bouton("Non", "n:" + id)]);
         break;
       }
       case "confirmation": {
         const [d, err] = await this.devisOffre(o, live);
         if (err) {
-          bas.push("⚠️ " + h(err));
-          boutons = [[bouton("💰 Autre montant", "o:" + id), bouton("✖️ Annuler", "n:" + id)]];
+          bas.push("<b>Impossible :</b> " + h(err));
+          boutons = [[bouton("Autre montant", "o:" + id), bouton("Annuler", "n:" + id)]];
         } else {
           const be = d.be;
-          bas.push("<b>Risque " + g(o.risque) + " $</b> → perte au stop " + usd(d.perte_au_stop) + (o.frais ? "  <i>(frais inclus)</i>" : "")
-                   + "\n" + qt(d.qte) + " " + h(baseDe(sym)) + "  ·  " + d.levier + "x isolé  ·  marge " + usd(d.marge)
-                   + (be ? "\n🎯 Break-even : " + g(this.cfg.bePart * 100) + " % fermés à " + px(be.prix)
-                           + "  <i>(" + be.rr.toFixed(2).replace(".", ",") + " R)</i>" : ""));
-          boutons = [[bouton("✅ Entrer — risque " + g(o.risque) + " $", "c:" + id)],
-                     [bouton("💰 Autre montant", "o:" + id), bouton("✖️ Annuler", "n:" + id)]];
+          bas.push("<b>Risque " + g(o.risque) + " $</b>  <i>frais " + (o.frais ? "inclus" : "non inclus") + "</i>"
+                   + "\nPerte au stop   " + usd(d.perte_au_stop)
+                   + "\nTaille   " + qt(d.qte) + " " + h(baseDe(sym)) + "  ·  " + d.levier + "x isolé"
+                   + "\nMarge   " + usd(d.marge)
+                   + (be ? "\nBreak-even   " + g(this.cfg.bePart * 100) + " % à " + px(be.prix) + "  <i>" + be.rr.toFixed(2).replace(".", ",") + " R</i>" : ""));
+          boutons = [[bouton("Entrer  ·  " + g(o.risque) + " $", "c:" + id)],
+                     [bouton("Autre montant", "o:" + id), bouton("Annuler", "n:" + id)]];
         }
         break;
       }
-      case "envoi": bas.push("⏳ <b>Envoi de l'ordre…</b>"); break;
-      case "prise": bas.push("✅ <b>Entré</b> — risque " + g(o.risque || 0) + " $. Suivi dans 💼 <b>Mes trades</b>."); direct = ""; break;
-      case "refusee": bas.push("✖️ <i>Pas pris.</i>"); direct = ""; break;
-      case "expiree": bas.push("⌛ <i>Offre expirée.</i>"); direct = ""; break;
-      case "echec": bas.push("⚠️ <b>Ordre refusé</b> : " + h(o.erreur || "")); break;
+      case "envoi": bas.push("<i>Envoi de l'ordre…</i>"); break;
+      case "prise": bas.push("<b>Entré</b>  ·  risque " + g(o.risque || 0) + " $\n<i>Suivi dans Mes trades.</i>"); break;
+      case "refusee": bas.push("<i>Pas pris.</i>"); break;
+      case "expiree": bas.push("<i>Offre expirée.</i>"); break;
+      case "echec": bas.push("<b>Ordre refusé :</b> " + h(o.erreur || "")); break;
     }
+    const pied = (s.url ? '<a href="' + h(s.url) + '">Voir le post</a>' : "") + (s.date ? "  ·  <i>" + h(s.date) + "</i>" : "");
     const limite = o.photo ? 1024 : 4000;
-    const base = [tete, direct, bas.join("\n"), pied].filter(Boolean).join("\n\n").length;
-    const place = limite - base - 4;
+    const blocs = r => [tete, lignes, r, etat, bas.join("\n"), pied].filter(Boolean).join("\n\n");
+    const place = limite - blocs("").length - 4;
     if (resume && place < resume.length) {
       if (place > 60) {
         let c = resume.slice(0, place - 1);
         c = c.slice(0, c.lastIndexOf(" ") > 0 ? c.lastIndexOf(" ") : c.length);
-        const amp = c.lastIndexOf("&");
+        const amp = c.lastIndexOf("&"), lt = c.lastIndexOf("<");
         if (amp > c.length - 8) c = c.slice(0, amp);
-        resume = c + "…";
+        if (lt > c.lastIndexOf(">")) c = c.slice(0, lt);
+        resume = c.replace(/<(\/?)(b|i|a)[^>]*$/,"") + "…";
+        const ouverts = (resume.match(/<(b|i)>/g) || []).length - (resume.match(/<\/(b|i)>/g) || []).length;
+        if (ouverts > 0) resume = resume.replace(/<\/?(b|i)>/g, "");
       } else resume = "";
     }
-    return [[tete, resume, direct, bas.join("\n"), pied].filter(Boolean).join("\n\n").slice(0, limite), boutons];
+    return [blocs(resume).slice(0, limite), boutons];
   }
 
   async majOffre(o, force = false) {
@@ -458,7 +476,7 @@ export class Copieur extends DurableObject {
       c.position = pid;
     }
     this.e.copies[c.id] = c;
-    if (beErr) await this.envoyer("trades", "⚠️ Entré sur " + h(baseDe(sym)) + ", mais le TP break-even a été refusé : " + h(beErr) + "\nAjoute-le avec 🎯 sur la carte.");
+    if (beErr) await this.envoyer("trades", "Entré sur " + h(baseDe(sym)) + ", mais le TP break-even a été refusé : " + h(beErr) + "\nAjoute-le avec « Ajouter un TP » sur la carte.");
     return null;
   }
 
@@ -507,35 +525,40 @@ export class Copieur extends DurableObject {
 
   async cartePosition(pos, carte) {
     const sym = baseDe(pos.symbole), live = await this.prix(pos.symbole), copie = this.copieDe(pos);
-    const l = [(pos.test ? "🧪 <i>Test</i>  " : "") + (pos.sens === "long" ? "🟢" : "🔴") + " <b>" + h(sym) + " : " + pos.sens.toUpperCase()
-               + "</b>  ·  " + (pos.levier || "?") + "x" + (copie ? "  ·  <i>copié d'Astro</i>" : "")];
-    if (live && pos.entree)
-      l.push("Entry <b>" + px(pos.entree) + "</b>  →  📡 <b>" + px(live) + "</b>  <i>(" + pct((live - pos.entree) / pos.entree * 100) + ")</i>");
-    let ligne = (pos.pnl >= 0 ? "📈" : "📉") + " PnL <b>" + usd(pos.pnl, true) + "</b>";
-    if (copie?.risque) ligne += "  ·  " + (pos.pnl >= 0 ? "+" : "") + (pos.pnl / copie.risque).toFixed(2).replace(".", ",") + " R";
-    else if (pos.marge) ligne += "  ·  " + pct(pos.pnl / pos.marge * 100) + " de la marge";
-    l.push(ligne);
-    l.push("🛑 Stop <b>" + (pos.stop ? px(pos.stop) : "aucun ⚠️") + "</b>" + (pos.liq ? "  ·  liq " + px(pos.liq) : ""));
-    if (pos.tps.length) l.push("🎯 TP " + pos.tps.slice(0, 3).map(t => px(t.prix) + (t.qte ? " <i>(" + qt(t.qte) + ")</i>" : "")).join("  ·  "));
-    l.push(qt(pos.qte) + " " + h(sym) + (pos.marge ? "  ·  marge " + usd(pos.marge) : "") + "  ·  <i>" + this.heure() + "</i>");
+    const l = [this.titre(pos.sens, pos.symbole, "   " + (pos.levier || "?") + "x" + (pos.test ? "   <i>test</i>" : copie ? "   <i>copié d'Astro</i>" : ""))];
+    const n = [];
+    if (pos.stop) n.push({ nom: "Stop", prix: pos.stop, texte: px(pos.stop), note: pos.liq ? "liq " + px(pos.liq) : "" });
+    if (pos.entree) n.push({ nom: "Entry", prix: pos.entree, texte: px(pos.entree) });
+    pos.tps.slice(0, 4).forEach(t => n.push({ nom: "TP", prix: t.prix, texte: px(t.prix), note: t.qte ? qt(t.qte) + " " + h(sym) : "" }));
+    if (live) n.push({ nom: "<i>Prix actuel</i>", prix: live, texte: "<i>" + px(live) + "</i>", gras: false,
+                       note: pos.entree ? pct((live - pos.entree) / pos.entree * 100) : "" });
+    l.push("\n" + this.echelle(n));
+    if (!pos.stop) l.push("<b>Aucun stop sur cette position.</b>");
+    let ligne = "PnL   <b>" + usd(pos.pnl, true) + "</b>";
+    if (copie?.risque) ligne += "   " + (pos.pnl >= 0 ? "+" : "") + (pos.pnl / copie.risque).toFixed(2).replace(".", ",") + " R";
+    else if (pos.marge) ligne += "   " + pct(pos.pnl / pos.marge * 100) + " de la marge";
+    l.push("\n" + ligne);
+    l.push("Taille   " + qt(pos.qte) + " " + h(sym) + (pos.marge ? "  ·  marge " + usd(pos.marge) : ""));
+    l.push("<i>" + this.heure() + "</i>");
     const a = carte.action || {}, pid = pos.pid;
     let boutons;
     if (a.type === "fermer") {
       const p = await this.paire(pos.symbole).catch(() => ({ pas: 0 }));
       const q = a.part >= 100 ? pos.qte : L.caler(pos.qte * a.part / 100, p.pas);
-      l.push("\n❓ <b>" + (a.part >= 100 ? "Tout fermer" : "Fermer " + g(a.part) + " %") + "</b> (" + qt(q) + " " + h(sym) + ") au marché ?");
-      boutons = [[bouton("✅ Confirmer", "y:" + pid), bouton("↩️ Annuler", "z:" + pid)]];
+      l.push("\n<b>" + (a.part >= 100 ? "Tout fermer" : "Fermer " + g(a.part) + " %") + "</b> (" + qt(q) + " " + h(sym) + ") au marché ?");
+      boutons = [[bouton("Confirmer", "y:" + pid), bouton("Annuler", "z:" + pid)]];
     } else if (a.type === "tp") {
-      l.push("\n🎯 TP à <b>" + px(a.prix) + "</b> : quelle part fermer là ?");
-      boutons = [[["25 %", "25"], ["50 %", "50"], ["Tout", "100"]].map(([t, v]) => bouton(t, "q:" + pid + ":" + v)), [bouton("↩️ Annuler", "z:" + pid)]];
+      l.push("\nTP à <b>" + px(a.prix) + "</b> : quelle part fermer à ce prix ?");
+      boutons = [[["25 %", "25"], ["50 %", "50"], ["Tout", "100"]].map(([t, v]) => bouton(t, "q:" + pid + ":" + v)), [bouton("Annuler", "z:" + pid)]];
     } else {
-      boutons = [[bouton("🛑 Déplacer le stop", "s:" + pid), bouton("⚖️ Stop au BE", "e:" + pid)],
-                 [bouton("🎯 Ajouter un TP", "t:" + pid), ...(pos.tps.length ? [bouton("🗑 Annuler les TP", "u:" + pid)] : [])],
-                 [bouton("✂️ 25 %", "k:" + pid + ":25"), bouton("✂️ 50 %", "k:" + pid + ":50"), bouton("✖️ Tout fermer", "k:" + pid + ":100")]];
+      boutons = [[bouton("Déplacer le stop", "s:" + pid), bouton("Stop au BE", "e:" + pid)],
+                 [bouton("Ajouter un TP", "t:" + pid), ...(pos.tps.length ? [bouton("Annuler les TP", "u:" + pid)] : [])],
+                 [bouton("Fermer 25 %", "k:" + pid + ":25"), bouton("Fermer 50 %", "k:" + pid + ":50"), bouton("Tout fermer", "k:" + pid + ":100")]];
     }
     if (a.note) l.push("\n" + a.note);
     return [l.join("\n"), boutons];
   }
+
 
   async suivre(forcePid = null) {
     const lst = await this.lirePositions();
@@ -554,7 +577,7 @@ export class Copieur extends DurableObject {
       const copie = this.copieDe(pos);
       if (copie?.beId && !copie.bePris && pos.qte < carte.qte - 1e-12 && pos.tps.every(t => t.id !== copie.beId)) {
         copie.bePris = true;
-        await this.envoyer("trades", "🎯 <b>Break-even pris</b> sur " + h(baseDe(pos.symbole)) + " : " + g(this.cfg.bePart * 100)
+        await this.envoyer("trades", "<b>Break-even pris</b> sur " + h(baseDe(pos.symbole)) + " : " + g(this.cfg.bePart * 100)
           + " % fermés à " + px(copie.bePrix) + ". Le reste ne peut plus te faire perdre.", { reponseA: carte.message_id });
       }
       carte.qte = pos.qte; carte.dernier = pos;
@@ -566,8 +589,7 @@ export class Copieur extends DurableObject {
 
   async fermee(pid, carte) {
     const d = carte.dernier || {};
-    await this.editer(carte.message_id, (carte.test ? "🧪 <i>Test</i>  " : "") + "🏁 <b>" + h(baseDe(carte.symbole)) + " : " + carte.sens.toUpperCase()
-      + "</b> — position fermée" + (d.entree ? "\nEntry " + px(d.entree) : "") + "\nDernier PnL affiché : " + usd(d.pnl || 0, true)
+    await this.editer(carte.message_id, this.titre(carte.sens, carte.symbole, "   <i>fermée</i>" + (carte.test ? "   <i>test</i>" : "")) + "\n" + (d.entree ? "\nEntry   " + px(d.entree) : "") + "\nDernier PnL   " + usd(d.pnl || 0, true)
       + "\n<i>Résultat exact dans l'app Bitunix.</i>", [], false, true);
     for (const [cid, c] of Object.entries(this.e.copies)) {
       if (c.position !== pid) continue;
@@ -597,7 +619,7 @@ export class Copieur extends DurableObject {
         if (pos.test && this.e.tests[pid]) this.e.tests[pid].qty = Number((pos.qte - q).toFixed(10));
       }
     } catch (e) { return e.message; }
-    await this.envoyer("trades", "✂️ " + (raison ? raison + "\n→ " : "") + "Fermé <b>" + qt(q) + " " + h(baseDe(pos.symbole)) + "</b> au marché.",
+    await this.envoyer("trades", "" + (raison ? raison + "\n→ " : "") + "Fermé <b>" + qt(q) + " " + h(baseDe(pos.symbole)) + "</b> au marché.",
                        { reponseA: carte.message_id });
     return null;
   }
@@ -613,7 +635,7 @@ export class Copieur extends DurableObject {
       prix = L.caler(prix, p.tick);
       if (pos.test) this.e.tests[pid].sl = prix; else await this.bx.deplacerStop(pos.symbole, pid, prix);
     } catch (e) { return e.message; }
-    carte.action = { note: "✅ Stop déplacé à <b>" + px(prix) + "</b>" };
+    carte.action = { note: "Stop déplacé à <b>" + px(prix) + "</b>" };
     return null;
   }
 
@@ -639,7 +661,7 @@ export class Copieur extends DurableObject {
       prix = L.calerLoin(prix, p.tick, pos.sens);
       const id = await this.bxPour(pos.test).limiteReduce(pos.symbole, pos.sens === "long" ? "SELL" : "BUY", q, prix);
       if (pos.test) (this.e.tests[pid].tps ||= []).push({ id, prix, qte: q });
-      carte.action = { note: "✅ TP posé : " + qt(q) + " à <b>" + px(prix) + "</b>" };
+      carte.action = { note: "TP posé : " + qt(q) + " à <b>" + px(prix) + "</b>" };
     } catch (e) { return e.message; }
     return null;
   }
@@ -653,7 +675,7 @@ export class Copieur extends DurableObject {
       try { if (!pos.test) await this.bx.annuler(pos.symbole, t.id); n++; } catch {}
     }
     if (pos.test && this.e.tests[pid]) this.e.tests[pid].tps = [];
-    carte.action = { note: "🗑 " + n + " TP annulé" + (n > 1 ? "s" : "") };
+    carte.action = { note: n + " TP annulé" + (n > 1 ? "s" : "") };
     return null;
   }
 
@@ -675,11 +697,11 @@ export class Copieur extends DurableObject {
           const voulu = L.caler(c.qteInit * part / 100, p.pas);
           err = await this.actFermer(c.position, pos.qte ? Math.min(100, voulu / pos.qte * 100) : 100, "Astro ferme " + g(part) + " %" + lien);
         }
-        if (err) await this.envoyer("trades", "⚠️ Astro ferme une partie, mais ma fermeture a échoué : " + h(err) + "\nFerme avec les boutons de la carte.", { reponseA: carte.message_id });
+        if (err) await this.envoyer("trades", "Astro ferme une partie, mais ma fermeture a échoué : " + h(err) + "\nFerme avec les boutons de la carte.", { reponseA: carte.message_id });
       } else {
-        await this.envoyer("trades", "💬 Astro prend des profits sur " + h(baseDe(sym)) + " sans dire combien." + lien
+        await this.envoyer("trades", "Astro prend des profits sur " + h(baseDe(sym)) + " sans dire combien." + lien
           + "\n<i>" + h(String(s.resume || "").slice(0, 220)) + "</i>\n\n<b>Tu fermes une partie ?</b>",
-          { boutons: [[["✂️ 25 %", "25"], ["✂️ 50 %", "50"], ["✖️ Tout", "100"]].map(([t, v]) => bouton(t, "k:" + c.position + ":" + v))], reponseA: carte.message_id });
+          { boutons: [[["Fermer 25 %", "25"], ["Fermer 50 %", "50"], ["Tout fermer", "100"]].map(([t, v]) => bouton(t, "k:" + c.position + ":" + v))], reponseA: carte.message_id });
       }
     }
   }
@@ -718,7 +740,7 @@ export class Copieur extends DurableObject {
     let err = null;
     if (saisie.type === "stop") err = await this.actStop(saisie.pid, v);
     else carte.action = { type: "tp", prix: v };
-    if (err) carte.action = { note: "⚠️ " + h(err) };
+    if (err) carte.action = { note: "<b>Erreur :</b> " + h(err) };
     await this.suivre(saisie.pid);
   }
 
@@ -739,7 +761,7 @@ export class Copieur extends DurableObject {
     else if (action === "r") { o.risque = Number(parts[2]); o.etape = "confirmation"; }
     else if (action === "a") {
       await this.repondre(cb);
-      return this.demander("astro", "✏️ Combien de $ risques-tu ? <i>Réponds à ce message, ex : 25</i>", { type: "montant", offre: o.id, sujet: "astro" });
+      return this.demander("astro", "Combien de $ risques-tu ? <i>Réponds à ce message, ex : 25</i>", { type: "montant", offre: o.id, sujet: "astro" });
     } else if (action === "c") {
       if (o.etape !== "confirmation") return this.repondre(cb, "Choisis d'abord le montant.");
       o.etape = "envoi";
@@ -766,18 +788,18 @@ export class Copieur extends DurableObject {
     } else if (action === "z") carte.action = null;
     else if (action === "s") {
       await this.repondre(cb);
-      return this.demander("trades", "🛑 Nouveau stop pour " + h(baseDe(pos.symbole)) + " " + pos.sens.toUpperCase()
+      return this.demander("trades", "Nouveau stop pour " + h(baseDe(pos.symbole)) + " " + pos.sens.toUpperCase()
         + " ? <i>Réponds avec le prix (actuel " + px(await this.prix(pos.symbole)) + ")</i>", { type: "stop", pid, sujet: "trades" });
     } else if (action === "t") {
       await this.repondre(cb);
-      return this.demander("trades", "🎯 À quel prix, le TP sur " + h(baseDe(pos.symbole)) + " ? <i>Réponds avec le prix</i>", { type: "tp", pid, sujet: "trades" });
+      return this.demander("trades", "À quel prix, le TP sur " + h(baseDe(pos.symbole)) + " ? <i>Réponds avec le prix</i>", { type: "tp", pid, sujet: "trades" });
     } else if (action === "q") {
       const a = carte.action || {};
       if (a.type === "tp") { carte.action = null; err = await this.actTp(pid, a.prix, Number(parts[2])); }
     } else if (action === "e") err = await this.actBe(pid);
     else if (action === "u") err = await this.actAnnulerTp(pid);
-    if (err) carte.action = { note: "⚠️ " + h(err) };
-    await this.repondre(cb, err ? "⚠️ " + err : info, !!err);
+    if (err) carte.action = { note: "<b>Erreur :</b> " + h(err) };
+    await this.repondre(cb, err ? "Erreur : " + err : info, !!err);
     await this.suivre(pid);
   }
 
