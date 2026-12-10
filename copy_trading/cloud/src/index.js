@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.13";
+const VERSION = "2026-12-10.14";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -483,13 +483,16 @@ export class Copieur extends DurableObject {
       const item = { nom: "SL", prix: st, texte: px(st), note: "entrée partielle " + g(this.cfg.partielPct * 100) + " %" };
       if (k >= 0) niveaux[k] = item; else niveaux.push(item);
     }
-    if (live && s.stop && !partiel && !posOuv) {
-      const be = L.breakEven(sens, live, Number(s.stop), 1, this.cfg.bePart, true);
-      if (be) {
-        const p = await this.paire(sym).catch(() => null);
-        const bp = p ? L.calerLoin(be.prix, p.tick, sens) : be.prix;
-        niveaux.push({ nom: "TP break-even (" + g(this.cfg.bePart * 100) + " %)", prix: bp, texte: px(bp) });
+    // TP break-even qui correspond au choix en cours : SL d'Astro (Oui) ou SL à 5 %
+    // (Entrée partielle) ; sur un ajout, calculé sur toute la position une fois le montant choisi.
+    if (live && s.stop) {
+      let bp = null;
+      if (o.etape === "confirmation") { const [dv] = await this.devisOffre(o, live); bp = dv?.be?.prix || null; }
+      if (!bp) {
+        const be = L.breakEven(sens, live, this.stopOffre(o, live), 1, this.cfg.bePart, true);
+        if (be) { const p = await this.paire(sym).catch(() => null); bp = p ? L.calerLoin(be.prix, p.tick, sens) : be.prix; }
       }
+      if (bp) niveaux.push({ nom: "TP break-even (" + g(this.cfg.bePart * 100) + " %)", prix: bp, texte: px(bp) });
     }
     const eA = Number(s.entree) || null;
     const prix = this.echelle(niveaux) + (live ? "\n\nPrix actuel : <b>" + px(live) + " $</b>"
