@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.17";
+const VERSION = "2026-12-10.18";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -623,7 +623,7 @@ export class Copieur extends DurableObject {
     }
     o.ajout = true;
     if (stopErr) await this.envoyer("trades", "<b>Attention :</b> ajout fait sur " + h(baseDe(sym)) + ", mais le SL de la position n'a pas pu être posé : "
-      + h(stopErr) + "\nPose-le avec « Déplacer le SL » (" + px(d.stop) + " $).");
+      + h(stopErr) + "\nPose-le à " + px(d.stop) + " $ dans Bitunix.");
     return null;
   }
 
@@ -737,7 +737,7 @@ export class Copieur extends DurableObject {
       for (let i = 0; i < nums.length; i += 3) boutons.push(nums.slice(i, i + 3));
       boutons.push([bouton("Tous", "x:" + pid + ":tous"), bouton("Retour", "z:" + pid)]);
     } else {
-      boutons = [[bouton("Déplacer le SL", "s:" + pid), bouton(this.aBe(pos, carte) ? "TP break-even ✓" : "TP break-even", "e:" + pid)],
+      boutons = [[bouton(this.aBe(pos, carte) ? "TP break-even ✓" : "TP break-even", "e:" + pid)],
                  [bouton("Ajouter un TP", "t:" + pid), ...(pos.tps.length ? [bouton("Annuler un TP", "w:" + pid)] : [])],
                  [bouton("Fermer 25 %", "k:" + pid + ":25"), bouton("Fermer 50 %", "k:" + pid + ":50"), bouton("Fermer … %", "m:" + pid)],
                  [bouton("Tout fermer", "k:" + pid + ":100")]];
