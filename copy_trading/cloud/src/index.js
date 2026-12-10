@@ -345,7 +345,7 @@ export class Copieur extends DurableObject {
   echelle(niveaux) {
     const n = niveaux.filter(x => x && x.prix > 0);
     n.sort((a, b) => b.prix - a.prix);
-    return n.map(x => x.nom + " : <b>" + x.texte + "</b>").join("\n");
+    return n.map(x => x.nom + " : <b>" + x.texte + "</b>" + (x.note ? "  <i>(" + x.note + ")</i>" : "")).join("\n");
   }
 
   resumeDe(s) {
@@ -354,12 +354,20 @@ export class Copieur extends DurableObject {
     return h(s.resume || "");
   }
 
+  // Parenthèse de l'alerte Astro Alerts pour une ligne ("Entry : 48 828 (chart)" → "chart").
+  sourceDe(s, libelle) {
+    const tete = String(s.alerte || "").split("\n\n")[0].replace(/<[^>]+>/g, "");
+    const l = tete.split("\n").find(x => x.trim().toLowerCase().startsWith(libelle.toLowerCase()));
+    const m = l && l.match(/\(([^)]+)\)\s*$/);
+    return m ? m[1].replace(/^est\./, "estimé") : "";
+  }
+
   niveauxOffre(s, live) {
     const n = [];
     const e = Number(s.entree) || Number(String(s.zone_entree || "").replace(/[^0-9.]+/g, " ").trim().split(" ")[0]);
     if (s.stop) n.push({ nom: "Stop", prix: Number(s.stop), texte: (s.stop_source === "estime" ? "~" : "") + px(s.stop),
-                         note: s.stop_source === "estime" ? "estimé" : "" });
-    if (e) n.push({ nom: "Entry", prix: e, texte: s.entree ? px(s.entree) : h(s.zone_entree) });
+                         note: this.sourceDe(s, "Stop") || ({ estime: "estimé 0,9 %", chart: "chart" }[s.stop_source] || "") });
+    if (e) n.push({ nom: "Entry", prix: e, texte: s.entree ? px(s.entree) : h(s.zone_entree), note: this.sourceDe(s, "Entry") });
     return n;
   }
 
@@ -400,7 +408,9 @@ export class Copieur extends DurableObject {
         niveaux.push({ nom: "TP break-even (" + g(this.cfg.bePart * 100) + " %)", prix: bp, texte: px(bp) });
       }
     }
-    const prix = this.echelle(niveaux) + (live ? "\n\nPrix actuel : <b>" + px(live) + "</b>" : "");
+    const eA = Number(s.entree) || null;
+    const prix = this.echelle(niveaux) + (live ? "\n\nPrix actuel : <b>" + px(live) + "</b>"
+      + (eA ? "  <i>(" + pct((live - eA) / eA * 100) + " vs son entry)</i>" : "") : "");
     const bas = []; let boutons = [];
     const id = o.id;
     switch (o.etape) {
