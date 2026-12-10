@@ -318,8 +318,9 @@ export class Copieur extends DurableObject {
     if (!tid || this.e.vus.includes(tid)) return;
     this.e.vus = [...this.e.vus, tid].slice(-300);
     s.recu = Date.now();
-    this.e.dernier = s.stop && ["ouverture", "intention"].includes(s.statut) ? s : (this.e.dernier || null);
-    if (["ouverture", "intention"].includes(s.statut) && s.stop) await this.proposer(s);
+    // Seules les vraies entrées (Astro est rentré) sont proposées ; « à venir » et prédictions ignorés.
+    this.e.dernier = s.stop && s.statut === "ouverture" ? s : (this.e.dernier || null);
+    if (s.statut === "ouverture" && s.stop) await this.proposer(s);
     else if (["en_cours", "cloture"].includes(s.statut)) await this.clotureAstro(s);
   }
 
