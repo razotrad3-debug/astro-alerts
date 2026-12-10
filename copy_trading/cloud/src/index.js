@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.15";
+const VERSION = "2026-12-10.16";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -725,11 +725,20 @@ export class Copieur extends DurableObject {
       boutons = [[bouton("Confirmer", "y:" + pid), bouton("Annuler", "z:" + pid)]];
     } else if (a.type === "tp") {
       l.push("\nTP à <b>" + px(a.prix) + " $</b> : quelle part fermer à ce prix ?");
-      boutons = [[["25 %", "25"], ["50 %", "50"], ["Tout", "100"]].map(([t, v]) => bouton(t, "q:" + pid + ":" + v)), [bouton("Annuler", "z:" + pid)]];
+      boutons = [[["25 %", "25"], ["50 %", "50"], ["Tout", "100"]].map(([t, v]) => bouton(t, "q:" + pid + ":" + v)),
+                 [bouton("Autre %", "v:" + pid), bouton("Annuler", "z:" + pid)]];
+    } else if (a.type === "annulerTp") {
+      // Un bouton par TP (même numérotation que la carte), plus « Tous ».
+      l.push("\nQuel TP annuler ?");
+      const nums = lignesTp.map((_, i) => bouton("TP" + (i + 1), "x:" + pid + ":" + i));
+      boutons = [];
+      for (let i = 0; i < nums.length; i += 3) boutons.push(nums.slice(i, i + 3));
+      boutons.push([bouton("Tous", "x:" + pid + ":tous"), bouton("Retour", "z:" + pid)]);
     } else {
       boutons = [[bouton("Déplacer le SL", "s:" + pid), bouton(this.aBe(pos, carte) ? "TP break-even ✓" : "TP break-even", "e:" + pid)],
-                 [bouton("Ajouter un TP", "t:" + pid), ...(pos.tps.length ? [bouton("Annuler les TP", "u:" + pid)] : [])],
-                 [bouton("Fermer 25 %", "k:" + pid + ":25"), bouton("Fermer 50 %", "k:" + pid + ":50"), bouton("Tout fermer", "k:" + pid + ":100")]];
+                 [bouton("Ajouter un TP", "t:" + pid), ...(pos.tps.length ? [bouton("Annuler un TP", "w:" + pid)] : [])],
+                 [bouton("Fermer 25 %", "k:" + pid + ":25"), bouton("Fermer 50 %", "k:" + pid + ":50"), bouton("Fermer … %", "m:" + pid)],
+                 [bouton("Tout fermer", "k:" + pid + ":100")]];
     }
     if (a.note) l.push("\n" + a.note);
     return [l.join("\n"), boutons];
@@ -916,6 +925,23 @@ export class Copieur extends DurableObject {
     return null;
   }
 
+  // Annule le TP n° i (même tri que la carte : du plus proche au plus loin de l'entrée).
+  async actAnnulerUnTp(pid, i) {
+    const [carte, pos] = this.pos(pid);
+    if (!pos) return "position introuvable";
+    const sg = pos.sens === "long" ? 1 : -1;
+    const t = [...pos.tps].sort((a, b) => sg * (a.prix - b.prix))[i];
+    if (!t) return "ce TP n'existe plus";
+    try {
+      if (pos.test) this.e.tests[pid].tps = (this.e.tests[pid].tps || []).filter(x => x.id !== t.id);
+      else await this.bx.annuler(pos.symbole, t.id);
+    } catch (e) { return e.message; }
+    const copie = this.copieDe(pos);
+    const b = copie?.bePrix || carte.bePrix;
+    if (b && Math.abs(t.prix - b) < 1e-9 * b + 1e-9) { if (copie) { copie.beId = ""; copie.bePrix = null; } else carte.bePrix = null; }
+    return null;
+  }
+
   async clotureAstro(s) {
     const sym = symboleDe(s.ticker);
     let part = s.cloture_pct;
@@ -985,6 +1011,11 @@ export class Copieur extends DurableObject {
     if (!carte) return;
     let err = null;
     if (saisie.type === "stop") err = await this.actStop(saisie.pid, v);
+    else if (saisie.type === "fermer" || saisie.type === "partTp") {
+      if (v > 100) err = "le pourcentage doit être entre 1 et 100";
+      else if (saisie.type === "fermer") carte.action = { type: "fermer", part: v };
+      else err = await this.actTp(saisie.pid, saisie.prix, v);
+    }
     else carte.action = { type: "tp", prix: v };
     if (err) carte.action = { note: "<b>Erreur :</b> " + h(err) };
     await this.suivre(saisie.pid);
@@ -998,7 +1029,7 @@ export class Copieur extends DurableObject {
     if (!this.proprio(cb.from)) return this.repondre(cb, "Réservé au propriétaire du compte.", true);
     const parts = String(cb.data || "").split(":");
     const [action, ident] = parts;
-    if ("kyzsetqu".includes(action) && action.length === 1) return this.clicPosition(cb, action, ident, parts);
+    if ("kyzsetquwxmv".includes(action) && action.length === 1) return this.clicPosition(cb, action, ident, parts);
     const o = this.e.offres[ident];
     if (!o || !ACTIVES.includes(o.etape)) return this.repondre(cb, "Cette offre est terminée.");
     if (action === "n") {
@@ -1054,6 +1085,19 @@ export class Copieur extends DurableObject {
       if (a.type === "tp") { carte.action = null; err = await this.actTp(pid, a.prix, Number(parts[2])); }
     } else if (action === "e") err = await this.actTpBe(pid);
     else if (action === "u") err = await this.actAnnulerTp(pid);
+    else if (action === "w") carte.action = { type: "annulerTp" };
+    else if (action === "x") { carte.action = null; err = parts[2] === "tous" ? await this.actAnnulerTp(pid) : await this.actAnnulerUnTp(pid, Number(parts[2])); }
+    else if (action === "m") {
+      await this.repondre(cb);
+      return this.demander("trades", "Quel pourcentage de " + h(baseDe(pos.symbole)) + " " + pos.sens.toUpperCase()
+        + " fermer ? <i>Réponds avec un nombre entre 1 et 100</i>", { type: "fermer", pid, sujet: "trades" });
+    } else if (action === "v") {
+      const a = carte.action || {};
+      if (a.type !== "tp") return this.repondre(cb);
+      await this.repondre(cb);
+      return this.demander("trades", "Quelle part fermer au TP de " + px(a.prix) + " $ ? <i>Réponds avec un nombre entre 1 et 100</i>",
+        { type: "partTp", pid, prix: a.prix, sujet: "trades" });
+    }
     if (err) carte.action = { note: "<b>Erreur :</b> " + h(err) };
     await this.repondre(cb, err ? "Erreur : " + err : info, !!err);
     await this.suivre(pid);
