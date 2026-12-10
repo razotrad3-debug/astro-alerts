@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.4";
+const VERSION = "2026-12-10.5";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -308,7 +308,7 @@ export class Copieur extends DurableObject {
     this.e.chat = chat;
     let sujets = this.e.chatSujets === chat ? { ...this.e.sujets } : {};
     let forum = true;
-    for (const [cle, nom, couleur] of [["astro", "📈 Trades d'Astro", 0x6FB9F0], ["trades", "💼 Mes trades", 0x8EEE98]]) {
+    for (const [cle, nom, couleur] of [["astro", "Trades d'Astro", 0x6FB9F0], ["trades", "Mes trades", 0x8EEE98]]) {
       if (sujets[cle]) continue;
       const r = await this.tg("createForumTopic", { chat_id: chat, name: nom, icon_color: couleur });
       if (r?.message_thread_id) sujets[cle] = r.message_thread_id; else forum = false;
@@ -365,7 +365,7 @@ export class Copieur extends DurableObject {
   echelle(niveaux) {
     const n = niveaux.filter(x => x && x.prix > 0);
     n.sort((a, b) => b.prix - a.prix);
-    return n.map(x => x.nom + " : <b>" + x.texte + "</b>" + (x.note ? "  <i>(" + x.note + ")</i>" : "")).join("\n");
+    return n.map(x => x.nom + " : <b>" + x.texte + " $</b>" + (x.note ? "  <i>(" + x.note + ")</i>" : "")).join("\n");
   }
 
   resumeDe(s) {
@@ -429,7 +429,7 @@ export class Copieur extends DurableObject {
       }
     }
     const eA = Number(s.entree) || null;
-    const prix = this.echelle(niveaux) + (live ? "\n\nPrix actuel : <b>" + px(live) + "</b>"
+    const prix = this.echelle(niveaux) + (live ? "\n\nPrix actuel : <b>" + px(live) + " $</b>"
       + (eA ? "  <i>(" + pct((live - eA) / eA * 100) + " vs son entry)</i>" : "") : "");
     const bas = []; let boutons = [];
     const id = o.id;
@@ -574,14 +574,25 @@ export class Copieur extends DurableObject {
     const n = [];
     if (pos.stop) n.push({ nom: "Stop", prix: pos.stop, texte: px(pos.stop) });
     if (pos.entree) n.push({ nom: "Entry", prix: pos.entree, texte: px(pos.entree) });
+    // TP : le break-even porte son nom, les autres sont numérotés TP1, TP2… du plus
+    // proche au plus loin de l'entrée. Entre parenthèses : ce que ce TP rapporte (frais déduits).
     const bePrix = this.copieDe(pos)?.bePrix || carte.bePrix;
-    pos.tps.slice(0, 4).forEach(t => n.push({ nom: bePrix && Math.abs(t.prix - bePrix) < 1e-9 * bePrix + 1e-9 ? "TP break-even (" + g(this.cfg.bePart * 100) + " %)"
-      : "TP" + (t.qte && pos.qte ? " (" + g(Math.round(t.qte / pos.qte * 100)) + " %)" : ""), prix: t.prix, texte: px(t.prix) }));
+    const sg = pos.sens === "long" ? 1 : -1;
+    const estBe = t => bePrix && Math.abs(t.prix - bePrix) < 1e-9 * bePrix + 1e-9;
+    const gainTp = t => t.qte * sg * (t.prix - pos.entree) - t.qte * pos.entree * L.TAKER - t.qte * t.prix * L.MAKER;
+    const part = t => t.qte && pos.qte ? " (" + g(Math.round(t.qte / pos.qte * 100)) + " %)" : "";
+    let k = 0;
+    [...pos.tps].sort((a, b) => sg * (a.prix - b.prix)).slice(0, 5).forEach(t => n.push({
+      nom: (estBe(t) ? "TP break-even" : "TP" + (++k)) + part(t), prix: t.prix, texte: px(t.prix),
+      note: pos.entree && t.qte ? L.usd(gainTp(t), true) : "" }));
     l.push("\n" + this.echelle(n));
-    if (live) l.push("\nPrix actuel : <b>" + px(live) + "</b>");
-    l.push("\nPnL : <b>" + usd(pos.pnl, true) + "</b>");
+    const ligneP = [];
+    if (live) ligneP.push("Prix actuel : <b>" + px(live) + " $</b>"
+      + (pos.entree ? "  <i>(" + pct(sg * (live - pos.entree) / pos.entree * 100) + ")</i>" : ""));
+    ligneP.push("PnL : <b>" + L.usd(pos.pnl, true) + "</b>");
+    l.push("\n" + ligneP.join("\n"));
     const r = this.risqueRestant(pos);
-    l.push("Risque : <b>" + (r === null ? "aucun stop" : r === 0 ? "0 USDT</b>  <i>(stop en gain)</i><b>" : usd(r)) + "</b>");
+    l.push("\nRisque : <b>" + (r === null ? "aucun stop" : r === 0 ? "0 $</b>  <i>(stop en gain)</i><b>" : L.usd(r)) + "</b>");
     const a = carte.action || {}, pid = pos.pid;
     let boutons;
     if (a.type === "fermer") {
@@ -590,7 +601,7 @@ export class Copieur extends DurableObject {
       l.push("\n<b>" + (a.part >= 100 ? "Tout fermer" : "Fermer " + g(a.part) + " %") + "</b>, soit " + this.usdt(q, live || pos.entree) + ", au marché ?");
       boutons = [[bouton("Confirmer", "y:" + pid), bouton("Annuler", "z:" + pid)]];
     } else if (a.type === "tp") {
-      l.push("\nTP à <b>" + px(a.prix) + "</b> : quelle part fermer à ce prix ?");
+      l.push("\nTP à <b>" + px(a.prix) + " $</b> : quelle part fermer à ce prix ?");
       boutons = [[["25 %", "25"], ["50 %", "50"], ["Tout", "100"]].map(([t, v]) => bouton(t, "q:" + pid + ":" + v)), [bouton("Annuler", "z:" + pid)]];
     } else {
       boutons = [[bouton("Déplacer le stop", "s:" + pid), bouton("TP break-even", "e:" + pid)],
@@ -714,7 +725,7 @@ export class Copieur extends DurableObject {
       if (pos.test) (this.e.tests[pid].tps ||= []).push({ id, prix, qte: q });
       if (copie) { copie.beId = id; copie.bePrix = prix; copie.bePris = false; }
       else carte.bePrix = prix;
-      carte.action = { note: "TP break-even posé : " + g(this.cfg.bePart * 100) + " % à <b>" + px(prix) + "</b>" };
+      carte.action = { note: "TP break-even ajouté." };
     } catch (e) { return e.message; }
     return null;
   }
@@ -732,7 +743,7 @@ export class Copieur extends DurableObject {
       prix = L.calerLoin(prix, p.tick, pos.sens);
       const id = await this.bxPour(pos.test).limiteReduce(pos.symbole, pos.sens === "long" ? "SELL" : "BUY", q, prix);
       if (pos.test) (this.e.tests[pid].tps ||= []).push({ id, prix, qte: q });
-      carte.action = { note: "TP posé : " + this.usdt(q, prix) + " à <b>" + px(prix) + "</b>" };
+      carte.action = { note: "TP ajouté." };
     } catch (e) { return e.message; }
     return null;
   }
