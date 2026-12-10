@@ -65,7 +65,15 @@ Ne confonds pas la zone de stop avec les rectangles de contexte qu'il trace
 (POI, VAH, gap zone) : ceux-la portent un nom ecrit dedans et commencent
 souvent bien avant la bougie d'entree. Si tu n'arrives pas a isoler le bord
 de la zone de stop avec certitude, mets stop_loss a null. Un stop absent est
-rattrape par le programme ; un stop faux part en alerte.
+rattrape par le programme (stop estime) ; un stop faux part en alerte.
+
+UN STOP N'EXISTE SUR LE CHART QUE S'IL EST TRACE
+Mets stop_trace = true UNIQUEMENT si le graphique montre, pour CE trade, la
+zone de stop d'un outil de position TradingView, ou une ligne/etiquette
+ecrite "SL", "Stop", "Stop loss" ou "Invalidation". Une simple etiquette de
+prix sur l'axe de droite (plus haut, prix courant, niveau d'un ordre, ligne
+"Short limits", "Short Entry", "Filled") n'est PAS un stop. Sans stop trace
+et sans stop ecrit dans le texte : stop_loss = null, stop_trace = false.
 
 PIEGE MAJEUR : une boite de position tracee sur le graphique montre tres
 souvent un trade PASSE ou une projection, pas celui qui est annonce dans le
@@ -228,6 +236,10 @@ _OUTIL = {
                 "type": ["number", "null"],
                 "description": "Prix du stop : bord EXTERIEUR de la zone de stop de l'outil de position (au-dessus de l'entree sur un short, en dessous sur un long), ou prix annonce dans le texte. null si tu ne peux pas le lire avec certitude — ne le devine jamais.",
             },
+            "stop_trace": {
+                "type": "boolean",
+                "description": "true seulement si un stop est VISIBLEMENT trace pour ce trade : zone de stop d'un outil de position, ou ligne/etiquette ecrite SL / Stop / Invalidation. Une etiquette de prix sur l'axe n'en est pas un.",
+            },
             "take_profits": {
                 "type": "array",
                 "items": {"type": "number"},
@@ -275,7 +287,7 @@ _OUTIL = {
         },
         "required": [
             "position_annoncee", "ticker", "sens", "entree", "zone_entree",
-            "stop_loss", "take_profits", "levier", "taille", "exchange",
+            "stop_loss", "stop_trace", "take_profits", "levier", "taille", "exchange",
             "timeframe", "pnl", "cloture_pct", "statut", "confiance", "indices", "resume",
         ],
     },
@@ -656,6 +668,11 @@ def _completer_stop(analyse: dict, tweet: dict) -> dict:
 
     stop = analyse.get("stop_loss")
     hors = analyse.get("chiffres_hors_texte") or []
+
+    if stop is not None and "stop" in hors and not analyse.get("stop_trace"):
+        print("[vision] stop " + str(stop) + " lu sur l'image sans stop trace : ecarte, on estime.")
+        analyse["stop_ecarte"] = stop
+        stop = None
 
     if stop is not None and entree:
         bon_cote = stop > entree if sens == "short" else stop < entree
