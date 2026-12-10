@@ -9,7 +9,9 @@
 import { DurableObject } from "cloudflare:workers";
 import * as L from "./lib.js";
 
-const { h, px, qt, usd, pct, baseDe, symboleDe, bouton, g } = L;
+const { h, px, qt, pct, baseDe, symboleDe, bouton, g } = L;
+// Tous les montants affichés en USDT.
+const usd = (x, signe = false) => L.usd(x, signe).replace(" $", " USDT");
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -326,7 +328,7 @@ export class Copieur extends DurableObject {
   }
 
   // Montant d'une quantité en USDT (taille notionnelle au prix donné).
-  usdt(qte, prix) { const v = Number(qte) * Number(prix); return (v >= 100 ? usd(v).replace(/,\d\d \$$/, "") : usd(v).replace(" $", "")) + " USDT"; }
+  usdt(qte, prix) { const v = Number(qte) * Number(prix); return (v >= 100 ? L.usd(v).replace(/,\d\d \$$/, "") : L.usd(v).replace(" $", "")) + " USDT"; }
 
   echelle(niveaux) {
     const n = niveaux.filter(x => x && x.prix > 0);
@@ -396,7 +398,7 @@ export class Copieur extends DurableObject {
         const plafond = Math.min(live ? L.risqueMax(sens, live, stop, sol || 0, p.levMax) : 0, sol || 0);
         bas.push("Disponible : <b>" + (sol === null ? "?" : usd(sol)) + "</b>\nRisque max : " + usd(plafond)
                  + "\n\n<b>Combien tu risques ?</b>  <i>frais " + (o.frais ? "inclus" : "non inclus") + "</i>");
-        const choix = this.cfg.risques.filter(r => r <= plafond).map(r => bouton(g(r) + " $", "r:" + id + ":" + g(r)));
+        const choix = this.cfg.risques.filter(r => r <= plafond).map(r => bouton(g(r) + " USDT", "r:" + id + ":" + g(r)));
         for (let i = 0; i < choix.length; i += 3) boutons.push(choix.slice(i, i + 3));
         boutons.push([bouton("Autre montant", "a:" + id), bouton(o.frais ? "Frais inclus ✓" : "Frais non inclus", "f:" + id)]);
         boutons.push([bouton("Retour", "b:" + id), bouton("Non", "n:" + id)]);
@@ -409,19 +411,19 @@ export class Copieur extends DurableObject {
           boutons = [[bouton("Autre montant", "o:" + id), bouton("Annuler", "n:" + id)]];
         } else {
           const be = d.be;
-          bas.push("<b>Risque " + g(o.risque) + " $</b>  <i>frais " + (o.frais ? "inclus" : "non inclus") + "</i>"
+          bas.push("<b>Risque " + g(o.risque) + " USDT</b>  <i>frais " + (o.frais ? "inclus" : "non inclus") + "</i>"
                    + "\nPerte au stop : " + usd(d.perte_au_stop)
                    + "\nTaille : " + this.usdt(d.qte, live)
                    + "\nLevier : " + d.levier + "x isolé"
                    + "\nMarge : " + usd(d.marge)
                    + (be ? "\nBreak-even : " + g(this.cfg.bePart * 100) + " % fermés à " + px(be.prix) + "  <i>(" + be.rr.toFixed(2).replace(".", ",") + " R)</i>" : ""));
-          boutons = [[bouton("Entrer  ·  " + g(o.risque) + " $", "c:" + id)],
+          boutons = [[bouton("Entrer  ·  " + g(o.risque) + " USDT", "c:" + id)],
                      [bouton("Autre montant", "o:" + id), bouton("Annuler", "n:" + id)]];
         }
         break;
       }
       case "envoi": bas.push("<i>Envoi de l'ordre…</i>"); break;
-      case "prise": bas.push("<b>Entré</b>  ·  risque " + g(o.risque || 0) + " $\n<i>Suivi dans Mes trades.</i>"); break;
+      case "prise": bas.push("<b>Entré</b>  ·  risque " + g(o.risque || 0) + " USDT\n<i>Suivi dans Mes trades.</i>"); break;
       case "refusee": bas.push("<i>Pas pris.</i>"); break;
       case "expiree": bas.push("<i>Offre expirée.</i>"); break;
       case "echec": bas.push("<b>Ordre refusé :</b> " + h(o.erreur || "")); break;
@@ -765,7 +767,7 @@ export class Copieur extends DurableObject {
     else if (action === "r") { o.risque = Number(parts[2]); o.etape = "confirmation"; }
     else if (action === "a") {
       await this.repondre(cb);
-      return this.demander("astro", "Combien de $ risques-tu ? <i>Réponds à ce message, ex : 25</i>", { type: "montant", offre: o.id, sujet: "astro" });
+      return this.demander("astro", "Combien d'USDT risques-tu ? <i>Réponds à ce message, ex : 25</i>", { type: "montant", offre: o.id, sujet: "astro" });
     } else if (action === "c") {
       if (o.etape !== "confirmation") return this.repondre(cb, "Choisis d'abord le montant.");
       o.etape = "envoi";
