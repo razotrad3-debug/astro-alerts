@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.6";
+const VERSION = "2026-12-10.7";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -135,6 +135,16 @@ class Bitunix {
   }
   annuler(sym, id) { return this.ecrire("/api/v1/futures/trade/cancel_orders", { symbol: sym, orderList: [{ orderId: String(id) }] }); }
   fermer(pid) { return this.ecrire("/api/v1/futures/trade/flash_close_position", { positionId: String(pid) }); }
+  // Stop unique sur TOUTE la position (après un ajout, l'ancien stop ne couvre que
+  // la première quantité) : on annule les stops existants et on pose un stop de position.
+  async stopPosition(sym, pid, prix) {
+    const ordres = (await this.tpsl(sym)).filter(o => String(o.positionId) === String(pid) && o.slPrice && o.slPrice !== "0");
+    for (const o of ordres) {
+      try { await this.ecrire("/api/v1/futures/tpsl/cancel_order", { symbol: sym, orderId: String(o.id) }); } catch {}
+    }
+    return this.ecrire("/api/v1/futures/tpsl/position/place_order", { symbol: sym, positionId: String(pid), slPrice: L.txt(prix), slStopType: "MARK_PRICE" });
+  }
+
   async deplacerStop(sym, pid, prix) {
     // Le stop pose a l'entree vit dans les ordres TP/SL de la position.
     const ordres = (await this.tpsl(sym)).filter(o => String(o.positionId) === String(pid) && o.slPrice);
@@ -163,6 +173,10 @@ export class Copieur extends DurableObject {
       offreMin: Number(env.COPY_OFFRE_MIN || 30),
       simulation: env.COPY_SIMULATION === "1",
       budget: Number(env.COPY_EDITIONS_MIN || 17),
+      // Entrée partielle (sans vrai stop d'Astro) : stop à 5 % du prix, levier plafonné
+      // pour que la liquidation reste loin et que les ajouts suivants tiennent.
+      partielPct: Number(env.COPY_PARTIEL_PCT || 5) / 100,
+      partielLev: Number(env.COPY_PARTIEL_LEV || 10),
     };
     this.bx = new Bitunix(env, this.cfg.simulation);
     this.prixCache = {};
@@ -393,19 +407,57 @@ export class Copieur extends DurableObject {
 
   soldeOffre(o, sol) { return o.test && (sol || 0) < 1 ? 1000 : sol; }
 
+  // Position déjà ouverte sur ce ticker et ce sens (l'offre devient un ajout).
+  positionOuverte(o) {
+    const sym = symboleDe(o.signal.ticker), sens = o.signal.sens;
+    for (const [pid, c] of Object.entries(this.e.cartes))
+      if (c.dernier && c.symbole === sym && c.sens === sens && !!c.test === !!o.test && c.dernier.qte > 0) return { ...c.dernier, pid };
+    return null;
+  }
+
+  // Stop utilisé pour cette entrée : celui d'Astro, ou 5 % du prix en entrée partielle
+  // (jamais plus près que le stop déjà en place sur la position).
+  stopOffre(o, live) {
+    const s = o.signal;
+    if (o.mode !== "partiel") return Number(s.stop);
+    const sg = s.sens === "long" ? -1 : 1;
+    let st = live * (1 + sg * this.cfg.partielPct);
+    const pos = this.positionOuverte(o);
+    if (pos?.stop) st = s.sens === "long" ? Math.min(st, pos.stop) : Math.max(st, pos.stop);
+    return st;
+  }
+
   async devisOffre(o, live) {
-    const s = o.signal, sym = symboleDe(s.ticker);
+    const s = o.signal, sym = symboleDe(s.ticker), sens = s.sens;
     if (!live) return [null, "prix Bitunix indisponible"];
-    let p, d;
+    const pos = this.positionOuverte(o);
+    let p, d, stop;
     try {
       p = await this.paire(sym);
-      d = L.devis(s.sens, live, Number(s.stop), Number(o.risque), this.soldeOffre(o, await this.solde()) || 0, p.levMax, o.frais);
+      stop = L.caler(this.stopOffre(o, live), p.tick);
+      const levMax = pos ? (Number(pos.levier) || p.levMax) : o.mode === "partiel" ? Math.min(p.levMax, this.cfg.partielLev) : p.levMax;
+      d = L.devis(sens, live, stop, Number(o.risque), this.soldeOffre(o, await this.solde()) || 0, levMax, o.frais);
+      if (pos) d.levier = levMax;
     } catch (e) { return [null, e.message]; }
     const q = L.caler(d.qte, p.pas);
     if (q < p.min || q <= 0) return [null, "risque trop petit : quantité minimale " + qt(p.min) + " " + baseDe(sym)];
-    d.qte = q;
-    const be = L.breakEven(s.sens, live, Number(s.stop), q, this.cfg.bePart, true);
-    if (be) { be.prix = L.calerLoin(be.prix, p.tick, s.sens); be.qte = L.caler(q * this.cfg.bePart, p.pas); }
+    d.qte = q; d.stop = stop;
+    if (pos) {
+      // Ajout : même levier que la position, liquidation de l'ensemble au-delà du stop.
+      const qT = pos.qte + q, avg = (pos.qte * pos.entree + q * live) / qT;
+      const liq = L.liquidation(sens, avg, d.levier);
+      if (sens === "long" ? liq >= stop : liq <= stop)
+        return [null, "avec ton levier actuel (" + d.levier + "x), la liquidation tomberait avant le stop"];
+      const risqueTotal = Math.max(0, qT * (sens === "long" ? avg - stop : stop - avg) + qT * L.TAKER * (avg + stop));
+      d.ajout = { pid: pos.pid, qT, avg, risqueTotal };
+      d.marge = q * live / d.levier;
+    }
+    let be = null;
+    if (o.mode !== "partiel") {
+      const [e0, q0] = pos ? [d.ajout.avg, d.ajout.qT] : [live, q];
+      be = L.breakEven(sens, e0, stop, q0, this.cfg.bePart, true);
+      if (be) { be.prix = L.calerLoin(be.prix, p.tick, sens); be.qte = L.caler(q0 * this.cfg.bePart, p.pas); }
+    }
     d.be = be;
     return [d, null];
   }
@@ -420,7 +472,15 @@ export class Copieur extends DurableObject {
     // Le seul TP posé à l'entrée : le TP break-even (50 % fermés), calculé depuis le prix
     // d'entrée réel (au marché) et le stop d'Astro.
     const niveaux = this.niveauxOffre(s, live);
-    if (live && s.stop) {
+    const posOuv = this.positionOuverte(o);
+    const partiel = o.mode === "partiel" && live && ["montant", "confirmation"].includes(o.etape);
+    if (partiel) {
+      const st = this.stopOffre(o, live);
+      const k = niveaux.findIndex(x => x.nom === "Stop");
+      const item = { nom: "Stop", prix: st, texte: px(st), note: "entrée partielle " + g(this.cfg.partielPct * 100) + " %" };
+      if (k >= 0) niveaux[k] = item; else niveaux.push(item);
+    }
+    if (live && s.stop && !partiel && !posOuv) {
       const be = L.breakEven(sens, live, Number(s.stop), 1, this.cfg.bePart, true);
       if (be) {
         const p = await this.paire(sym).catch(() => null);
@@ -435,13 +495,17 @@ export class Copieur extends DurableObject {
     const id = o.id;
     switch (o.etape) {
       case "proposee":
+        if (posOuv) bas.push("<i>Tu as déjà un " + sens.toUpperCase() + " " + h(baseDe(sym)) + " ouvert : ça s'ajoutera à ta position.</i>");
         bas.push("<b>Tu entres ?</b>");
-        boutons = [[bouton("Oui", "o:" + id), bouton("Non", "n:" + id)]];
+        boutons = [[bouton("Oui", "o:" + id), bouton("Entrée partielle", "p:" + id)], [bouton("Non", "n:" + id)]];
         break;
       case "montant": {
         const sol = this.soldeOffre(o, await this.solde());
         const p = await this.paire(sym).catch(() => ({ levMax: 100 }));
-        const plafond = Math.min(live ? L.risqueMax(sens, live, Number(s.stop), sol || 0, p.levMax) : 0, sol || 0);
+        const plafond = Math.min(live ? L.risqueMax(sens, live, this.stopOffre(o, live), sol || 0,
+          o.mode === "partiel" ? Math.min(p.levMax, this.cfg.partielLev) : p.levMax) : 0, sol || 0);
+        if (o.mode === "partiel") bas.push("<b>Entrée partielle</b>  <i>(stop à " + g(this.cfg.partielPct * 100) + " % du prix)</i>");
+        if (posOuv) bas.push("<i>Ajout à ta position " + sens.toUpperCase() + " " + h(baseDe(sym)) + ".</i>");
         bas.push("<b>Combien tu risques ?</b>");
         const choix = this.cfg.risques.filter(r => r <= plafond).map(r => bouton(g(r) + " USDT", "r:" + id + ":" + g(r)));
         for (let i = 0; i < choix.length; i += 3) boutons.push(choix.slice(i, i + 3));
@@ -450,18 +514,19 @@ export class Copieur extends DurableObject {
         break;
       }
       case "confirmation": {
-        const [, err] = await this.devisOffre(o, live);
+        const [d, err] = await this.devisOffre(o, live);
         if (err) {
           bas.push("<b>Impossible :</b> " + h(err));
           boutons = [[bouton("Autre montant", "o:" + id), bouton("Non", "n:" + id)]];
         } else {
-          bas.push("Risque : <b>" + g(o.risque) + " USDT</b>");
+          bas.push((o.mode === "partiel" ? "<b>Entrée partielle</b>\n" : "") + "Risque : <b>" + g(o.risque) + " USDT</b>"
+            + (d.ajout ? "\n\nAprès cet ajout :\nStop de la position : <b>" + px(d.stop) + " $</b>\nRisque total : <b>" + usd(d.ajout.risqueTotal) + "</b>" : ""));
           boutons = [[bouton("Entrer", "c:" + id)], [bouton("Changer le montant", "o:" + id), bouton("Non", "n:" + id)]];
         }
         break;
       }
       case "envoi": bas.push("<i>Envoi de l'ordre…</i>"); break;
-      case "prise": bas.push("<b>Entré</b>  ·  risque " + g(o.risque || 0) + " USDT"); break;
+      case "prise": bas.push("<b>" + (o.ajout ? "Ajouté à ta position" : "Entré") + "</b>  ·  risque " + g(o.risque || 0) + " USDT"); break;
       case "echec": bas.push("<b>Ordre refusé :</b> " + h(o.erreur || "")); break;
     }
     const limite = o.photo ? 1024 : 4000;
@@ -490,10 +555,10 @@ export class Copieur extends DurableObject {
     await this.solde(true);
     const [d, err] = await this.devisOffre(o, live);
     if (err) return err;
-    const p = await this.paire(sym);
     const bx = this.bxPour(o.test);
     const [cote, oppose] = sens === "long" ? ["BUY", "SELL"] : ["SELL", "BUY"];
-    const stop = L.caler(Number(s.stop), p.tick);
+    const stop = d.stop;
+    if (d.ajout) return this.ajouter(o, d, live, bx, cote, oppose);
     try {
       await bx.margeIsolee(sym);
       await bx.levier(sym, d.levier);
@@ -504,7 +569,7 @@ export class Copieur extends DurableObject {
       await new Promise(r => setTimeout(r, 300));
       try { beId = await bx.limiteReduce(sym, oppose, d.be.qte, d.be.prix); } catch (e) { beErr = e.message; }
     }
-    const c = { id: this.id(), symbole: sym, sens, qteInit: d.qte, stopInit: stop, risque: d.perte_au_stop, beId,
+    const c = { id: this.id(), symbole: sym, sens, qteInit: d.qte, stopInit: stop, risque: d.perte_au_stop, beId, entrees: 1,
                 bePrix: d.be?.prix || null, bePris: false, url: s.url, test: !!o.test, position: null, ouvertA: Date.now() };
     if (o.test) {
       const pid = "TEST-" + c.id;
@@ -514,7 +579,42 @@ export class Copieur extends DurableObject {
       c.position = pid;
     }
     this.e.copies[c.id] = c;
-    if (beErr) await this.envoyer("trades", "Entré sur " + h(baseDe(sym)) + ", mais le TP break-even a été refusé : " + h(beErr) + "\nAjoute-le avec « Ajouter un TP » sur la carte.");
+    if (beErr) await this.envoyer("trades", "Entré sur " + h(baseDe(sym)) + ", mais le TP break-even a été refusé : " + h(beErr) + "\nAjoute-le avec le bouton « TP break-even ».");
+    return null;
+  }
+
+  // Ajout à une position ouverte : ordre au marché sans stop attaché, puis un seul stop
+  // pour toute la position. Entrée normale (stop d'Astro) : le TP break-even est recalculé
+  // sur la position entière.
+  async ajouter(o, d, live, bx, cote, oppose) {
+    const sym = symboleDe(o.signal.ticker), sens = o.signal.sens, pid = d.ajout.pid;
+    try { await bx.marche(sym, cote, d.qte, null); } catch (e) { return e.message; }
+    let stopErr = "";
+    if (o.test) {
+      const t = this.e.tests[pid];
+      if (t) { t.qty = d.ajout.qT; t.avgOpenPrice = d.ajout.avg; t.sl = d.stop; t.margin = (t.margin || 0) + d.marge;
+               t.liqPrice = L.liquidation(sens, d.ajout.avg, d.levier); }
+    } else {
+      await new Promise(r => setTimeout(r, 400));
+      try { await bx.stopPosition(sym, pid, d.stop); } catch (e) { stopErr = e.message; }
+    }
+    let c = Object.values(this.e.copies).find(x => x.position === pid);
+    if (!c) { c = { id: this.id(), symbole: sym, sens, position: pid, test: !!o.test, entrees: 1, bePris: false, ouvertA: Date.now() }; this.e.copies[c.id] = c; }
+    c.entrees = (c.entrees || 1) + 1; c.qteInit = d.ajout.qT; c.stopInit = d.stop; c.risque = d.ajout.risqueTotal;
+    if (d.be && d.be.qte > 0) {
+      // Ancien TP break-even remplacé par celui de la position entière.
+      if (c.beId) {
+        if (o.test) { const t = this.e.tests[pid]; if (t) t.tps = (t.tps || []).filter(x => x.id !== c.beId); }
+        else { try { await bx.annuler(sym, c.beId); } catch {} }
+      }
+      try {
+        c.beId = await bx.limiteReduce(sym, oppose, d.be.qte, d.be.prix); c.bePrix = d.be.prix; c.bePris = false;
+        if (o.test && this.e.tests[pid]) (this.e.tests[pid].tps ||= []).push({ id: c.beId, prix: d.be.prix, qte: d.be.qte });
+      } catch {}
+    }
+    o.ajout = true;
+    if (stopErr) await this.envoyer("trades", "<b>Attention :</b> ajout fait sur " + h(baseDe(sym)) + ", mais le stop de la position n'a pas pu être posé : "
+      + h(stopErr) + "\nPose-le avec « Déplacer le stop » (" + px(d.stop) + " $).");
     return null;
   }
 
@@ -573,7 +673,8 @@ export class Copieur extends DurableObject {
     const l = [this.titre(pos.sens, pos.symbole)];
     const n = [];
     if (pos.stop) n.push({ nom: "Stop", prix: pos.stop, texte: px(pos.stop) });
-    if (pos.entree) n.push({ nom: "Entry", prix: pos.entree, texte: px(pos.entree) });
+    const nE = this.copieDe(pos)?.entrees || 1;
+    if (pos.entree) n.push({ nom: nE > 1 ? "Entry moyenne (" + nE + " entrées)" : "Entry", prix: pos.entree, texte: px(pos.entree) });
     // TP : le break-even porte son nom, les autres sont numérotés TP1, TP2… du plus
     // proche au plus loin de l'entrée. Entre parenthèses : ce que ce TP rapporte (frais déduits).
     const bePrix = this.copieDe(pos)?.bePrix || carte.bePrix;
@@ -865,7 +966,12 @@ export class Copieur extends DurableObject {
       delete this.e.offres[ident];
       return;
     }
-    else if (action === "o" || action === "b") { o.etape = action === "o" ? "montant" : "proposee"; await this.solde(true); }
+    else if (action === "p") { o.mode = "partiel"; o.etape = "montant"; await this.solde(true); }
+    else if (action === "o" || action === "b") {
+      if (action === "o" && o.etape === "proposee") o.mode = "normal";
+      if (action === "b") o.mode = null;
+      o.etape = action === "o" ? "montant" : "proposee"; await this.solde(true);
+    }
     else if (action === "f") o.frais = !o.frais;
     else if (action === "r") { o.risque = Number(parts[2]); o.etape = "confirmation"; }
     else if (action === "a") {
