@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.7";
+const VERSION = "2026-12-10.8";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -672,7 +672,10 @@ export class Copieur extends DurableObject {
     const live = await this.prix(pos.symbole);
     const l = [this.titre(pos.sens, pos.symbole)];
     const n = [];
-    if (pos.stop) n.push({ nom: "Stop", prix: pos.stop, texte: px(pos.stop) });
+    // Distance du stop au prix actuel, en % (négatif si le prix a déjà passé le stop).
+    const dStop = pos.stop && live ? (pos.sens === "long" ? live - pos.stop : pos.stop - live) / live * 100 : null;
+    if (pos.stop) n.push({ nom: "Stop", prix: pos.stop, texte: px(pos.stop),
+                           note: dStop === null ? "" : pct(dStop, false) + " du prix actuel" });
     const nE = this.copieDe(pos)?.entrees || 1;
     if (pos.entree) n.push({ nom: nE > 1 ? "Entry moyenne (" + nE + " entrées)" : "Entry", prix: pos.entree, texte: px(pos.entree) });
     // TP : le break-even porte son nom, les autres sont numérotés TP1, TP2… du plus
