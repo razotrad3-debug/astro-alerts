@@ -15,12 +15,19 @@ function Lire-Env($chemin) {
 $bitunix = Lire-Env (Join-Path $PSScriptRoot '..\..\..\blofin-assistant (Bitunix+BloFin)\secrets\bitunix.env')
 $watcher = Lire-Env (Join-Path $PSScriptRoot '..\..\.env')
 
-foreach ($paire in @(@('BITUNIX_API_KEY', $bitunix.BITUNIX_API_KEY),
-                     @('BITUNIX_API_SECRET', $bitunix.BITUNIX_API_SECRET),
-                     @('TELEGRAM_BOT_TOKEN', $watcher.TELEGRAM_BOT_TOKEN))) {
-    if (-not $paire[1]) { throw "Valeur manquante : $($paire[0])" }
-    $paire[1] | npx wrangler secret put $paire[0] | Select-Object -Last 1
+# Envoi groupé via un fichier JSON temporaire : un pipe PowerShell ajouterait un
+# retour à la ligne à chaque clé, et Bitunix la refuserait ("Token invalid").
+$secrets = [ordered]@{
+    BITUNIX_API_KEY    = "$($bitunix.BITUNIX_API_KEY)".Trim()
+    BITUNIX_API_SECRET = "$($bitunix.BITUNIX_API_SECRET)".Trim()
+    TELEGRAM_BOT_TOKEN = "$($watcher.TELEGRAM_BOT_TOKEN)".Trim()
 }
+foreach ($k in $secrets.Keys) { if (-not $secrets[$k]) { throw "Valeur manquante : $k" } }
+$tmp = Join-Path $env:TEMP ("copy_" + [guid]::NewGuid().ToString('N') + ".json")
+try {
+    [IO.File]::WriteAllText($tmp, ($secrets | ConvertTo-Json -Compress))
+    npx wrangler secret bulk $tmp | Select-Object -Last 2
+} finally { Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue }
 
 $cle = (Get-Content -LiteralPath (Join-Path $PSScriptRoot '.copy_secret') -Raw).Trim()
 $url = 'https://astro-copy-trading.astro-copy-trading.workers.dev'
