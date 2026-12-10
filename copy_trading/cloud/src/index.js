@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.8";
+const VERSION = "2026-12-10.10";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -684,11 +684,18 @@ export class Copieur extends DurableObject {
     const sg = pos.sens === "long" ? 1 : -1;
     const estBe = t => bePrix && Math.abs(t.prix - bePrix) < 1e-9 * bePrix + 1e-9;
     const gainTp = t => t.qte * sg * (t.prix - pos.entree) - t.qte * pos.entree * L.TAKER - t.qte * t.prix * L.MAKER;
-    const part = t => t.qte && pos.qte ? " (" + g(Math.round(t.qte / pos.qte * 100)) + " %)" : "";
+    // Part fermée : la quantité est arrondie au pas de Bitunix (0,0001 BTC), donc une moitié
+    // peut faire 49 %. On affiche la part ronde visée quand l'écart tient dans un pas.
+    const pas = (await this.paire(pos.symbole).catch(() => ({ pas: 0 }))).pas || 0;
+    const part = t => {
+      if (!t.qte || !pos.qte) return "";
+      const rond = [25, 50, 75, 100].find(c => Math.abs(c / 100 * pos.qte - t.qte) <= pas + 1e-12);
+      return " (" + g(rond || Math.round(t.qte / pos.qte * 100)) + " %)";
+    };
     let k = 0;
     [...pos.tps].sort((a, b) => sg * (a.prix - b.prix)).slice(0, 5).forEach(t => n.push({
-      nom: (estBe(t) ? "TP break-even" : "TP" + (++k)) + part(t), prix: t.prix, texte: px(t.prix),
-      note: pos.entree && t.qte ? L.usd(gainTp(t), true) : "" }));
+      nom: "TP" + (++k) + part(t), prix: t.prix, texte: px(t.prix),
+      note: [estBe(t) ? "break-even" : "", pos.entree && t.qte ? L.usd(gainTp(t), true) : ""].filter(Boolean).join(", ") }));
     l.push("\n" + this.echelle(n));
     const ligneP = [];
     if (live) ligneP.push("Prix actuel : <b>" + px(live) + " $</b>"
