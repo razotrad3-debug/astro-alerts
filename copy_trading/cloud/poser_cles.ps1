@@ -1,0 +1,30 @@
+# Pose les cles dans le Worker Cloudflare, directement depuis tes fichiers
+# (rien n'est affiche), puis branche Telegram sur le Worker.
+$ErrorActionPreference = 'Stop'
+$env:WRANGLER_HIDE_BANNER = 'true'
+Set-Location $PSScriptRoot
+
+function Lire-Env($chemin) {
+    $t = @{}
+    foreach ($l in Get-Content -LiteralPath $chemin -Encoding UTF8) {
+        if ($l -match '^\s*([A-Z_]+)\s*=\s*(.*)$') { $t[$Matches[1]] = $Matches[2].Trim() }
+    }
+    return $t
+}
+
+$bitunix = Lire-Env (Join-Path $PSScriptRoot '..\..\..\blofin-assistant (Bitunix+BloFin)\secrets\bitunix.env')
+$watcher = Lire-Env (Join-Path $PSScriptRoot '..\..\.env')
+
+foreach ($paire in @(@('BITUNIX_API_KEY', $bitunix.BITUNIX_API_KEY),
+                     @('BITUNIX_API_SECRET', $bitunix.BITUNIX_API_SECRET),
+                     @('TELEGRAM_BOT_TOKEN', $watcher.TELEGRAM_BOT_TOKEN))) {
+    if (-not $paire[1]) { throw "Valeur manquante : $($paire[0])" }
+    $paire[1] | npx wrangler secret put $paire[0] | Select-Object -Last 1
+}
+
+$cle = (Get-Content -LiteralPath (Join-Path $PSScriptRoot '.copy_secret') -Raw).Trim()
+$url = 'https://astro-copy-trading.astro-copy-trading.workers.dev'
+Write-Host "`nBranchement de Telegram :"
+Invoke-RestMethod "$url/installer?cle=$cle" | ConvertTo-Json -Compress
+Write-Host "`nEtat :"
+Invoke-RestMethod "$url/sante" | ConvertTo-Json -Compress

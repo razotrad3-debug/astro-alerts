@@ -1,0 +1,23 @@
+name = "astro-copy-trading"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+BITUNIX_BASE_URL = "https://fapi.bitunix.com"
+COPY_RISQUES = "10,20,30,50,100"
+COPY_FRAIS_INCLUS = "1"
+COPY_BE_PART = "50"
+COPY_OFFRE_MIN = "30"
+COPY_SIMULATION = "0"
+# PROPRIETAIRE (ton identifiant Telegram) est pose en secret avec les cles.
+
+[[durable_objects.bindings]]
+name = "COPIEUR"
+class_name = "Copieur"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Copieur"]
+
+[observability]
+enabled = true

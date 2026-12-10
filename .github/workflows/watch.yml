@@ -96,8 +96,9 @@ jobs:
           TELEGRAM_CANAL: ${{ vars.TELEGRAM_CANAL || 'AstronomerZero' }}
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           FOURNISSEUR_IA: ${{ vars.FOURNISSEUR_IA || 'gemini' }}
-          # Comportement : sans photo, ce n'est pas une annonce d'entree.
-          ANALYSER_SANS_IMAGE: ${{ vars.ANALYSER_SANS_IMAGE || 'false' }}
+          # Les posts sans photo sont lus aussi : une cloture partielle
+          # ("TP 20% here") est souvent du texte seul, le copy trading doit la voir.
+          ANALYSER_SANS_IMAGE: ${{ vars.ANALYSER_SANS_IMAGE || 'true' }}
           STATUTS_ALERTE: ${{ vars.STATUTS_ALERTE || 'ouverture,intention' }}
           # Jamais d'alerte sur un post plus vieux que ca, quoi qu'en dise
           # la memoire : c'est le garde-fou contre le rejeu d'historique.
@@ -107,6 +108,9 @@ jobs:
           # alertes a deux heures de retard sur celle du telephone.
           FUSEAU: ${{ vars.FUSEAU || 'Europe/Paris' }}
           STOP_ESTIME_PCT: ${{ vars.STOP_ESTIME_PCT || '0.9' }}
+          # Astro Copy Trading (Cloudflare) : chaque trade lu y est envoye.
+          COPY_URL: ${{ secrets.COPY_URL }}
+          COPY_SECRET: ${{ secrets.COPY_SECRET }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           # Mode payant : bascule via les Variables SOURCE_X / FOURNISSEUR_IA
           TWITTERAPI_IO_KEY: ${{ secrets.TWITTERAPI_IO_KEY }}

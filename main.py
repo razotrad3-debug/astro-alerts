@@ -9,6 +9,7 @@ Usage :
     python main.py --rejouer 3     re-analyse les 3 derniers tweets et envoie
 """
 import argparse
+import os
 import sys
 import time
 import traceback
@@ -119,6 +120,30 @@ def _republication(fiche: dict) -> bool:
     return True
 
 
+def _pousser_copy_trading(fiche: dict) -> None:
+    """Envoie le trade au bot Astro Copy Trading (Cloudflare), tout de suite.
+
+    Sans COPY_URL / COPY_SECRET, rien ne part : le watcher marche seul.
+    Un echec n'empeche jamais l'alerte : on reessaie deux fois puis on
+    passe, le signal reste de toute facon dans state.json.
+    """
+    url = os.getenv("COPY_URL", "").rstrip("/")
+    cle = os.getenv("COPY_SECRET", "")
+    if not url or not cle:
+        return
+    for essai in range(3):
+        try:
+            r = requests.post(url + "/signal", json=fiche, timeout=10,
+                              headers={"Authorization": "Bearer " + cle})
+            if r.status_code == 200:
+                print("   -> envoye a Astro Copy Trading")
+                return
+            print("   copy trading : HTTP " + str(r.status_code))
+        except Exception as e:
+            print("   copy trading : " + str(e)[:80])
+        time.sleep(2)
+
+
 def _traiter_tweet(tweet: dict, etat=None, marque="") -> bool:
     """Analyse un tweet et envoie l'alerte si elle a lieu d'etre.
 
@@ -166,7 +191,9 @@ def _traiter_tweet(tweet: dict, etat=None, marque="") -> bool:
             alerte = message.construire(tweet, analyse)
         except Exception:
             alerte = ""
-        memoire.noter_signal(etat, marque, tweet, analyse, alerte)
+        fiche_signal = memoire.noter_signal(etat, marque, tweet, analyse, alerte)
+        if fiche_signal:
+            _pousser_copy_trading(fiche_signal)
 
     statut = (analyse.get("statut") or "inconnu").lower()
     interessant = statut in config.STATUTS_ALERTE or bool(analyse.get("erreur"))

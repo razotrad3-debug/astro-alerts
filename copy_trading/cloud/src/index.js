@@ -1,0 +1,785 @@
+// Astro Copy Trading — version Cloudflare (tourne 24 h/24, PC eteint).
+//
+// Worker  : recoit les clics Telegram (webhook) et les signaux du watcher.
+// Copieur : un objet durable unique qui garde l'etat, parle a Bitunix et
+//           rafraichit en direct les cartes (alarme toutes les ~4 s tant
+//           qu'une proposition ou une position est ouverte).
+//
+// Deux sujets dans le groupe : 📈 Trades d'Astro / 💼 Mes trades.
+import { DurableObject } from "cloudflare:workers";
+import * as L from "./lib.js";
+
+const { h, px, qt, usd, pct, baseDe, symboleDe, bouton, g } = L;
+const ACTIVES = ["proposee", "montant", "confirmation"];
+
+export default {
+  async fetch(req, env) {
+    const url = new URL(req.url);
+    const stub = env.COPIEUR.get(env.COPIEUR.idFromName("unique"));
+    if (req.method === "POST" && url.pathname === "/telegram") {
+      if (req.headers.get("X-Telegram-Bot-Api-Secret-Token") !== env.COPY_SECRET) return new Response("non", { status: 403 });
+      return stub.fetch(new Request("https://do/telegram", { method: "POST", body: await req.text() }));
+    }
+    if (req.method === "POST" && url.pathname === "/signal") {
+      if (req.headers.get("Authorization") !== "Bearer " + env.COPY_SECRET) return new Response("non", { status: 403 });
+      return stub.fetch(new Request("https://do/signal", { method: "POST", body: await req.text() }));
+    }
+    if (url.pathname === "/sante") return stub.fetch(new Request("https://do/sante"));
+    if (url.pathname === "/installer" && url.searchParams.get("cle") === env.COPY_SECRET) {
+      // Branche le webhook Telegram sur ce Worker.
+      const r = await fetch("https://api.telegram.org/bot" + env.TELEGRAM_BOT_TOKEN + "/setWebhook", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ url: url.origin + "/telegram", secret_token: env.COPY_SECRET,
+                               allowed_updates: ["message", "callback_query"], drop_pending_updates: true }) });
+      return new Response(JSON.stringify(await r.json()), { headers: { "Content-Type": "application/json" } });
+    }
+    return new Response("Astro Copy Trading");
+  },
+};
+
+// ── Bitunix ──────────────────────────────────────────────────
+class Bitunix {
+  constructor(env, simulation) {
+    this.k = env.BITUNIX_API_KEY; this.s = env.BITUNIX_API_SECRET;
+    this.base = (env.BITUNIX_BASE_URL || "https://fapi.bitunix.com").replace(/\/$/, "");
+    this.simulation = !!simulation;
+  }
+  async appel(methode, chemin, query = {}, body = null, signe = true) {
+    const q = Object.fromEntries(Object.entries(query).map(([k, v]) => [k, String(v)]));
+    const cles = Object.keys(q).sort();
+    let url = this.base + chemin;
+    if (cles.length) url += "?" + cles.map(k => k + "=" + encodeURIComponent(q[k])).join("&");
+    const corps = body === null ? "" : JSON.stringify(body);
+    const entetes = { language: "en-US", "Content-Type": "application/json" };
+    if (signe) {
+      const nonce = crypto.randomUUID().replace(/-/g, "");
+      const ts = new Date().toISOString().replace(/[-:T]/g, "").slice(0, 14);
+      entetes["api-key"] = this.k; entetes.nonce = nonce; entetes.timestamp = ts;
+      entetes.sign = await L.signer(this.k, this.s, cles.map(k => k + q[k]).join(""), corps, nonce, ts);
+    }
+    let r;
+    try { r = await fetch(url, { method: methode, headers: entetes, body: body === null ? undefined : corps }); }
+    catch (e) { throw new Error("réseau Bitunix : " + e.message); }
+    const texte = await r.text();
+    if (!r.ok) throw new Error("Bitunix HTTP " + r.status + " : " + texte.slice(0, 200));
+    let env;
+    try { env = JSON.parse(texte); } catch { throw new Error("réponse Bitunix illisible"); }
+    if (env.code !== 0) throw new Error((env.msg || "erreur") + " (code " + env.code + ")");
+    return env.data;
+  }
+  async ecrire(chemin, body) {
+    if (this.simulation) { console.log("[SIMULATION]", chemin, JSON.stringify(body)); return { orderId: "SIMU-" + crypto.randomUUID().slice(0, 8) }; }
+    return this.appel("POST", chemin, {}, body);
+  }
+  async solde() {
+    let d = await this.appel("GET", "/api/v1/futures/account", { marginCoin: "USDT" });
+    if (Array.isArray(d)) d = d[0] || {};
+    return Number(d.available || 0);
+  }
+  async paire(sym, cache) {
+    const c = cache[sym];
+    if (c && Date.now() - c.t < 3600e3) return c;
+    const lst = await this.appel("GET", "/api/v1/futures/market/trading_pairs", { symbols: sym }, null, false) || [];
+    const b = lst.find(x => x.symbol === sym);
+    if (!b) throw new Error("paire " + sym + " introuvable sur Bitunix");
+    const p = { pas: 10 ** -Number(b.basePrecision || 0), tick: 10 ** -Number(b.quotePrecision || 0),
+                min: Number(b.minTradeVolume || 0), levMax: Number(b.maxLeverage || 1), t: Date.now() };
+    cache[sym] = p;
+    return p;
+  }
+  async prix(sym) {
+    const lst = await this.appel("GET", "/api/v1/futures/market/tickers", { symbols: sym }, null, false) || [];
+    const t = lst.find(x => x.symbol === sym);
+    if (!t) throw new Error("pas de prix pour " + sym);
+    return Number(t.markPrice || 0);
+  }
+  positions() { return this.appel("GET", "/api/v1/futures/position/get_pending_positions"); }
+  async ordres() {
+    const d = await this.appel("GET", "/api/v1/futures/trade/get_pending_orders", { limit: 100 });
+    return Array.isArray(d) ? d : (d?.orderList || []);
+  }
+  async tpsl(sym) {
+    const d = await this.appel("GET", "/api/v1/futures/tpsl/get_pending_orders", sym ? { symbol: sym, limit: 100 } : { limit: 100 });
+    return Array.isArray(d) ? d : (d?.orderList || d?.list || []);
+  }
+  async margeIsolee(sym) {
+    try { await this.ecrire("/api/v1/futures/account/change_margin_mode", { symbol: sym, marginCoin: "USDT", marginMode: "ISOLATION" }); } catch {}
+  }
+  levier(sym, lev) { return this.ecrire("/api/v1/futures/account/change_leverage", { symbol: sym, leverage: lev, marginCoin: "USDT" }); }
+  async marche(sym, cote, qte, stop = null, reduce = false) {
+    const b = { symbol: sym, side: cote, orderType: "MARKET", qty: L.txt(qte), reduceOnly: reduce };
+    if (stop) Object.assign(b, { slPrice: L.txt(stop), slStopType: "MARK_PRICE", slOrderType: "MARKET" });
+    return (await this.ecrire("/api/v1/futures/trade/place_order", b))?.orderId || "";
+  }
+  async limiteReduce(sym, cote, qte, prix) {
+    return (await this.ecrire("/api/v1/futures/trade/place_order",
+      { symbol: sym, side: cote, orderType: "LIMIT", qty: L.txt(qte), price: L.txt(prix), reduceOnly: true, effect: "GTC" }))?.orderId || "";
+  }
+  annuler(sym, id) { return this.ecrire("/api/v1/futures/trade/cancel_orders", { symbol: sym, orderList: [{ orderId: String(id) }] }); }
+  fermer(pid) { return this.ecrire("/api/v1/futures/trade/flash_close_position", { positionId: String(pid) }); }
+  async deplacerStop(sym, pid, prix) {
+    // Le stop pose a l'entree vit dans les ordres TP/SL de la position.
+    const ordres = (await this.tpsl(sym)).filter(o => String(o.positionId) === String(pid) && o.slPrice);
+    if (!ordres.length)
+      return this.ecrire("/api/v1/futures/tpsl/position/place_order", { symbol: sym, positionId: String(pid), slPrice: L.txt(prix), slStopType: "MARK_PRICE" });
+    for (const o of ordres) {
+      const b = { orderId: String(o.id), slPrice: L.txt(prix), slStopType: "MARK_PRICE" };
+      for (const k of ["slQty", "slOrderType", "tpPrice", "tpStopType", "tpOrderType", "tpOrderPrice", "tpQty"])
+        if (o[k] !== undefined && o[k] !== null && o[k] !== "" && o[k] !== "0") b[k] = String(o[k]);
+      b.slOrderType = b.slOrderType || "MARKET";
+      await this.ecrire("/api/v1/futures/tpsl/modify_order", b);
+    }
+  }
+}
+
+// ── Copieur (objet durable) ──────────────────────────────────
+export class Copieur extends DurableObject {
+  constructor(ctx, env) {
+    super(ctx, env);
+    this.env = env;
+    this.cfg = {
+      proprio: String(env.PROPRIETAIRE || ""),
+      risques: String(env.COPY_RISQUES || "10,20,30,50,100").split(",").map(Number).filter(x => x > 0),
+      fraisInclus: env.COPY_FRAIS_INCLUS !== "0",
+      bePart: Number(env.COPY_BE_PART || 50) / 100,
+      offreMin: Number(env.COPY_OFFRE_MIN || 30),
+      simulation: env.COPY_SIMULATION === "1",
+      budget: Number(env.COPY_EDITIONS_MIN || 17),
+    };
+    this.bx = new Bitunix(env, this.cfg.simulation);
+    this.prixCache = {};
+    this.paires = {};
+    this.editions = [];
+    this.soldeCache = { t: 0, v: null };
+  }
+
+  async charger() {
+    if (!this.e) {
+      this.e = (await this.ctx.storage.get("e")) || {};
+      for (const [k, v] of [["chat", ""], ["sujets", {}], ["offres", {}], ["copies", {}], ["cartes", {}],
+                            ["tests", {}], ["saisies", {}], ["compteur", 0], ["vus", []]])
+        if (this.e[k] === undefined) this.e[k] = v;
+    }
+  }
+  sauver() { return this.ctx.storage.put("e", this.e); }
+  id() { this.e.compteur += 1; return String(this.e.compteur); }
+
+  async fetch(req) {
+    await this.charger();
+    const url = new URL(req.url);
+    try {
+      if (url.pathname === "/telegram") await this.traiter(JSON.parse(await req.text()));
+      else if (url.pathname === "/signal") await this.signal(JSON.parse(await req.text()));
+      else if (url.pathname === "/sante") {
+        let solde = null, err = null;
+        try { solde = await this.bx.solde(); } catch (e) { err = e.message; }
+        return Response.json({ ok: true, groupe: !!this.e.chat, sujets: Object.keys(this.e.sujets),
+                               bitunix: err ? "ERREUR : " + err : "ok", solde, simulation: this.cfg.simulation,
+                               offres: Object.values(this.e.offres).filter(o => ACTIVES.includes(o.etape)).length,
+                               positions: Object.keys(this.e.cartes).length });
+      }
+    } catch (e) { console.log("[erreur]", e.stack || e.message); }
+    await this.sauver();
+    await this.planifier();
+    return new Response("ok");
+  }
+
+  async alarm() {
+    await this.charger();
+    try {
+      await this.rafraichirOffres();
+      if (this.e.chat) await this.suivre();
+    } catch (e) { console.log("[alarme]", e.stack || e.message); }
+    await this.sauver();
+    await this.planifier();
+  }
+
+  async planifier() {
+    const actif = Object.values(this.e.offres).some(o => ACTIVES.includes(o.etape)) || Object.keys(this.e.cartes).length;
+    // Rien d'ouvert : un coup d'oeil par minute suffit (positions prises dans l'app).
+    await this.ctx.storage.setAlarm(Date.now() + (actif ? 4000 : (this.e.chat ? 60000 : 3600e3)));
+  }
+
+  // ── utilitaires ──
+  heure() { return new Date().toLocaleTimeString("fr-FR", { timeZone: "Europe/Paris" }); }
+  async prix(sym) {
+    const c = this.prixCache[sym];
+    if (c && Date.now() - c.t < 1500) return c.v;
+    try { const v = await this.bx.prix(sym); this.prixCache[sym] = { t: Date.now(), v }; return v; }
+    catch (e) { console.log("[prix]", e.message); return c?.v || null; }
+  }
+  async solde(frais = false) {
+    if (this.soldeCache.v === null || Date.now() - this.soldeCache.t > (frais ? 2000 : 20000)) {
+      try { this.soldeCache = { t: Date.now(), v: await this.bx.solde() }; } catch (e) { console.log("[solde]", e.message); }
+    }
+    return this.soldeCache.v;
+  }
+  paire(sym) { return this.bx.paire(sym, this.paires); }
+  bxPour(test) { return test && !this.bx.simulation ? new Bitunix(this.env, true) : this.bx; }
+
+  async tg(methode, params) {
+    const r = await fetch("https://api.telegram.org/bot" + this.env.TELEGRAM_BOT_TOKEN + "/" + methode, {
+      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(params) });
+    const j = await r.json().catch(() => ({}));
+    if (!j.ok && !String(j.description || "").includes("not modified")) {
+      if (j.parameters?.retry_after) this.pause = Date.now() + j.parameters.retry_after * 1000;
+      console.log("[telegram]", methode, j.description);
+    }
+    return j.ok ? j.result : null;
+  }
+  budget() {
+    const now = Date.now();
+    this.editions = this.editions.filter(t => now - t < 60000);
+    return this.editions.length < this.cfg.budget && !(this.pause > now);
+  }
+  async editer(mid, texte, boutons = [], photo = false, force = false) {
+    if (!mid || (!force && !this.budget())) return;
+    this.editions.push(Date.now());
+    const p = { chat_id: this.e.chat, message_id: mid, parse_mode: "HTML", reply_markup: { inline_keyboard: boutons || [] } };
+    if (photo) await this.tg("editMessageCaption", { ...p, caption: texte });
+    else await this.tg("editMessageText", { ...p, text: texte, disable_web_page_preview: true });
+  }
+  async envoyer(sujet, texte, { boutons, photo, reponseA, saisie } = {}) {
+    if (!this.e.chat) return null;
+    const p = { chat_id: this.e.chat, parse_mode: "HTML" };
+    if (this.e.sujets[sujet]) p.message_thread_id = this.e.sujets[sujet];
+    if (saisie) p.reply_markup = { force_reply: true, selective: true };
+    else if (boutons) p.reply_markup = { inline_keyboard: boutons };
+    if (reponseA) p.reply_parameters = { message_id: reponseA, allow_sending_without_reply: true };
+    this.editions.push(Date.now());
+    if (photo) {
+      const r = await this.tg("sendPhoto", { ...p, photo, caption: texte });
+      if (r) return r.message_id;
+    }
+    const r = await this.tg("sendMessage", { ...p, text: texte, disable_web_page_preview: true });
+    return r ? r.message_id : null;
+  }
+  effacer(...mids) { return Promise.all(mids.filter(Boolean).map(m => this.tg("deleteMessage", { chat_id: this.e.chat, message_id: m }))); }
+  async demander(sujet, question, saisie) {
+    const mid = await this.envoyer(sujet, question, { saisie: true });
+    if (mid) this.e.saisies[String(mid)] = saisie;
+  }
+
+  // ── installation ──
+  async installer(chat) {
+    this.e.chat = chat;
+    let sujets = this.e.chatSujets === chat ? { ...this.e.sujets } : {};
+    let forum = true;
+    for (const [cle, nom, couleur] of [["astro", "📈 Trades d'Astro", 0x6FB9F0], ["trades", "💼 Mes trades", 0x8EEE98]]) {
+      if (sujets[cle]) continue;
+      const r = await this.tg("createForumTopic", { chat_id: chat, name: nom, icon_color: couleur });
+      if (r?.message_thread_id) sujets[cle] = r.message_thread_id; else forum = false;
+    }
+    if (!forum) sujets = {};
+    this.e.sujets = sujets; this.e.chatSujets = chat;
+    const sol = await this.solde(true);
+    const intro = "✅ <b>Astro Copy Trading</b> est branché.\n\n💰 Solde futures dispo : <b>" + (sol === null ? "illisible" : usd(sol)) + "</b>"
+      + (this.cfg.simulation ? "\n🧪 Mode simulation : aucun ordre réel." : "");
+    if (forum) {
+      await this.tg("sendMessage", { chat_id: chat, parse_mode: "HTML", text: intro
+        + "\n\n📈 <b>Trades d'Astro</b> : ses trades, avec le bouton pour entrer.\n💼 <b>Mes trades</b> : tes positions en direct, et de quoi les gérer."
+        + "\n\n/test — essai sur son dernier trade, sans ordre réel" });
+      await this.envoyer("astro", "📈 Ici arrivent les trades d'Astro. Tu choisis d'entrer ou non, et combien tu risques.");
+      await this.envoyer("trades", "💼 Ici, une carte par position ouverte sur Bitunix, mise à jour en direct.\nStop, TP, break-even, clôture : tout se fait avec les boutons.");
+    } else {
+      await this.tg("sendMessage", { chat_id: chat, parse_mode: "HTML", text: intro
+        + "\n\nPour séparer Trades d'Astro et Mes trades : active les <b>Sujets</b> du groupe, mets-moi <b>administrateur</b> (droit « Gérer les sujets »), puis renvoie /start." });
+    }
+  }
+
+  // ── signaux du watcher ──
+  async signal(s) {
+    const tid = String(s.tweet_id || "");
+    if (!tid || this.e.vus.includes(tid)) return;
+    this.e.vus = [...this.e.vus, tid].slice(-300);
+    s.recu = Date.now();
+    this.e.dernier = s.stop && ["ouverture", "intention"].includes(s.statut) ? s : (this.e.dernier || null);
+    if (["ouverture", "intention"].includes(s.statut) && s.stop) await this.proposer(s);
+    else if (["en_cours", "cloture"].includes(s.statut)) await this.clotureAstro(s);
+  }
+
+  // ══ 📈 TRADES D'ASTRO ═════════════════════════════════════
+  async proposer(s, test = false) {
+    if (!this.e.chat) return;
+    const o = { id: this.id(), signal: s, etape: "proposee", cree: Date.now(), risque: null,
+                frais: this.cfg.fraisInclus, photo: !!s.image, test, message_id: null };
+    const [texte, boutons] = await this.carteOffre(o);
+    o.message_id = await this.envoyer("astro", texte, { boutons, photo: s.image || null });
+    this.e.offres[o.id] = o;
+  }
+
+  alerte(s) {
+    const a = String(s.alerte || "").trim();
+    if (a) {
+      const b = a.split("\n\n");
+      if (b.length >= 2) return [b[0], b.slice(1, -1).join("\n\n"), b[b.length - 1]];
+    }
+    const sens = s.sens || "";
+    const t = [(sens === "long" ? "🟢" : "🔴") + " <b>" + h(baseDe(symboleDe(s.ticker))) + " : " + sens.toUpperCase() + "</b>"
+               + (s.statut === "intention" ? " — <i>a venir</i>" : "")];
+    if (s.entree) t.push("Entry : <b>" + px(s.entree) + "</b>");
+    else if (s.zone_entree) t.push("Entry : <b>" + h(s.zone_entree) + "</b>");
+    if (s.stop) t.push("Stop : <b>" + (s.stop_source === "estime" ? "~" : "") + px(s.stop) + "</b>"
+                       + ({ estime: " <i>(est. 0,9 %)</i>", chart: " <i>(chart)</i>" }[s.stop_source] || ""));
+    if (s.take_profits?.length) t.push("TP : " + s.take_profits.map(px).join(" · "));
+    return [t.join("\n"), h(s.resume || ""), s.url ? '<a href="' + h(s.url) + '">X</a>' : ""];
+  }
+
+  soldeOffre(o, sol) { return o.test && (sol || 0) < 1 ? 1000 : sol; }
+
+  async devisOffre(o, live) {
+    const s = o.signal, sym = symboleDe(s.ticker);
+    if (!live) return [null, "prix Bitunix indisponible"];
+    let p, d;
+    try {
+      p = await this.paire(sym);
+      d = L.devis(s.sens, live, Number(s.stop), Number(o.risque), this.soldeOffre(o, await this.solde()) || 0, p.levMax, o.frais);
+    } catch (e) { return [null, e.message]; }
+    const q = L.caler(d.qte, p.pas);
+    if (q < p.min || q <= 0) return [null, "risque trop petit : quantité minimale " + qt(p.min) + " " + baseDe(sym)];
+    d.qte = q;
+    const be = L.breakEven(s.sens, live, Number(s.stop), q, this.cfg.bePart, true);
+    if (be) { be.prix = L.calerLoin(be.prix, p.tick, s.sens); be.qte = L.caler(q * this.cfg.bePart, p.pas); }
+    d.be = be;
+    return [d, null];
+  }
+
+  async carteOffre(o) {
+    const s = o.signal, sens = s.sens, sym = symboleDe(s.ticker), stop = Number(s.stop);
+    const live = await this.prix(sym);
+    let [tete, resume, pied] = this.alerte(s);
+    if (o.test) tete = "🧪 <i>Test — aucun ordre réel</i>\n" + tete;
+    let direct = "";
+    if (live) {
+      direct = "📡 <b>" + px(live) + "</b> sur Bitunix  <i>" + this.heure() + "</i>";
+      if (s.entree) direct += "\n" + pct((live - s.entree) / s.entree * 100) + " vs son entrée";
+      const dist = (live - stop) / live * 100 * (sens === "long" ? 1 : -1);
+      direct += dist > 0 ? "  ·  stop à " + pct(dist, false) : "\n⛔ <b>Le prix a déjà passé le stop</b>";
+    }
+    const bas = []; let boutons = [];
+    const id = o.id;
+    switch (o.etape) {
+      case "proposee":
+        bas.push("<b>Tu rentres dans ce trade ?</b>");
+        boutons = [[bouton("✅ Oui, je rentre", "o:" + id), bouton("✖️ Non", "n:" + id)]];
+        break;
+      case "montant": {
+        const sol = this.soldeOffre(o, await this.solde());
+        const p = await this.paire(sym).catch(() => ({ levMax: 100 }));
+        const plafond = Math.min(live ? L.risqueMax(sens, live, stop, sol || 0, p.levMax) : 0, sol || 0);
+        bas.push("💰 Dispo <b>" + (sol === null ? "?" : usd(sol)) + "</b>  ·  risque max ≈ " + usd(plafond)
+                 + "\n<b>Combien tu risques ?</b> <i>(frais " + (o.frais ? "inclus" : "non inclus") + ")</i>");
+        const choix = this.cfg.risques.filter(r => r <= plafond).map(r => bouton(g(r) + " $", "r:" + id + ":" + g(r)));
+        for (let i = 0; i < choix.length; i += 3) boutons.push(choix.slice(i, i + 3));
+        boutons.push([bouton("✏️ Autre montant", "a:" + id), bouton((o.frais ? "☑️" : "⬜") + " Frais inclus", "f:" + id)]);
+        boutons.push([bouton("↩️ Retour", "b:" + id), bouton("✖️ Non", "n:" + id)]);
+        break;
+      }
+      case "confirmation": {
+        const [d, err] = await this.devisOffre(o, live);
+        if (err) {
+          bas.push("⚠️ " + h(err));
+          boutons = [[bouton("💰 Autre montant", "o:" + id), bouton("✖️ Annuler", "n:" + id)]];
+        } else {
+          const be = d.be;
+          bas.push("<b>Risque " + g(o.risque) + " $</b> → perte au stop " + usd(d.perte_au_stop) + (o.frais ? "  <i>(frais inclus)</i>" : "")
+                   + "\n" + qt(d.qte) + " " + h(baseDe(sym)) + "  ·  " + d.levier + "x isolé  ·  marge " + usd(d.marge)
+                   + (be ? "\n🎯 Break-even : " + g(this.cfg.bePart * 100) + " % fermés à " + px(be.prix)
+                           + "  <i>(" + be.rr.toFixed(2).replace(".", ",") + " R)</i>" : ""));
+          boutons = [[bouton("✅ Entrer — risque " + g(o.risque) + " $", "c:" + id)],
+                     [bouton("💰 Autre montant", "o:" + id), bouton("✖️ Annuler", "n:" + id)]];
+        }
+        break;
+      }
+      case "envoi": bas.push("⏳ <b>Envoi de l'ordre…</b>"); break;
+      case "prise": bas.push("✅ <b>Entré</b> — risque " + g(o.risque || 0) + " $. Suivi dans 💼 <b>Mes trades</b>."); direct = ""; break;
+      case "refusee": bas.push("✖️ <i>Pas pris.</i>"); direct = ""; break;
+      case "expiree": bas.push("⌛ <i>Offre expirée.</i>"); direct = ""; break;
+      case "echec": bas.push("⚠️ <b>Ordre refusé</b> : " + h(o.erreur || "")); break;
+    }
+    const limite = o.photo ? 1024 : 4000;
+    const base = [tete, direct, bas.join("\n"), pied].filter(Boolean).join("\n\n").length;
+    const place = limite - base - 4;
+    if (resume && place < resume.length) {
+      if (place > 60) {
+        let c = resume.slice(0, place - 1);
+        c = c.slice(0, c.lastIndexOf(" ") > 0 ? c.lastIndexOf(" ") : c.length);
+        const amp = c.lastIndexOf("&");
+        if (amp > c.length - 8) c = c.slice(0, amp);
+        resume = c + "…";
+      } else resume = "";
+    }
+    return [[tete, resume, direct, bas.join("\n"), pied].filter(Boolean).join("\n\n").slice(0, limite), boutons];
+  }
+
+  async majOffre(o, force = false) {
+    const [t, b] = await this.carteOffre(o);
+    await this.editer(o.message_id, t, b, o.photo, force);
+  }
+
+  async entrer(o) {
+    const s = o.signal, sym = symboleDe(s.ticker), sens = s.sens;
+    const live = await this.prix(sym);
+    await this.solde(true);
+    const [d, err] = await this.devisOffre(o, live);
+    if (err) return err;
+    const p = await this.paire(sym);
+    const bx = this.bxPour(o.test);
+    const [cote, oppose] = sens === "long" ? ["BUY", "SELL"] : ["SELL", "BUY"];
+    const stop = L.caler(Number(s.stop), p.tick);
+    try {
+      await bx.margeIsolee(sym);
+      await bx.levier(sym, d.levier);
+      await bx.marche(sym, cote, d.qte, stop);
+    } catch (e) { return e.message; }
+    let beId = "", beErr = "";
+    if (d.be && d.be.qte > 0) {
+      await new Promise(r => setTimeout(r, 300));
+      try { beId = await bx.limiteReduce(sym, oppose, d.be.qte, d.be.prix); } catch (e) { beErr = e.message; }
+    }
+    const c = { id: this.id(), symbole: sym, sens, qteInit: d.qte, risque: d.perte_au_stop, beId,
+                bePrix: d.be?.prix || null, bePris: false, url: s.url, test: !!o.test, position: null, ouvertA: Date.now() };
+    if (o.test) {
+      const pid = "TEST-" + c.id;
+      this.e.tests[pid] = { positionId: pid, symbol: sym, side: sens === "long" ? "LONG" : "SHORT", qty: d.qte,
+                            avgOpenPrice: live, leverage: d.levier, margin: d.marge, liqPrice: d.liquidation, sl: stop,
+                            tps: d.be ? [{ id: beId, prix: d.be.prix, qte: d.be.qte }] : [], cree: Date.now() };
+      c.position = pid;
+    }
+    this.e.copies[c.id] = c;
+    if (beErr) await this.envoyer("trades", "⚠️ Entré sur " + h(baseDe(sym)) + ", mais le TP break-even a été refusé : " + h(beErr) + "\nAjoute-le avec 🎯 sur la carte.");
+    return null;
+  }
+
+  // ══ 💼 MES TRADES ═════════════════════════════════════════
+  async lirePositions() {
+    let reelles = [], tpsl = [], ordres = [];
+    try { [reelles, tpsl, ordres] = await Promise.all([this.bx.positions(), this.bx.tpsl(), this.bx.ordres()]); }
+    catch (e) { console.log("[suivi]", e.message); return null; }
+    const lst = [];
+    for (const p of reelles || []) {
+      const pid = String(p.positionId), sym = p.symbol;
+      const fermeture = ["LONG", "BUY"].includes(String(p.side).toUpperCase()) ? "SELL" : "BUY";
+      const stops = tpsl.filter(o => String(o.positionId) === pid && o.slPrice && o.slPrice !== "0").map(o => Number(o.slPrice));
+      const tps = ordres.filter(o => o.symbol === sym && o.reduceOnly && String(o.side).toUpperCase() === fermeture && String(o.orderType).toUpperCase() === "LIMIT")
+        .map(o => ({ id: String(o.orderId), prix: Number(o.price || 0), qte: Number(o.qty || 0) }))
+        .concat(tpsl.filter(o => String(o.positionId) === pid && o.tpPrice && o.tpPrice !== "0")
+          .map(o => ({ id: "tpsl-" + o.id, prix: Number(o.tpPrice), qte: Number(o.tpQty || 0) })));
+      lst.push(this.normaliser(p, stops, tps, false));
+    }
+    for (const t of Object.values(this.e.tests)) {
+      const live = await this.prix(t.symbol);
+      const s = t.side === "LONG" ? 1 : -1;
+      lst.push(this.normaliser({ ...t, unrealizedPNL: s * ((live || t.avgOpenPrice) - t.avgOpenPrice) * t.qty },
+                               t.sl ? [t.sl] : [], t.tps || [], true));
+    }
+    return lst;
+  }
+
+  normaliser(p, stops, tps, test) {
+    const sens = ["LONG", "BUY"].includes(String(p.side).toUpperCase()) ? "long" : "short";
+    const f = k => Number(p[k] || 0) || 0;
+    return { pid: String(p.positionId), symbole: p.symbol, sens, qte: f("qty"), entree: f("avgOpenPrice"),
+             pnl: f("unrealizedPNL"), marge: f("margin"), levier: p.leverage, liq: f("liqPrice"),
+             stop: stops.length ? (sens === "long" ? Math.max(...stops) : Math.min(...stops)) : null,
+             tps: [...tps].sort((a, b) => sens === "long" ? a.prix - b.prix : b.prix - a.prix), test };
+  }
+
+  copieDe(pos) {
+    const cs = Object.values(this.e.copies);
+    let c = cs.find(c => c.position === pos.pid);
+    if (c) return c;
+    c = cs.find(c => !c.position && !c.test && c.symbole === pos.symbole && c.sens === pos.sens && Date.now() - c.ouvertA < 600e3);
+    if (c) c.position = pos.pid;
+    return c || null;
+  }
+
+  async cartePosition(pos, carte) {
+    const sym = baseDe(pos.symbole), live = await this.prix(pos.symbole), copie = this.copieDe(pos);
+    const l = [(pos.test ? "🧪 <i>Test</i>  " : "") + (pos.sens === "long" ? "🟢" : "🔴") + " <b>" + h(sym) + " : " + pos.sens.toUpperCase()
+               + "</b>  ·  " + (pos.levier || "?") + "x" + (copie ? "  ·  <i>copié d'Astro</i>" : "")];
+    if (live && pos.entree)
+      l.push("Entry <b>" + px(pos.entree) + "</b>  →  📡 <b>" + px(live) + "</b>  <i>(" + pct((live - pos.entree) / pos.entree * 100) + ")</i>");
+    let ligne = (pos.pnl >= 0 ? "📈" : "📉") + " PnL <b>" + usd(pos.pnl, true) + "</b>";
+    if (copie?.risque) ligne += "  ·  " + (pos.pnl >= 0 ? "+" : "") + (pos.pnl / copie.risque).toFixed(2).replace(".", ",") + " R";
+    else if (pos.marge) ligne += "  ·  " + pct(pos.pnl / pos.marge * 100) + " de la marge";
+    l.push(ligne);
+    l.push("🛑 Stop <b>" + (pos.stop ? px(pos.stop) : "aucun ⚠️") + "</b>" + (pos.liq ? "  ·  liq " + px(pos.liq) : ""));
+    if (pos.tps.length) l.push("🎯 TP " + pos.tps.slice(0, 3).map(t => px(t.prix) + (t.qte ? " <i>(" + qt(t.qte) + ")</i>" : "")).join("  ·  "));
+    l.push(qt(pos.qte) + " " + h(sym) + (pos.marge ? "  ·  marge " + usd(pos.marge) : "") + "  ·  <i>" + this.heure() + "</i>");
+    const a = carte.action || {}, pid = pos.pid;
+    let boutons;
+    if (a.type === "fermer") {
+      const p = await this.paire(pos.symbole).catch(() => ({ pas: 0 }));
+      const q = a.part >= 100 ? pos.qte : L.caler(pos.qte * a.part / 100, p.pas);
+      l.push("\n❓ <b>" + (a.part >= 100 ? "Tout fermer" : "Fermer " + g(a.part) + " %") + "</b> (" + qt(q) + " " + h(sym) + ") au marché ?");
+      boutons = [[bouton("✅ Confirmer", "y:" + pid), bouton("↩️ Annuler", "z:" + pid)]];
+    } else if (a.type === "tp") {
+      l.push("\n🎯 TP à <b>" + px(a.prix) + "</b> : quelle part fermer là ?");
+      boutons = [[["25 %", "25"], ["50 %", "50"], ["Tout", "100"]].map(([t, v]) => bouton(t, "q:" + pid + ":" + v)), [bouton("↩️ Annuler", "z:" + pid)]];
+    } else {
+      boutons = [[bouton("🛑 Déplacer le stop", "s:" + pid), bouton("⚖️ Stop au BE", "e:" + pid)],
+                 [bouton("🎯 Ajouter un TP", "t:" + pid), ...(pos.tps.length ? [bouton("🗑 Annuler les TP", "u:" + pid)] : [])],
+                 [bouton("✂️ 25 %", "k:" + pid + ":25"), bouton("✂️ 50 %", "k:" + pid + ":50"), bouton("✖️ Tout fermer", "k:" + pid + ":100")]];
+    }
+    if (a.note) l.push("\n" + a.note);
+    return [l.join("\n"), boutons];
+  }
+
+  async suivre(forcePid = null) {
+    const lst = await this.lirePositions();
+    if (!lst) return;
+    const presentes = new Set();
+    for (const pos of lst) {
+      presentes.add(pos.pid);
+      let carte = this.e.cartes[pos.pid];
+      if (!carte) {
+        carte = { symbole: pos.symbole, sens: pos.sens, message_id: null, qte: pos.qte, action: null, test: pos.test, dernier: pos };
+        this.e.cartes[pos.pid] = carte;
+        const [t, b] = await this.cartePosition(pos, carte);
+        carte.message_id = await this.envoyer("trades", t, { boutons: b });
+        continue;
+      }
+      const copie = this.copieDe(pos);
+      if (copie?.beId && !copie.bePris && pos.qte < carte.qte - 1e-12 && pos.tps.every(t => t.id !== copie.beId)) {
+        copie.bePris = true;
+        await this.envoyer("trades", "🎯 <b>Break-even pris</b> sur " + h(baseDe(pos.symbole)) + " : " + g(this.cfg.bePart * 100)
+          + " % fermés à " + px(copie.bePrix) + ". Le reste ne peut plus te faire perdre.", { reponseA: carte.message_id });
+      }
+      carte.qte = pos.qte; carte.dernier = pos;
+      const [t, b] = await this.cartePosition(pos, carte);
+      await this.editer(carte.message_id, t, b, false, pos.pid === forcePid);
+    }
+    for (const [pid, carte] of Object.entries(this.e.cartes)) if (!presentes.has(pid)) await this.fermee(pid, carte);
+  }
+
+  async fermee(pid, carte) {
+    const d = carte.dernier || {};
+    await this.editer(carte.message_id, (carte.test ? "🧪 <i>Test</i>  " : "") + "🏁 <b>" + h(baseDe(carte.symbole)) + " : " + carte.sens.toUpperCase()
+      + "</b> — position fermée" + (d.entree ? "\nEntry " + px(d.entree) : "") + "\nDernier PnL affiché : " + usd(d.pnl || 0, true)
+      + "\n<i>Résultat exact dans l'app Bitunix.</i>", [], false, true);
+    for (const [cid, c] of Object.entries(this.e.copies)) {
+      if (c.position !== pid) continue;
+      if (c.beId && !c.bePris && !c.test) { try { await this.bx.annuler(c.symbole, c.beId); } catch {} }
+      delete this.e.copies[cid];
+    }
+    delete this.e.tests[pid];
+    delete this.e.cartes[pid];
+  }
+
+  pos(pid) { const c = this.e.cartes[pid]; return [c, c?.dernier]; }
+
+  async actFermer(pid, part, raison = "") {
+    const [carte, pos] = this.pos(pid);
+    if (!pos) return "position introuvable";
+    const bx = this.bxPour(pos.test);
+    let q;
+    try {
+      if (part >= 100) {
+        q = pos.qte;
+        if (pos.test) delete this.e.tests[pid]; else await bx.fermer(pid);
+      } else {
+        const p = await this.paire(pos.symbole);
+        q = L.caler(pos.qte * part / 100, p.pas);
+        if (q <= 0) return "quantité trop petite pour fermer " + g(part) + " %";
+        await bx.marche(pos.symbole, pos.sens === "long" ? "SELL" : "BUY", q, null, true);
+        if (pos.test && this.e.tests[pid]) this.e.tests[pid].qty = Number((pos.qte - q).toFixed(10));
+      }
+    } catch (e) { return e.message; }
+    await this.envoyer("trades", "✂️ " + (raison ? raison + "\n→ " : "") + "Fermé <b>" + qt(q) + " " + h(baseDe(pos.symbole)) + "</b> au marché.",
+                       { reponseA: carte.message_id });
+    return null;
+  }
+
+  async actStop(pid, prix) {
+    const [carte, pos] = this.pos(pid);
+    if (!pos) return "position introuvable";
+    const live = await this.prix(pos.symbole);
+    if (live && ((pos.sens === "long" && prix >= live) || (pos.sens === "short" && prix <= live)))
+      return "un stop de " + pos.sens + " doit être " + (pos.sens === "long" ? "sous le" : "au-dessus du") + " prix actuel (" + px(live) + ")";
+    try {
+      const p = await this.paire(pos.symbole);
+      prix = L.caler(prix, p.tick);
+      if (pos.test) this.e.tests[pid].sl = prix; else await this.bx.deplacerStop(pos.symbole, pid, prix);
+    } catch (e) { return e.message; }
+    carte.action = { note: "✅ Stop déplacé à <b>" + px(prix) + "</b>" };
+    return null;
+  }
+
+  async actBe(pid) {
+    const [, pos] = this.pos(pid);
+    if (!pos?.entree) return "position introuvable";
+    const e = pos.entree;
+    const brut = pos.sens === "long" ? e * (1 + L.TAKER) / (1 - L.TAKER) : e * (1 - L.TAKER) / (1 + L.TAKER);
+    try { const p = await this.paire(pos.symbole); return this.actStop(pid, L.calerLoin(brut, p.tick, pos.sens)); }
+    catch (er) { return er.message; }
+  }
+
+  async actTp(pid, prix, part) {
+    const [carte, pos] = this.pos(pid);
+    if (!pos) return "position introuvable";
+    const live = await this.prix(pos.symbole);
+    if (live && ((pos.sens === "long" && prix <= live) || (pos.sens === "short" && prix >= live)))
+      return "un TP de " + pos.sens + " doit être " + (pos.sens === "long" ? "au-dessus du" : "sous le") + " prix actuel (" + px(live) + ")";
+    try {
+      const p = await this.paire(pos.symbole);
+      const q = L.caler(part >= 100 ? pos.qte : pos.qte * part / 100, p.pas);
+      if (q <= 0) return "quantité trop petite";
+      prix = L.calerLoin(prix, p.tick, pos.sens);
+      const id = await this.bxPour(pos.test).limiteReduce(pos.symbole, pos.sens === "long" ? "SELL" : "BUY", q, prix);
+      if (pos.test) (this.e.tests[pid].tps ||= []).push({ id, prix, qte: q });
+      carte.action = { note: "✅ TP posé : " + qt(q) + " à <b>" + px(prix) + "</b>" };
+    } catch (e) { return e.message; }
+    return null;
+  }
+
+  async actAnnulerTp(pid) {
+    const [carte, pos] = this.pos(pid);
+    if (!pos) return "position introuvable";
+    let n = 0;
+    for (const t of pos.tps) {
+      if (String(t.id).startsWith("tpsl-")) continue;
+      try { if (!pos.test) await this.bx.annuler(pos.symbole, t.id); n++; } catch {}
+    }
+    if (pos.test && this.e.tests[pid]) this.e.tests[pid].tps = [];
+    carte.action = { note: "🗑 " + n + " TP annulé" + (n > 1 ? "s" : "") };
+    return null;
+  }
+
+  async clotureAstro(s) {
+    const sym = symboleDe(s.ticker);
+    let part = s.cloture_pct;
+    if (!part && s.statut === "cloture") part = 100;
+    const lien = s.url ? '  <a href="' + h(s.url) + '">post</a>' : "";
+    for (const c of Object.values(this.e.copies)) {
+      if (c.symbole !== sym || c.sens !== s.sens || !c.position) continue;
+      const [carte, pos] = this.pos(c.position);
+      if (!pos) continue;
+      if (part) {
+        let err;
+        if (part >= 100) err = await this.actFermer(c.position, 100, "Astro ferme tout" + lien);
+        else {
+          // Sa part se compte sur la position de depart, pas sur ce qu'il reste.
+          const p = await this.paire(sym);
+          const voulu = L.caler(c.qteInit * part / 100, p.pas);
+          err = await this.actFermer(c.position, pos.qte ? Math.min(100, voulu / pos.qte * 100) : 100, "Astro ferme " + g(part) + " %" + lien);
+        }
+        if (err) await this.envoyer("trades", "⚠️ Astro ferme une partie, mais ma fermeture a échoué : " + h(err) + "\nFerme avec les boutons de la carte.", { reponseA: carte.message_id });
+      } else {
+        await this.envoyer("trades", "💬 Astro prend des profits sur " + h(baseDe(sym)) + " sans dire combien." + lien
+          + "\n<i>" + h(String(s.resume || "").slice(0, 220)) + "</i>\n\n<b>Tu fermes une partie ?</b>",
+          { boutons: [[["✂️ 25 %", "25"], ["✂️ 50 %", "50"], ["✖️ Tout", "100"]].map(([t, v]) => bouton(t, "k:" + c.position + ":" + v))], reponseA: carte.message_id });
+      }
+    }
+  }
+
+  // ── Telegram entrant ──
+  proprio(u) { return String(u?.id) === this.cfg.proprio; }
+
+  async traiter(maj) {
+    if (maj.callback_query) return this.clic(maj.callback_query);
+    const m = maj.message;
+    if (!m || !this.proprio(m.from)) return;
+    const texte = String(m.text || "").trim();
+    const cmd = texte.split("@")[0].split(" ")[0].toLowerCase();
+    const chat = String(m.chat.id);
+    if (cmd === "/start" || cmd === "/copy") return this.installer(chat);
+    if (chat !== String(this.e.chat)) return;
+    if (cmd === "/test") {
+      if (this.e.dernier) await this.proposer({ ...this.e.dernier }, true);
+      else await this.envoyer("astro", "Aucun trade d'Astro reçu pour l'instant : /test marchera dès le prochain.");
+      return this.effacer(m.message_id);
+    }
+    const rep = m.reply_to_message?.message_id;
+    const saisie = rep ? this.e.saisies[String(rep)] : null;
+    if (!saisie) return;
+    delete this.e.saisies[String(rep)];
+    await this.effacer(rep, m.message_id);
+    const v = L.nombreSaisi(texte);
+    if (!(v > 0)) return this.envoyer(saisie.sujet || "trades", "Nombre illisible : « " + h(texte.slice(0, 40)) + " ». Réessaie avec le bouton.");
+    if (saisie.type === "montant") {
+      const o = this.e.offres[saisie.offre];
+      if (o && ["montant", "confirmation"].includes(o.etape)) { o.risque = v; o.etape = "confirmation"; await this.majOffre(o, true); }
+      return;
+    }
+    const [carte] = this.pos(saisie.pid);
+    if (!carte) return;
+    let err = null;
+    if (saisie.type === "stop") err = await this.actStop(saisie.pid, v);
+    else carte.action = { type: "tp", prix: v };
+    if (err) carte.action = { note: "⚠️ " + h(err) };
+    await this.suivre(saisie.pid);
+  }
+
+  repondre(cb, texte = "", alerte = false) {
+    return this.tg("answerCallbackQuery", { callback_query_id: cb.id, text: texte.slice(0, 190) || undefined, show_alert: alerte });
+  }
+
+  async clic(cb) {
+    if (!this.proprio(cb.from)) return this.repondre(cb, "Réservé au propriétaire du compte.", true);
+    const parts = String(cb.data || "").split(":");
+    const [action, ident] = parts;
+    if ("kyzsetqu".includes(action) && action.length === 1) return this.clicPosition(cb, action, ident, parts);
+    const o = this.e.offres[ident];
+    if (!o || !ACTIVES.includes(o.etape)) return this.repondre(cb, "Cette offre est terminée.");
+    if (action === "n") o.etape = "refusee";
+    else if (action === "o" || action === "b") { o.etape = action === "o" ? "montant" : "proposee"; await this.solde(true); }
+    else if (action === "f") o.frais = !o.frais;
+    else if (action === "r") { o.risque = Number(parts[2]); o.etape = "confirmation"; }
+    else if (action === "a") {
+      await this.repondre(cb);
+      return this.demander("astro", "✏️ Combien de $ risques-tu ? <i>Réponds à ce message, ex : 25</i>", { type: "montant", offre: o.id, sujet: "astro" });
+    } else if (action === "c") {
+      if (o.etape !== "confirmation") return this.repondre(cb, "Choisis d'abord le montant.");
+      o.etape = "envoi";
+      await this.repondre(cb, "Envoi de l'ordre…");
+      await this.majOffre(o, true);
+      await this.sauver();
+      const err = await this.entrer(o);
+      o.etape = err ? "echec" : "prise"; o.erreur = err || "";
+      await this.majOffre(o, true);
+      return this.suivre();
+    }
+    await this.repondre(cb);
+    await this.majOffre(o, true);
+  }
+
+  async clicPosition(cb, action, pid, parts) {
+    const [carte, pos] = this.pos(pid);
+    if (!carte || !pos) return this.repondre(cb, "Position introuvable ou déjà fermée.");
+    let err = null, info = "";
+    if (action === "k") carte.action = { type: "fermer", part: Number(parts[2]) };
+    else if (action === "y") {
+      const a = carte.action || {};
+      if (a.type === "fermer") { carte.action = null; err = await this.actFermer(pid, a.part); info = "Ordre envoyé"; }
+    } else if (action === "z") carte.action = null;
+    else if (action === "s") {
+      await this.repondre(cb);
+      return this.demander("trades", "🛑 Nouveau stop pour " + h(baseDe(pos.symbole)) + " " + pos.sens.toUpperCase()
+        + " ? <i>Réponds avec le prix (actuel " + px(await this.prix(pos.symbole)) + ")</i>", { type: "stop", pid, sujet: "trades" });
+    } else if (action === "t") {
+      await this.repondre(cb);
+      return this.demander("trades", "🎯 À quel prix, le TP sur " + h(baseDe(pos.symbole)) + " ? <i>Réponds avec le prix</i>", { type: "tp", pid, sujet: "trades" });
+    } else if (action === "q") {
+      const a = carte.action || {};
+      if (a.type === "tp") { carte.action = null; err = await this.actTp(pid, a.prix, Number(parts[2])); }
+    } else if (action === "e") err = await this.actBe(pid);
+    else if (action === "u") err = await this.actAnnulerTp(pid);
+    if (err) carte.action = { note: "⚠️ " + h(err) };
+    await this.repondre(cb, err ? "⚠️ " + err : info, !!err);
+    await this.suivre(pid);
+  }
+
+  async rafraichirOffres() {
+    const now = Date.now();
+    for (const o of Object.values(this.e.offres)) {
+      if (!ACTIVES.includes(o.etape)) continue;
+      if (now - o.cree > this.cfg.offreMin * 60e3) { o.etape = "expiree"; await this.majOffre(o, true); }
+      else await this.majOffre(o);
+    }
+    for (const [k, o] of Object.entries(this.e.offres))
+      if (!ACTIVES.includes(o.etape) && o.etape !== "envoi" && now - o.cree > 86400e3) delete this.e.offres[k];
+    for (const [pid, t] of Object.entries(this.e.tests))
+      if (now - (t.cree || now) > this.cfg.offreMin * 60e3) delete this.e.tests[pid];
+  }
+}

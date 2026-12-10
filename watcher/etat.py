@@ -295,7 +295,7 @@ def noter_trade(etat: dict, handle: str, analyse: dict, instant,
 
 
 def noter_signal(etat: dict, handle: str, tweet: dict, analyse: dict,
-                 alerte: str = "") -> None:
+                 alerte: str = ""):
     """Publie le trade lu dans un post, pour le bot de copy trading.
 
     Le bot tourne sur le PC et lit state.json sur GitHub : c'est le seul
@@ -303,17 +303,17 @@ def noter_signal(etat: dict, handle: str, tweet: dict, analyse: dict,
     (part fermee), avec de quoi l'afficher. Le reste ne l'interesse pas.
     """
     if not isinstance(analyse, dict) or analyse.get("erreur"):
-        return
+        return None
     statut = (analyse.get("statut") or "").lower()
     sens = (analyse.get("sens") or "").lower()
     if sens not in ("short", "long"):
-        return
+        return None
     entree_ok = statut in ("ouverture", "intention") and analyse.get("stop_loss")
     sortie_ok = statut in ("en_cours", "cloture") and (
         analyse.get("cloture_pct") or statut == "cloture"
         or "tp" in (analyse.get("resume") or "").lower())
     if not (entree_ok or sortie_ok):
-        return
+        return None
     images = tweet.get("images") or []
     fiche = {
         "tweet_id": str(tweet.get("id") or ""),
@@ -338,6 +338,7 @@ def noter_signal(etat: dict, handle: str, tweet: dict, analyse: dict,
     bloc = etat.setdefault(handle, {})
     liste = [f for f in bloc.get("signaux", []) if f.get("tweet_id") != fiche["tweet_id"]]
     bloc["signaux"] = (liste + [fiche])[-_MAX_SIGNAUX:]
+    return fiche
 
 
 def maj_trade(etat: dict, handle: str, fiche: dict, analyse: dict,
