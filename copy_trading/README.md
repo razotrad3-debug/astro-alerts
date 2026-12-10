@@ -1,8 +1,15 @@
 # Astro Copy Trading
 
 Bot Telegram qui copie les trades d'Astro sur Bitunix, **avec ton accord à chaque trade**.
-Il tourne sur le PC (la clé Bitunix ne quitte jamais la machine) et lit les trades
-que le watcher GitHub publie dans `state.json` (bloc `signaux`).
+
+**En production : Cloudflare** (`cloud/`), 24 h/24, PC éteint. Worker
+`astro-copy-trading` (compte kashamajourney) + un objet durable qui garde l'état et
+rafraîchit les cartes en direct. Le watcher GitHub lui envoie chaque trade lu
+(`COPY_URL` / `COPY_SECRET`). Clés : `cloud\poser_cles.ps1` (lit tes fichiers,
+n'affiche rien). Santé : `https://astro-copy-trading.astro-copy-trading.workers.dev/sante`.
+
+La version Python (`bot.py`) fait la même chose en local ; elle ne doit plus tourner
+en même temps (Telegram ne livre les clics qu'à un seul des deux).
 
 ## Le groupe
 

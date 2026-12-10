@@ -25,6 +25,7 @@ foreach ($paire in @(@('BITUNIX_API_KEY', $bitunix.BITUNIX_API_KEY),
 $cle = (Get-Content -LiteralPath (Join-Path $PSScriptRoot '.copy_secret') -Raw).Trim()
 $url = 'https://astro-copy-trading.astro-copy-trading.workers.dev'
 Write-Host "`nBranchement de Telegram :"
-Invoke-RestMethod "$url/installer?cle=$cle" | ConvertTo-Json -Compress
+$chat = (Get-Content -LiteralPath (Join-Path $PSScriptRoot '.copy_chat') -Raw).Trim()
+Invoke-RestMethod "$url/installer?cle=$cle&chat=$chat" | ConvertTo-Json -Compress -Depth 5
 Write-Host "`nEtat :"
 Invoke-RestMethod "$url/sante" | ConvertTo-Json -Compress

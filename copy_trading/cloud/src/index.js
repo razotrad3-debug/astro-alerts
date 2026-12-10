@@ -31,7 +31,12 @@ export default {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ url: url.origin + "/telegram", secret_token: env.COPY_SECRET,
                                allowed_updates: ["message", "callback_query"], drop_pending_updates: true }) });
-      return new Response(JSON.stringify(await r.json()), { headers: { "Content-Type": "application/json" } });
+      const webhook = await r.json();
+      // Installe aussi le groupe tout de suite (sujets + messages d'accueil).
+      const chat = url.searchParams.get("chat");
+      let groupe = null;
+      if (chat) groupe = await (await stub.fetch(new Request("https://do/installer", { method: "POST", body: chat }))).text();
+      return Response.json({ webhook, groupe });
     }
     return new Response("Astro Copy Trading");
   },
@@ -170,6 +175,11 @@ export class Copieur extends DurableObject {
     try {
       if (url.pathname === "/telegram") await this.traiter(JSON.parse(await req.text()));
       else if (url.pathname === "/signal") await this.signal(JSON.parse(await req.text()));
+      else if (url.pathname === "/installer") {
+        await this.installer(String(await req.text()).trim());
+        await this.sauver(); await this.planifier();
+        return new Response(JSON.stringify(this.e.sujets));
+      }
       else if (url.pathname === "/sante") {
         let solde = null, err = null;
         try { solde = await this.bx.solde(); } catch (e) { err = e.message; }
