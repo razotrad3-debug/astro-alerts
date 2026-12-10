@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.11";
+const VERSION = "2026-12-10.12";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -692,10 +692,12 @@ export class Copieur extends DurableObject {
       const rond = [25, 50, 75, 100].find(c => Math.abs(c / 100 * pos.qte - t.qte) <= pas + 1e-12);
       return " (" + g(rond || Math.round(t.qte / pos.qte * 100)) + " %)";
     };
+    // Les TP vont tout en bas de la carte, numérotés du plus proche au plus loin de l'entrée.
     let k = 0;
-    [...pos.tps].sort((a, b) => sg * (a.prix - b.prix)).slice(0, 5).forEach(t => n.push({
-      nom: "TP" + (++k) + part(t), prix: t.prix, texte: px(t.prix),
-      note: [estBe(t) ? "break-even" : "", pos.entree && t.qte ? L.usd(gainTp(t), true) : ""].filter(Boolean).join(", ") }));
+    const lignesTp = [...pos.tps].sort((a, b) => sg * (a.prix - b.prix)).slice(0, 5).map(t => {
+      const note = [estBe(t) ? "break-even" : "", pos.entree && t.qte ? L.usd(gainTp(t), true) : ""].filter(Boolean).join(", ");
+      return "TP" + (++k) + part(t) + " : <b>" + px(t.prix) + " $</b>" + (note ? "  <i>(" + note + ")</i>" : "");
+    });
     l.push("\n" + this.echelle(n));
     const ligneP = [];
     if (live) ligneP.push("Prix actuel : <b>" + px(live) + " $</b>"
@@ -704,6 +706,7 @@ export class Copieur extends DurableObject {
     l.push("\n" + ligneP.join("\n"));
     const r = this.risqueRestant(pos);
     l.push("\nRisque : <b>" + (r === null ? "aucun SL" : r === 0 ? "0 $</b>  <i>(SL en gain)</i><b>" : L.usd(r)) + "</b>");
+    if (lignesTp.length) l.push("\n" + lignesTp.join("\n"));
     const a = carte.action || {}, pid = pos.pid;
     let boutons;
     if (a.type === "fermer") {
@@ -837,7 +840,7 @@ export class Copieur extends DurableObject {
         if (pos.test) this.e.tests[pid].tps = (this.e.tests[pid].tps || []).filter(t => t.id !== deja.id);
         else await this.bx.annuler(pos.symbole, deja.id);
         if (copie) { copie.beId = ""; copie.bePrix = null; } else carte.bePrix = null;
-        carte.action = { note: "TP break-even retiré." };
+        carte.action = null;
         return null;
       }
       const live = await this.prix(pos.symbole);
@@ -849,7 +852,7 @@ export class Copieur extends DurableObject {
       if (pos.test) (this.e.tests[pid].tps ||= []).push({ id, prix, qte: q });
       if (copie) { copie.beId = id; copie.bePrix = prix; copie.bePris = false; }
       else carte.bePrix = prix;
-      carte.action = { note: "TP break-even ajouté." };
+      carte.action = null;
     } catch (e) { return e.message; }
     return null;
   }
@@ -867,7 +870,7 @@ export class Copieur extends DurableObject {
       prix = L.calerLoin(prix, p.tick, pos.sens);
       const id = await this.bxPour(pos.test).limiteReduce(pos.symbole, pos.sens === "long" ? "SELL" : "BUY", q, prix);
       if (pos.test) (this.e.tests[pid].tps ||= []).push({ id, prix, qte: q });
-      carte.action = { note: "TP ajouté." };
+      carte.action = null;
     } catch (e) { return e.message; }
     return null;
   }
@@ -881,7 +884,7 @@ export class Copieur extends DurableObject {
       try { if (!pos.test) await this.bx.annuler(pos.symbole, t.id); n++; } catch {}
     }
     if (pos.test && this.e.tests[pid]) this.e.tests[pid].tps = [];
-    carte.action = { note: n + " TP annulé" + (n > 1 ? "s" : "") };
+    carte.action = null;
     return null;
   }
 
