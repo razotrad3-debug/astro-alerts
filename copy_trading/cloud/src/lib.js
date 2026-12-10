@@ -21,7 +21,7 @@ export function levierMaxSur(sens, entree, stop, levierMax) {
 export function devis(sens, entree, stop, risque, solde, levierMax, fraisInclus = true) {
   if (!(entree > 0 && stop > 0)) throw new ErreurCalcul("prix invalides");
   if (!(risque > 0)) throw new ErreurCalcul("le risque doit être positif");
-  if (!(solde > 0)) throw new ErreurCalcul("solde nul sur Bitunix");
+  if (!(solde > 0)) throw new ErreurCalcul("ton solde futures Bitunix est à 0 : dépose des USDT pour pouvoir entrer");
   if ((sens === "long" && stop >= entree) || (sens === "short" && stop <= entree))
     throw new ErreurCalcul("le prix a déjà passé le SL");
   const levMax = levierMaxSur(sens, entree, stop, levierMax);
@@ -35,7 +35,8 @@ export function devis(sens, entree, stop, risque, solde, levierMax, fraisInclus 
   if (!(besoin >= 1)) besoin = 1;
   if (besoin > levMax) {
     const max = solde * levMax * dist / entree;
-    throw new ErreurCalcul("position trop grosse pour ton solde : risque max sur ce setup " + max.toFixed(2) + " $");
+    throw new ErreurCalcul("pas assez de solde : avec " + solde.toFixed(2).replace(".", ",") + " USDT, tu peux risquer au maximum "
+      + (Math.floor(max * 100) / 100).toFixed(2).replace(".", ",") + " USDT sur ce trade");
   }
   const perte = qte * dist + (fraisInclus ? qte * TAKER * (entree + stop) : 0);
   return { sens, entree, stop, qte, valeur, perte_au_stop: perte, levier: levMax,

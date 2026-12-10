@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.18";
+const VERSION = "2026-12-10.19";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -405,7 +405,7 @@ export class Copieur extends DurableObject {
     return n;
   }
 
-  soldeOffre(o, sol) { return o.test && (sol || 0) < 1 ? 1000 : sol; }
+  soldeOffre(o, sol) { return o.test && (sol || 0) < 1 ? 100 : sol; }
 
   // Position déjà ouverte sur ce ticker et ce sens (l'offre devient un ajout).
   positionOuverte(o) {
@@ -512,7 +512,10 @@ export class Copieur extends DurableObject {
           o.mode === "partiel" ? Math.min(p.levMax, this.cfg.partielLev) : p.levMax) : 0, sol || 0);
         if (o.mode === "partiel") bas.push("<b>Entrée partielle</b>  <i>(SL à " + g(this.cfg.partielPct * 100) + " % du prix)</i>");
         if (posOuv) bas.push("<i>Ajout à ta position " + sens.toUpperCase() + " " + h(baseDe(sym)) + ".</i>");
-        bas.push("<b>Combien tu risques ?</b>");
+        const fictif = o.test && sol === 100 ? "  <i>(fictif, pour le test)</i>" : "";
+        const n2 = x => (Math.floor((x || 0) * 100) / 100).toLocaleString("fr-FR", { maximumFractionDigits: 2 }).replace(/\u202f|\u00a0/g, " ");
+        bas.push("Solde : <b>" + n2(sol) + " USDT</b>" + fictif + "\nRisque max sur ce trade : <b>" + n2(plafond) + " USDT</b>");
+        bas.push(plafond > 0 ? "<b>Combien tu risques ?</b>" : "<b>Pas assez de solde pour entrer.</b> Dépose des USDT sur ton compte futures Bitunix.");
         const choix = this.cfg.risques.filter(r => r <= plafond).map(r => bouton(g(r) + " USDT", "r:" + id + ":" + g(r)));
         for (let i = 0; i < choix.length; i += 3) boutons.push(choix.slice(i, i + 3));
         boutons.push([bouton("Autre montant", "a:" + id), bouton(o.frais ? "Frais inclus ✓" : "Frais non inclus", "f:" + id)]);
@@ -522,7 +525,7 @@ export class Copieur extends DurableObject {
       case "confirmation": {
         const [d, err] = await this.devisOffre(o, live);
         if (err) {
-          bas.push("<b>Impossible :</b> " + h(err));
+          bas.push("<b>Impossible :</b> " + h(err.charAt(0).toUpperCase() + err.slice(1)) + ".");
           boutons = [[bouton("Autre montant", "o:" + id), bouton("Non", "n:" + id)]];
         } else {
           bas.push((o.mode === "partiel" ? "<b>Entrée partielle</b>\n" : "") + "Risque : <b>" + g(o.risque) + " USDT</b>"
