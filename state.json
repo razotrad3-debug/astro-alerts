@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10058",
-      "tg-10060",
-      "2128269250305646953",
       "1964808462208205043",
       "1965359645369008452",
       "1966302080236450203",
@@ -200,12 +197,12 @@
       "tg-10090",
       "tg-10091",
       "tg-10092",
-      "2131342887627653629"
+      "2131342887627653629",
+      "tg-10093",
+      "tg-10095",
+      "2131348908689199584"
     ],
     "empreintes": [
-      "img:GzhmUnzbkAUA2pL",
-      "img:GzteZjYa8AA2ifY",
-      "img:GzwpUT6a0AAGioq",
       "img:Gz0YutpbIAA4CiZ",
       "img:Gz4Y4VybsAAzRpE",
       "img:G0CthWxacAA3xqW",
@@ -402,7 +399,10 @@
       "txt:c40926130bbe23f4",
       "txt:79dc9ea17f90fe07",
       "txt:a3e232d16225705a",
-      "txt:a36ec2f0cbf71250"
+      "txt:a36ec2f0cbf71250",
+      "txt:7135dc2f426cc5dd",
+      "txt:100ec1ad3b767c6e",
+      "img:HZQShkCb0AACX37"
     ],
     "trades": [
       {
@@ -855,6 +855,28 @@
         "confiance": "moyenne",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>50 757.6</b> <i>(chart)</i>\nStop : <b>51 479.31</b> <i>(chart)</i>\nTP : 49 107.43 · 48 325.78 · 46 034.64 <i>(chart)</i>\n\nMes shorts atteignent leur troisième objectif et cumulent plus de 4300 points de gain pour un ratio risque/rendement de 7.\n\nJ'ai déjà pris mes profits sur 70% de la position, comme prévu après la baisse consécutive à l'évènement FOMC.\n\nJe laisse courir le reste de la position en attendant la suite des mouvements.\n\n<a href=\"https://x.com/astronomer_zero/status/2131224575686107298\">X</a>  ·  <i>11/12/2026 a 04h08</i>",
         "vu": 1796958529.6454256
+      },
+      {
+        "tweet_id": "2131348908689199584",
+        "url": "https://x.com/astronomer_zero/status/2131348908689199584",
+        "image": "https://pbs.twimg.com/media/HZQShkCb0AACX37.jpg?name=orig",
+        "date": "2026-12-11T11:23:06+00:00",
+        "texte": "?a=BoTRqqF9-R0jrJ2yYHk&s=19\n\n$btc btc shorts\n\nMy TP3 level is holding. Any bounce is to remain short and/or ad shorts.\n\nThis statement is adherent to my bulltrap paradigm, where a trap is set before the final move.\n\nThat trap could be small, but the bigger, the better since the more liquidity builds, the more liquidity will be downstairs for us to pinpoint the bottom of the move.\n\nShort any bounce, expect 44k and lower.\n\nThe ancient old gameplan by now, continued.",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "en_cours",
+        "entree": 50757.6,
+        "zone_entree": null,
+        "stop": 51479.31,
+        "stop_source": "chart",
+        "take_profits": [
+          46443.14
+        ],
+        "cloture_pct": null,
+        "resume": "Mon TP3 tient bon et je continue de tenir mes shorts en attendant la suite. Chaque rebond est l'occasion de shorter ou d'ajouter de la taille.\n\nCe mouvement s'inscrit dans mon paradigme de bulltrap, ou un piege est tendu avant le mouvement final. Plus de liquidites se construisent en haut, plus il y en aura en bas pour trouver le bottom.\n\nJe cherche a shorter sur chaque rebond avec un objectif a 44k et en dessous, conformement a mon plan de jeu etabli.",
+        "confiance": "moyenne",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>50 757.6</b> <i>(chart)</i>\nStop : <b>51 479.31</b> <i>(chart)</i>\nTP : 46 443.14 <i>(chart)</i>\n\nMon TP3 tient bon et je continue de tenir mes shorts en attendant la suite. Chaque rebond est l'occasion de shorter ou d'ajouter de la taille.\n\nCe mouvement s'inscrit dans mon paradigme de bulltrap, ou un piege est tendu avant le mouvement final. Plus de liquidites se construisent en haut, plus il y en aura en bas pour trouver le bottom.\n\nJe cherche a shorter sur chaque rebond avec un objectif a 44k et en dessous, conformement a mon plan de jeu etabli.\n\n<a href=\"https://x.com/astronomer_zero/status/2131348908689199584\">X</a>  ·  <i>11/12/2026 a 12h23</i>",
+        "vu": 1796988226.7392478
       }
     ]
   },
