@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1917160471230321012",
       "1933000437374071290",
       "1933136701565919601",
       "1933667783700836610",
@@ -200,10 +199,10 @@
       "2131179615544901989",
       "2131187721377063266",
       "1790757634133667981",
-      "1856280432620515734"
+      "1856280432620515734",
+      "2131220511728529720"
     ],
     "empreintes": [
-      "img:GkBp0yeaAAI5xyb",
       "img:Glu0v0aa0AAvQ4m",
       "img:GnWWTCnaoAAfb-B",
       "img:Gn0-NhVbYAMJqQ2",
@@ -402,7 +401,8 @@
       "img:HZN4E5WbAAA1e8b",
       "img:HZN-430aoAA8onT",
       "img:GNnuoZla0AANHHC",
-      "img:GcLRM-ba0AAnvYQ"
+      "img:GcLRM-ba0AAnvYQ",
+      "img:HZOdIe6aQAA_csz"
     ],
     "trades": [
       {
@@ -809,6 +809,28 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>46 915.67</b> <i>(chart)</i>\nStop : <b>~46 500</b> <i>(est. 0,9 %)</i>\n\nJe prends mes profits sur mes shorts et je commence à basculer doucement vers l'achat.\n\nLe mouvement baissier attendu s'est bien matérialisé, c'est le moment idéal pour me positionner à l'achat sur ce support.\n\n<a href=\"https://x.com/astronomer_zero/status/2131187721377063266\">X</a>  ·  <i>11/12/2026 a 01h42</i>",
         "vu": 1796950380.726554
+      },
+      {
+        "tweet_id": "2131220511728529720",
+        "url": "https://x.com/astronomer_zero/status/2131220511728529720",
+        "image": "https://pbs.twimg.com/media/HZOdIe6aQAA_csz?format=jpg&name=orig",
+        "date": "Fri Dec 11 02:52:20 +0000 2026",
+        "texte": "$btc btc longs and shorts\n\nExited longs break even (still holding 50% of my shorts towards 44k).\n\nWas hoping for a push from daily open but still not seeing much strength.\n\nSideways price action could still very much mean strength.\n\nBut my overall bias is still short and since this is a countertrend play, I'm going to just use the next bounce for a short if we get it.\n\nSo merely a management choice here to exit.\n\nStill holding the shorts of course (50%) as part of my short bias towards 44k at least.",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [
+          44000
+        ],
+        "cloture_pct": 50,
+        "resume": "Je coupe mes longs a break-even suite au manque de force sur l'open journalier.\n\nJe garde la moitie de mes shorts en cours, avec un objectif vise vers les 44k.\n\nJe reste globalement baissier et je cherche un rebond pour recharger.",
+        "confiance": "haute",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nTP : 44 000\n\nJe coupe mes longs a break-even suite au manque de force sur l'open journalier.\n\nJe garde la moitie de mes shorts en cours, avec un objectif vise vers les 44k.\n\nJe reste globalement baissier et je cherche un rebond pour recharger.\n\n<a href=\"https://x.com/astronomer_zero/status/2131220511728529720\">X</a>  ·  <i>11/12/2026 a 03h52</i>",
+        "vu": 1796957565.1787996
       }
     ]
   },
