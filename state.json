@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2128427584757399829",
       "2128430016203747538",
       "2128437451681378587",
       "tg-10070",
@@ -200,10 +199,10 @@
       "1987656589478871342",
       "2131499046418407436",
       "1988038904059142457",
-      "1989298397078233189"
+      "1989298397078233189",
+      "2131515769913786523"
     ],
     "empreintes": [
-      "img:HYmPfA1asAAQ3Zu",
       "txt:20b4c7483fbade09",
       "img:HYmuqVdbwAA8MAG",
       "img:HYmxgfOb0AAR-th",
@@ -402,18 +401,10 @@
       "img:G5WEhFYboAAbtSt",
       "img:HZSXYxgaUAA89bx",
       "img:G5bhi_YbcAAn7dm",
-      "img:G5tn8JoawAAuiNU"
+      "img:G5tn8JoawAAuiNU",
+      "img:HZSnQdJbkAALcmA"
     ],
     "trades": [
-      {
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "ouverture",
-        "entree": 86900.0,
-        "instant": 1790944912.0,
-        "message_id": 251,
-        "tweet_id": "2106001722317721676"
-      },
       {
         "ticker": "BTC",
         "sens": "short",
@@ -764,6 +755,15 @@
         "instant": 1796949722.0,
         "message_id": 569,
         "tweet_id": "2131187721377063266"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": 46542.37,
+        "instant": 1797027935.0,
+        "message_id": 583,
+        "tweet_id": "2131515769913786523"
       }
     ],
     "essais": {},
@@ -877,6 +877,26 @@
         "confiance": "moyenne",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>50 757.6</b> <i>(chart)</i>\nStop : <b>51 479.31</b> <i>(chart)</i>\nTP : 46 443.14 <i>(chart)</i>\n\nMon TP3 tient bon et je continue de tenir mes shorts en attendant la suite. Chaque rebond est l'occasion de shorter ou d'ajouter de la taille.\n\nCe mouvement s'inscrit dans mon paradigme de bulltrap, ou un piege est tendu avant le mouvement final. Plus de liquidites se construisent en haut, plus il y en aura en bas pour trouver le bottom.\n\nJe cherche a shorter sur chaque rebond avec un objectif a 44k et en dessous, conformement a mon plan de jeu etabli.\n\n<a href=\"https://x.com/astronomer_zero/status/2131348908689199584\">X</a>  ·  <i>11/12/2026 a 12h23</i>",
         "vu": 1796988226.7392478
+      },
+      {
+        "tweet_id": "2131515769913786523",
+        "url": "https://x.com/astronomer_zero/status/2131515769913786523",
+        "image": "https://pbs.twimg.com/media/HZSnQdJbkAALcmA?format=jpg&name=orig",
+        "date": "Fri Dec 11 22:25:35 +0000 2026",
+        "texte": "$btc btc shorts\n\nReminder: TP3 level holding for a while first. And then, 44k.\n\nWorth a long for me here.\n\nAlright, with the weekly review out of the way, now back to trading.\n\nWhich, is just a quick reminder how I mentioned as core idea how my TP3 level likely holds for a while since it's important.\n\nI continue to expect that, before we do see a move below, towards my beloved 44k level where I look to close shorts and flip long.\n\nSo just a post to prepare you. How this level holding, isn't bullish. In fact, I'm just expressing my conviction, how any bounce from it, will be shorted on my end, ",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": 46542.37,
+        "zone_entree": null,
+        "stop": 46100,
+        "stop_source": "estime",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je prends un long contre la tendance pour capturer le rebond local sur mon niveau de TP3.\n\nCe n'est pas un trade haussière de fond, je m'attends toujours à voir les prix descendre vers les 44k par la suite.\n\nLa gestion sera agressive avec un suivi rapproché car on joue un rebond contre-tendance.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>46 542.37</b> <i>(chart)</i>\nStop : <b>~46 100</b> <i>(est. 0,9 %)</i>\n\nJe prends un long contre la tendance pour capturer le rebond local sur mon niveau de TP3.\n\nCe n'est pas un trade haussière de fond, je m'attends toujours à voir les prix descendre vers les 44k par la suite.\n\nLa gestion sera agressive avec un suivi rapproché car on joue un rebond contre-tendance.\n\n<a href=\"https://x.com/astronomer_zero/status/2131515769913786523\">X</a>  ·  <i>11/12/2026 a 23h25</i>",
+        "vu": 1797027947.0402808
       }
     ]
   },
