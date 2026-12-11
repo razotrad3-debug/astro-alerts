@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1933000437374071290",
       "1933136701565919601",
       "1933667783700836610",
       "1934229106440458509",
@@ -200,10 +199,10 @@
       "2131187721377063266",
       "1790757634133667981",
       "1856280432620515734",
-      "2131220511728529720"
+      "2131220511728529720",
+      "2131224575686107298"
     ],
     "empreintes": [
-      "img:Glu0v0aa0AAvQ4m",
       "img:GnWWTCnaoAAfb-B",
       "img:Gn0-NhVbYAMJqQ2",
       "img:GoJh2K9aUAAkxqQ",
@@ -402,7 +401,8 @@
       "img:HZN-430aoAA8onT",
       "img:GNnuoZla0AANHHC",
       "img:GcLRM-ba0AAnvYQ",
-      "img:HZOdIe6aQAA_csz"
+      "img:HZOdIe6aQAA_csz",
+      "img:HZOgavab0AAbOLd"
     ],
     "trades": [
       {
@@ -831,14 +831,38 @@
         "confiance": "haute",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nTP : 44 000\n\nJe coupe mes longs a break-even suite au manque de force sur l'open journalier.\n\nJe garde la moitie de mes shorts en cours, avec un objectif vise vers les 44k.\n\nJe reste globalement baissier et je cherche un rebond pour recharger.\n\n<a href=\"https://x.com/astronomer_zero/status/2131220511728529720\">X</a>  ·  <i>11/12/2026 a 03h52</i>",
         "vu": 1796957565.1787996
+      },
+      {
+        "tweet_id": "2131224575686107298",
+        "url": "https://x.com/astronomer_zero/status/2131224575686107298",
+        "image": "https://pbs.twimg.com/media/HZOgavab0AAbOLd?format=jpg&name=orig",
+        "date": "Fri Dec 11 03:08:29 +0000 2026",
+        "texte": "$btc btc shorts\n\nAnd... third target reached!\n\nShorts now up 4300 points, 7 RR. Big move, big win. Closed 70% by now.\n\nAlright, on the 9th, we made a statement how, after aiming for some smaller moves, how we will get a bigger move next now that FOMC dropped.\n\nNeedless to say, https://t.co/9uBFJpGSya",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "en_cours",
+        "entree": 50757.6,
+        "zone_entree": null,
+        "stop": 51479.31,
+        "stop_source": "chart",
+        "take_profits": [
+          49107.43,
+          48325.78,
+          46034.64
+        ],
+        "cloture_pct": 70,
+        "resume": "Mes shorts atteignent leur troisième objectif et cumulent plus de 4300 points de gain pour un ratio risque/rendement de 7.\n\nJ'ai déjà pris mes profits sur 70% de la position, comme prévu après la baisse consécutive à l'évènement FOMC.\n\nJe laisse courir le reste de la position en attendant la suite des mouvements.",
+        "confiance": "moyenne",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>50 757.6</b> <i>(chart)</i>\nStop : <b>51 479.31</b> <i>(chart)</i>\nTP : 49 107.43 · 48 325.78 · 46 034.64 <i>(chart)</i>\n\nMes shorts atteignent leur troisième objectif et cumulent plus de 4300 points de gain pour un ratio risque/rendement de 7.\n\nJ'ai déjà pris mes profits sur 70% de la position, comme prévu après la baisse consécutive à l'évènement FOMC.\n\nJe laisse courir le reste de la position en attendant la suite des mouvements.\n\n<a href=\"https://x.com/astronomer_zero/status/2131224575686107298\">X</a>  ·  <i>11/12/2026 a 04h08</i>",
+        "vu": 1796958529.6454256
       }
     ]
   },
   "_horodatages": {
-    "apify": 1796957747.5558019,
+    "apify": 1796958526.9613001,
     "x_429": 1796958212.7812638
   },
   "_compteurs": {
-    "astronomer_zero@fxtwitter": 21819
+    "astronomer_zero@fxtwitter": 21820
   }
 }
