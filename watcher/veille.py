@@ -10,7 +10,11 @@ exposent le nombre total de tweets d'un compte, gratuitement et en 0,2 s.
 Quand ce nombre bouge, il a publie quelque chose. On ne paie Apify qu'a ce
 moment-la, et seulement si les sources gratuites n'ont rien rapporte.
 """
+import time
+
 import requests
+
+import config
 
 _TIMEOUT = 15
 _UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
@@ -58,8 +62,15 @@ def a_publie(handle: str, etat) -> bool:
     """
     nom, valeur = compteur(handle)
     if valeur is None:
-        # Aucun miroir : on ne peut pas savoir. On ne declenche pas — les
-        # sources gratuites tournent quand meme.
+        # Aucun miroir ne repond : on ne peut pas savoir si le compte a publie.
+        # Plutot que de rester aveugle (le 11/12/2026, un post est passe
+        # inapercu), on sonde Apify a intervalle fixe, garde-fou credits compris.
+        from . import etat as _etat
+        ecoule = (time.time() - _etat.horodatage("apify")) / 60.0
+        if ecoule >= config.APIFY_SONDE_MIN:
+            print("[veille] aucun compteur gratuit, sonde Apify (dernier appel il y a "
+                  + str(int(min(ecoule, 99999))) + " min)")
+            return True
         return False
 
     memoire = etat.charger()
