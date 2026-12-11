@@ -2,7 +2,7 @@
 import time
 
 import config
-from . import etat, x_api, x_apify, x_fxtwitter, x_syndication, x_telegram
+from . import etat, x_api, x_apify, x_fxtwitter, x_jina, x_syndication, x_telegram
 
 
 class ErreurSource(Exception):
@@ -115,7 +115,17 @@ def derniers_tweets(handle: str, brut_aussi: bool = False):
         # X seulement en secours. Il refuse (429) les machines GitHub depuis
         # le 22/09 : l'interroger quand fxtwitter a repondu coutait 48 s de
         # reessais a chaque passage, pour rien.
+        # Depuis le 11/12/2026 fxtwitter est mort : Jina Reader lit la page publique
+        # du compte (gratuit, sans cle, ~2 s). C'est la source qui fait le travail.
+        depuis_jina = []
         if not depuis_fx:
+            try:
+                depuis_jina = x_jina.derniers_tweets(handle)
+                sources.append("jina(" + str(len(depuis_jina)) + ")")
+            except x_jina.ErreurJina as e:
+                print("[source] Jina indisponible : " + str(e)[:90])
+
+        if not depuis_fx and not depuis_jina:
             try:
                 depuis_x = x_syndication.derniers_tweets(handle)
                 sources.append("x(" + str(len(depuis_x)) + ")")
@@ -134,12 +144,12 @@ def derniers_tweets(handle: str, brut_aussi: bool = False):
         # gratuit dit qu'il a publie sans que les sources gratuites
         # n'aient rien rapporte. Voir complement_apify().
 
-        if not depuis_fx and not depuis_x and not depuis_tg:
+        if not depuis_fx and not depuis_jina and not depuis_x and not depuis_tg:
             raise ErreurSource("aucune source disponible")
 
         _DERNIERE = "+".join(sources) or "aucune"
         # Ordre de priorite : fxtwitter, X, puis l'apercu Telegram, plus pauvre.
-        fusion = _fusionner(depuis_fx, depuis_x, depuis_tg)
+        fusion = _fusionner(depuis_fx, depuis_jina, depuis_x, depuis_tg)
         if brut_aussi:
             return fusion, {}
         return fusion

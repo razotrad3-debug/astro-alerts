@@ -87,7 +87,7 @@ APIFY_MIN_ENTRE_APPELS = _int("APIFY_MIN_ENTRE_APPELS", 4)
 # Quand AUCUN compteur gratuit ne repond (fxtwitter/vxtwitter morts depuis le
 # 10/12/2026), on ne sait plus qu'un post est sorti : on interroge Apify a
 # intervalle fixe, en minutes. 20 min ~ 72 appels/jour, a surveiller cote credits.
-APIFY_SONDE_MIN = _int("APIFY_SONDE_MIN", 20)
+APIFY_SONDE_MIN = _int("APIFY_SONDE_MIN", 240)   # filet de securite : Jina fait le travail
 
 # ── Quelle IA lit les tweets ? ────────────────────────────
 # "gemini"    : gratuit, teste et fonctionnel — defaut
