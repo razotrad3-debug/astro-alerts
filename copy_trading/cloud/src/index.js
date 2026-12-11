@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-10.21";
+const VERSION = "2026-12-11.1";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -499,7 +499,11 @@ export class Copieur extends DurableObject {
       + (eA ? "  <i>(" + pct((live - eA) / eA * 100) + " vs son entry)</i>" : "") : "");
     const bas = []; let boutons = [];
     const id = o.id;
-    switch (o.etape) {
+    if (o.sur) {
+      // « Non » demande d'abord confirmation : une carte supprimée ne se récupère pas.
+      bas.push("<b>Tu es sûr de ne pas entrer ?</b>  <i>(la carte sera supprimée)</i>");
+      boutons = [[bouton("Oui, supprimer", "d:" + id), bouton("Retour", "g:" + id)]];
+    } else switch (o.etape) {
       case "proposee":
         if (posOuv) bas.push("<i>Tu as déjà un " + sens.toUpperCase() + " " + h(baseDe(sym)) + " ouvert : ça s'ajoutera à ta position.</i>");
         bas.push("<b>Tu entres ?</b>");
@@ -1039,7 +1043,9 @@ export class Copieur extends DurableObject {
     if ("kyzsetquwxmvjl".includes(action) && action.length === 1) return this.clicPosition(cb, action, ident, parts);
     const o = this.e.offres[ident];
     if (!o || !ACTIVES.includes(o.etape)) return this.repondre(cb, "Cette offre est terminée.");
-    if (action === "n") {
+    if (action === "n") { o.sur = true; }
+    else if (action === "g") { o.sur = false; }
+    else if (action === "d") {
       await this.repondre(cb);
       await this.effacer(o.message_id);
       delete this.e.offres[ident];
