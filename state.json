@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10070",
       "2128438458637324771",
       "tg-10072",
       "2128469052800790610",
@@ -200,10 +199,10 @@
       "1989298397078233189",
       "2131515769913786523",
       "2131526210882797795",
-      "2131542129684205928"
+      "2131542129684205928",
+      "2131562530963427701"
     ],
     "empreintes": [
-      "img:HYmxgfOb0AAR-th",
       "img:HYmyftjaoAA0z0P",
       "img:HYm6dk5a0AAripn",
       "txt:ad0d62b3158032be",
@@ -402,7 +401,8 @@
       "img:G5tn8JoawAAuiNU",
       "img:HZSnQdJbkAALcmA",
       "txt:64c8c9b91bca9231",
-      "img:HZTBbifbEAAnrXG"
+      "img:HZTBbifbEAAnrXG",
+      "img:HZTUkaPbYAIzWXG"
     ],
     "trades": [
       {
@@ -919,6 +919,28 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>46 500</b>\nStop : <b>46 034.64</b> <i>(chart)</i>\nTP : 47 282.62 <i>(chart)</i>\n\nJ'encaisse une partie de mes profits sur ce long countertrend suite au premier rebond d'environ 700 points.\n\nJe securise le trade en prenant le TP1, tout en maintenant une position short ouverte en parallele en attendant des prix plus bas par la suite.\n\n<a href=\"https://x.com/astronomer_zero/status/2131542129684205928\">X</a>  ·  <i>12/12/2026 a 01h10</i>",
         "vu": 1797034261.189349
+      },
+      {
+        "tweet_id": "2131562530963427701",
+        "url": "https://x.com/astronomer_zero/status/2131562530963427701",
+        "image": "https://pbs.twimg.com/media/HZTUkaPbYAIzWXG?format=jpg&name=orig",
+        "date": "2026-12-12T01:31:24.555000+00:00",
+        "texte": "$btc btc longs \n\nSome added confluences to the 46.5k longs\n\nLocal mild POI, local liquidity sweep, 0.5 overall retracement fib (first market maker reaction), and a few more.\n\nLikely to fall through later down the line, but the first expected countertrend reaction of this large move down.",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": null,
+        "zone_entree": "46400 - 46600",
+        "stop": 46000,
+        "stop_source": "estime",
+        "take_profits": [
+          47433.6
+        ],
+        "cloture_pct": null,
+        "resume": "Je renforce mes longs sur la zone des 46.5k en cumulant plusieurs confluences techniques : un POI local, un balayage de liquidité et le retracement de 0.5 fibonacci qui provoque une première réaction des teneurs de marché.\n\nJe m'attends à une correction plus profonde par la suite, mais c'est ici le rebond contre-tendance attendu sur cette large vague de baisse.\n\nJe gère mon risque avec un stop serré sous la zone.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>46400 - 46600</b>\nStop : <b>~46 000</b> <i>(est. 0,9 %)</i>\nTP : 47 433.6 <i>(chart)</i>\n\nJe renforce mes longs sur la zone des 46.5k en cumulant plusieurs confluences techniques : un POI local, un balayage de liquidité et le retracement de 0.5 fibonacci qui provoque une première réaction des teneurs de marché.\n\nJe m'attends à une correction plus profonde par la suite, mais c'est ici le rebond contre-tendance attendu sur cette large vague de baisse.\n\nJe gère mon risque avec un stop serré sous la zone.\n\n<a href=\"https://x.com/astronomer_zero/status/2131562530963427701\">X</a>  ·  <i>12/12/2026 a 02h31</i>",
+        "vu": 1797039157.7587004
       }
     ]
   },
