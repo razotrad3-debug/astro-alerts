@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2128438458637324771",
       "tg-10072",
       "2128469052800790610",
       "2128488040314319240",
@@ -200,10 +199,10 @@
       "2131515769913786523",
       "2131526210882797795",
       "2131542129684205928",
-      "2131562530963427701"
+      "2131562530963427701",
+      "2131681146895491348"
     ],
     "empreintes": [
-      "img:HYmyftjaoAA0z0P",
       "img:HYm6dk5a0AAripn",
       "txt:ad0d62b3158032be",
       "img:HYm7VbBagAAv7J9",
@@ -402,7 +401,8 @@
       "img:HZSnQdJbkAALcmA",
       "txt:64c8c9b91bca9231",
       "img:HZTBbifbEAAnrXG",
-      "img:HZTUkaPbYAIzWXG"
+      "img:HZTUkaPbYAIzWXG",
+      "img:HZU_49ybAAAiAPT"
     ],
     "trades": [
       {
@@ -941,6 +941,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>46400 - 46600</b>\nStop : <b>~46 000</b> <i>(est. 0,9 %)</i>\nTP : 47 433.6 <i>(chart)</i>\n\nJe renforce mes longs sur la zone des 46.5k en cumulant plusieurs confluences techniques : un POI local, un balayage de liquidité et le retracement de 0.5 fibonacci qui provoque une première réaction des teneurs de marché.\n\nJe m'attends à une correction plus profonde par la suite, mais c'est ici le rebond contre-tendance attendu sur cette large vague de baisse.\n\nJe gère mon risque avec un stop serré sous la zone.\n\n<a href=\"https://x.com/astronomer_zero/status/2131562530963427701\">X</a>  ·  <i>12/12/2026 a 02h31</i>",
         "vu": 1797039157.7587004
+      },
+      {
+        "tweet_id": "2131681146895491348",
+        "url": "https://x.com/astronomer_zero/status/2131681146895491348",
+        "image": "https://pbs.twimg.com/media/HZU_49ybAAAiAPT?format=jpg&name=orig",
+        "date": "Sat Dec 12 09:22:44 +0000 2026",
+        "texte": "$btc btc longs \n\nUp ~1200 points. TP 2 for me here. 3 Trades, 3 W's\n\nAs we received that nice secondary push here into the H2 gap. Great liquidity absorption for a weekend into it.\n\nAs promised, I would TP slightly more aggressively on this long as it's a countertrend long.\n\nThis 1200 point move, validates exactly that. And believe it or not, 1200 points is still a 2% move, because $btc is now prices much cheaper, so scoring 1200 points is twice as much relative distance as it was at 125k.\n\nScore 2.5 of these 2% moves on average per week and you get that beloved 5% every week target I often ta",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 20,
+        "resume": "Je prends mes profits sur ce long, car il s'agit d'une position contre-tendance. J'ai atteint mon deuxième objectif avec un mouvement de 1200 points.\n\nLa liquidité a été parfaitement absorbée dans le gap H2, ce qui valide mon scénario pour ce week-end. Je reste discipliné sur mes objectifs pour viser cette performance hebdomadaire régulière.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe prends mes profits sur ce long, car il s'agit d'une position contre-tendance. J'ai atteint mon deuxième objectif avec un mouvement de 1200 points.\n\nLa liquidité a été parfaitement absorbée dans le gap H2, ce qui valide mon scénario pour ce week-end. Je reste discipliné sur mes objectifs pour viser cette performance hebdomadaire régulière.\n\n<a href=\"https://x.com/astronomer_zero/status/2131681146895491348\">X</a>  ·  <i>12/12/2026 a 10h22</i>",
+        "vu": 1797067413.7106466
       }
     ]
   },
