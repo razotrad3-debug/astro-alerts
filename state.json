@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2128437451681378587",
       "tg-10070",
       "2128438458637324771",
       "tg-10072",
@@ -200,10 +199,10 @@
       "1988038904059142457",
       "1989298397078233189",
       "2131515769913786523",
-      "2131526210882797795"
+      "2131526210882797795",
+      "2131542129684205928"
     ],
     "empreintes": [
-      "img:HYmuqVdbwAA8MAG",
       "img:HYmxgfOb0AAR-th",
       "img:HYmyftjaoAA0z0P",
       "img:HYm6dk5a0AAripn",
@@ -402,7 +401,8 @@
       "img:G5bhi_YbcAAn7dm",
       "img:G5tn8JoawAAuiNU",
       "img:HZSnQdJbkAALcmA",
-      "txt:64c8c9b91bca9231"
+      "txt:64c8c9b91bca9231",
+      "img:HZTBbifbEAAnrXG"
     ],
     "trades": [
       {
@@ -897,6 +897,28 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>46 542.37</b> <i>(chart)</i>\nStop : <b>~46 100</b> <i>(est. 0,9 %)</i>\n\nJe prends un long contre la tendance pour capturer le rebond local sur mon niveau de TP3.\n\nCe n'est pas un trade haussière de fond, je m'attends toujours à voir les prix descendre vers les 44k par la suite.\n\nLa gestion sera agressive avec un suivi rapproché car on joue un rebond contre-tendance.\n\n<a href=\"https://x.com/astronomer_zero/status/2131515769913786523\">X</a>  ·  <i>11/12/2026 a 23h25</i>",
         "vu": 1797027947.0402808
+      },
+      {
+        "tweet_id": "2131542129684205928",
+        "url": "https://x.com/astronomer_zero/status/2131542129684205928",
+        "image": "https://pbs.twimg.com/media/HZTBbifbEAAnrXG?format=jpg&name=orig",
+        "date": "Sat Dec 12 00:10:20 +0000 2026",
+        "texte": "$btc btc longs \n\nThere's the first push. Up ~700 points now. TP 1 here\n\nPer plan of a countertrend long shared an hour ago. Always good to see that immediate reaction.\n\nAs promised, more aggressive TP style since this is a countertrend move.\n\nTP1 here, risk is now off the trade.\n\nTrades I hold now:\n\n➡️Longs from 46.5k, shared 1 hour ago, 60% remaining.\n➡️Shorts from 50.8k, shared 9th of Dec, 30% remaining.\n\nExpectations:\n\nStill expect higher locally here and the bounce to continue, and overall, still expecting 44k after this bounce, which is why I still hold shorts too, and why, I took the cou",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 46500.0,
+        "zone_entree": null,
+        "stop": 46034.64,
+        "stop_source": "chart",
+        "take_profits": [
+          47282.62
+        ],
+        "cloture_pct": 40,
+        "resume": "J'encaisse une partie de mes profits sur ce long countertrend suite au premier rebond d'environ 700 points.\n\nJe securise le trade en prenant le TP1, tout en maintenant une position short ouverte en parallele en attendant des prix plus bas par la suite.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>46 500</b>\nStop : <b>46 034.64</b> <i>(chart)</i>\nTP : 47 282.62 <i>(chart)</i>\n\nJ'encaisse une partie de mes profits sur ce long countertrend suite au premier rebond d'environ 700 points.\n\nJe securise le trade en prenant le TP1, tout en maintenant une position short ouverte en parallele en attendant des prix plus bas par la suite.\n\n<a href=\"https://x.com/astronomer_zero/status/2131542129684205928\">X</a>  ·  <i>12/12/2026 a 01h10</i>",
+        "vu": 1797034261.189349
       }
     ]
   },
