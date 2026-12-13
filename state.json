@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2128917412158550221",
       "2128920432103567429",
       "2128931219635380460",
       "2128937098002788380",
@@ -200,10 +199,10 @@
       "tg-10121",
       "tg-10122",
       "tg-10123",
-      "2131940955460890656"
+      "2131940955460890656",
+      "2131978287002079741"
     ],
     "empreintes": [
-      "img:HYr3WoMbwAA6mNl",
       "txt:c71ee0c17059ab58",
       "img:HYsYjyzagAALRiE",
       "img:HYtpyjbaEAA19O5",
@@ -402,7 +401,8 @@
       "txt:52f62416b5b53f79",
       "txt:2df314b5a40102e2",
       "txt:b783f777bff43045",
-      "txt:6f73b4c4aba269fc"
+      "txt:6f73b4c4aba269fc",
+      "img:HZZOr-jasAACrLR"
     ],
     "trades": [
       {
@@ -961,6 +961,30 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe prends mes profits sur ce long, car il s'agit d'une position contre-tendance. J'ai atteint mon deuxième objectif avec un mouvement de 1200 points.\n\nLa liquidité a été parfaitement absorbée dans le gap H2, ce qui valide mon scénario pour ce week-end. Je reste discipliné sur mes objectifs pour viser cette performance hebdomadaire régulière.\n\n<a href=\"https://x.com/astronomer_zero/status/2131681146895491348\">X</a>  ·  <i>12/12/2026 a 10h22</i>",
         "vu": 1797067413.7106466
+      },
+      {
+        "tweet_id": "2131978287002079741",
+        "url": "https://x.com/astronomer_zero/status/2131978287002079741",
+        "image": "https://pbs.twimg.com/media/HZZOr-jasAACrLR?format=jpg&name=orig",
+        "date": "Sun Dec 13 05:03:28 +0000 2026",
+        "texte": "$btc btc longs \n\nMeanwhile, update on my most recent trade - the long.\n\nSome alerts going off as TP3 approaches.\n\nWick liquidity is TP3 for me.\n\nTop liquidity is also coming, but whether it's now, or later is still to be decided and I want to see Monday's pa for that.\n\nRegardless, TP3 will make me a very happy man.\n\nLimits set.\n\nAfter TP 3, 25% will be left running.",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 46539.8,
+        "zone_entree": null,
+        "stop": 46225.0,
+        "stop_source": "chart",
+        "take_profits": [
+          47200.0,
+          47600.0,
+          48800.0
+        ],
+        "cloture_pct": null,
+        "resume": "Je fais le point sur mon trade en cours. Les alertes se declenchent a l'approche de mon dernier objectif.\n\nJe vise la liquidite des meches pour mon TP3. Je verrai lundi si le marche va chercher la liquidite superieure maintenant ou plus tard.\n\nJe laisse 25% de la position courir apres ce dernier TP.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>46 539.8</b> <i>(chart)</i>\nStop : <b>46 225</b> <i>(chart)</i>\nTP : 47 200 · 47 600 · 48 800 <i>(chart)</i>\n\nJe fais le point sur mon trade en cours. Les alertes se declenchent a l'approche de mon dernier objectif.\n\nJe vise la liquidite des meches pour mon TP3. Je verrai lundi si le marche va chercher la liquidite superieure maintenant ou plus tard.\n\nJe laisse 25% de la position courir apres ce dernier TP.\n\n<a href=\"https://x.com/astronomer_zero/status/2131978287002079741\">X</a>  ·  <i>13/12/2026 a 06h03</i>",
+        "vu": 1797138275.4470422
       }
     ]
   },
