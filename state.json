@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2129917955496648738",
       "2129919670644089219",
       "2129929955513647370",
       "2130048610532499816",
@@ -200,10 +199,10 @@
       "2132438279513678172",
       "2132438619461956060",
       "2132602607537631318",
-      "2132605142478508327"
+      "2132605142478508327",
+      "2132612506946556295"
     ],
     "empreintes": [
-      "img:HY3Og0CaEAAQGBJ",
       "img:HY558x0bQAIU4_K",
       "img:HY57a5jagAAVCUb",
       "img:HY6vHOGbcAA7lAl",
@@ -402,7 +401,8 @@
       "txt:2fd1d880bcc4b9a4",
       "txt:16aeac9ba46901e0",
       "txt:15c74c0517369070",
-      "img:HZiFZfebgAEqrDI"
+      "img:HZiFZfebgAEqrDI",
+      "img:HZiPrLqbsAAYvup"
     ],
     "trades": [
       {
@@ -1005,6 +1005,26 @@
         "confiance": "moyenne",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>50 800</b>\n\nJe maintiens mon short depuis 50.8k et mon long depuis 46.6k.\n\nLes deux positions ont deja atteint plusieurs TP et sont largement sécurisées, alors qu'on cherche la direction du prochain mouvement.\n\n<a href=\"https://x.com/astronomer_zero/status/2132438279513678172\">X</a>  ·  <i>14/12/2026 a 12h31</i>",
         "vu": 1797247893.0471575
+      },
+      {
+        "tweet_id": "2132612506946556295",
+        "url": "https://x.com/astronomer_zero/status/2132612506946556295",
+        "image": "https://pbs.twimg.com/media/HZiPrLqbsAAYvup?format=jpg&name=orig",
+        "date": "Mon Dec 14 23:03:38 +0000 2026",
+        "texte": "$btc btc 50k -> 45k shorts \n\nTP3 held for a while, and then 45k. Fully closed my shorts (aside runners).\n\nAlright! Good times, we entered the 50k+ shorts, we then took some nice initial TP's.\n\nThen said TP3 would hold for a while, took a countertrend long off it. \n\nBut we said ultimately, 44k is coming. Well, here we are, tapping into the 44k's soon. Yes, it's not 44000 itself yet, but whenever you're up like this on a short into a false move, please TP, is what I tell myself.\n\nBig move caught, fully closed my shorts (aside runners).\n\nLeft some runners in case weakness continues here, but I am",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "cloture",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 100,
+        "resume": "Je clôture l'essentiel de mes shorts pris au-dessus de 50k après avoir capturé ce beau mouvement baissier.\n\nJe garde seulement quelques runners pour profiter d'une éventuelle continuation, mais l'essentiel est pris.\n\nPlace à la célébration avant de chercher la prochaine opportunité.",
+        "confiance": "haute",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>cloture</i>\n\nJe clôture l'essentiel de mes shorts pris au-dessus de 50k après avoir capturé ce beau mouvement baissier.\n\nJe garde seulement quelques runners pour profiter d'une éventuelle continuation, mais l'essentiel est pris.\n\nPlace à la célébration avant de chercher la prochaine opportunité.\n\n<a href=\"https://x.com/astronomer_zero/status/2132612506946556295\">X</a>  ·  <i>15/12/2026 a 00h03</i>",
+        "vu": 1797289488.8286662
       }
     ]
   },
