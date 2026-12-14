@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2129773772525944853",
       "2129775409269284946",
       "2129832376574357801",
       "2129912549667955008",
@@ -200,10 +199,10 @@
       "tg-10146",
       "tg-10147",
       "tg-10148",
-      "2132419865319264710"
+      "2132419865319264710",
+      "2132438279513678172"
     ],
     "empreintes": [
-      "img:HY2PDp_aEAARfU-",
       "img:HY22aCrakAAnxLS",
       "img:HY3B7M-bcAEjyvp",
       "img:HY3Og0CaEAAQGBJ",
@@ -402,7 +401,8 @@
       "txt:44a16433016a1e7f",
       "txt:2b24430c73bbe7bd",
       "txt:bb6bafdf40914ba6",
-      "txt:2fd1d880bcc4b9a4"
+      "txt:2fd1d880bcc4b9a4",
+      "txt:16aeac9ba46901e0"
     ],
     "trades": [
       {
@@ -985,14 +985,34 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>46 539.8</b> <i>(chart)</i>\nStop : <b>46 225</b> <i>(chart)</i>\nTP : 47 200 · 47 600 · 48 800 <i>(chart)</i>\n\nJe fais le point sur mon trade en cours. Les alertes se declenchent a l'approche de mon dernier objectif.\n\nJe vise la liquidite des meches pour mon TP3. Je verrai lundi si le marche va chercher la liquidite superieure maintenant ou plus tard.\n\nJe laisse 25% de la position courir apres ce dernier TP.\n\n<a href=\"https://x.com/astronomer_zero/status/2131978287002079741\">X</a>  ·  <i>13/12/2026 a 06h03</i>",
         "vu": 1797138275.4470422
+      },
+      {
+        "tweet_id": "2132438279513678172",
+        "url": "https://x.com/astronomer_zero/status/2132438279513678172",
+        "image": "",
+        "date": "Mon Dec 14 11:31:19 +0000 2026",
+        "texte": "Which way is the fake move?\n\nSo 2 posts ago I said: \"a fake move is coming\". Now I didn't say which way yet, and from my execution, it's also hard to tell. I am in a short from 50.8k and a long from 46.6k, both hit multiple targets already and are beyond W secured (but both still",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "en_cours",
+        "entree": 50800,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je maintiens mon short depuis 50.8k et mon long depuis 46.6k.\n\nLes deux positions ont deja atteint plusieurs TP et sont largement sécurisées, alors qu'on cherche la direction du prochain mouvement.",
+        "confiance": "moyenne",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>50 800</b>\n\nJe maintiens mon short depuis 50.8k et mon long depuis 46.6k.\n\nLes deux positions ont deja atteint plusieurs TP et sont largement sécurisées, alors qu'on cherche la direction du prochain mouvement.\n\n<a href=\"https://x.com/astronomer_zero/status/2132438279513678172\">X</a>  ·  <i>14/12/2026 a 12h31</i>",
+        "vu": 1797247893.0471575
       }
     ]
   },
   "_horodatages": {
-    "apify": 1797245622.0814881,
+    "apify": 1797247891.7727475,
     "x_429": 1797241699.890026
   },
   "_compteurs": {
-    "astronomer_zero@fxtwitter": 21856
+    "astronomer_zero@fxtwitter": 21857
   }
 }
