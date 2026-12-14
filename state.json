@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2129919670644089219",
       "2129929955513647370",
       "2130048610532499816",
       "2130102814936613196",
@@ -200,10 +199,10 @@
       "2132438619461956060",
       "2132602607537631318",
       "2132605142478508327",
-      "2132612506946556295"
+      "2132612506946556295",
+      "2132618566424006691"
     ],
     "empreintes": [
-      "img:HY558x0bQAIU4_K",
       "img:HY57a5jagAAVCUb",
       "img:HY6vHOGbcAA7lAl",
       "img:HY73SGubsAA7Rsi",
@@ -402,7 +401,8 @@
       "txt:16aeac9ba46901e0",
       "txt:15c74c0517369070",
       "img:HZiFZfebgAEqrDI",
-      "img:HZiPrLqbsAAYvup"
+      "img:HZiPrLqbsAAYvup",
+      "img:HZiUue0aYAEb1YL"
     ],
     "trades": [
       {
@@ -1025,6 +1025,26 @@
         "confiance": "haute",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>cloture</i>\n\nJe clôture l'essentiel de mes shorts pris au-dessus de 50k après avoir capturé ce beau mouvement baissier.\n\nJe garde seulement quelques runners pour profiter d'une éventuelle continuation, mais l'essentiel est pris.\n\nPlace à la célébration avant de chercher la prochaine opportunité.\n\n<a href=\"https://x.com/astronomer_zero/status/2132612506946556295\">X</a>  ·  <i>15/12/2026 a 00h03</i>",
         "vu": 1797289488.8286662
+      },
+      {
+        "tweet_id": "2132618566424006691",
+        "url": "https://x.com/astronomer_zero/status/2132618566424006691",
+        "image": "https://pbs.twimg.com/media/HZiUue0aYAEb1YL?format=jpg&name=orig",
+        "date": "2026-12-14T23:27:43.029000+00:00",
+        "texte": "$btc \n\nWhat's next, teaser\n\nIt also appears my short closing TP limit orders have only been filled for 60%, sigh.\n\nI do still expect lower but of course, risk itself must be managed accordingly.\n\nThere are 80k people watching me every day, every night.",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "cloture",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 60,
+        "resume": "Je prends mes profits sur mes shorts avec mes ordres limites, mais ils n'ont ete rempilis qu'a 60% pour l'instant.\n\nJe m'attends toujours a voir les prix plus bas, mais la gestion du risque reste la priorite.",
+        "confiance": "haute",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>cloture</i>\n\nJe prends mes profits sur mes shorts avec mes ordres limites, mais ils n'ont ete rempilis qu'a 60% pour l'instant.\n\nJe m'attends toujours a voir les prix plus bas, mais la gestion du risque reste la priorite.\n\n<a href=\"https://x.com/astronomer_zero/status/2132618566424006691\">X</a>  ·  <i>15/12/2026 a 00h27</i>",
+        "vu": 1797290911.9708238
       }
     ]
   },
