@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2130842726048624647",
       "2130846289445466213",
       "2130900013345915122",
       "2130935034286903728",
@@ -200,10 +199,10 @@
       "tg-10158",
       "tg-10160",
       "tg-10161",
-      "2132794388241875411"
+      "2132794388241875411",
+      "2132798835290481064"
     ],
     "empreintes": [
-      "txt:ffc1e548b3694f97",
       "img:HZFqu3vacAERGPD",
       "img:HZGDa66a4AAowKB",
       "img:HZG37IgbQAAoavq",
@@ -402,7 +401,8 @@
       "txt:1d311e8902d21884",
       "txt:dc25c883fa413713",
       "txt:93670cd6815f74c8",
-      "img:HZkyn6kbAAAGZLx"
+      "img:HZkyn6kbAAAGZLx",
+      "img:HZk3o5mbYAABttt"
     ],
     "trades": [
       {
@@ -1085,6 +1085,28 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\nEntry : <b>44 153</b>\n\nJ'ai clôturé mes shorts et je suis passé long sur le BTC. Le niveau des 44k que j'avais partagé en avance a parfaitement fonctionné comme support pour ce rebond.\n\nJe suis satisfait de la précision de ce trade, de l'entrée jusqu'à la sortie.\n\n<a href=\"https://x.com/astronomer_zero/status/2132794388241875411\">X</a>  ·  <i>15/12/2026 a 12h06</i>",
         "vu": 1797332860.6227572
+      },
+      {
+        "tweet_id": "2132798835290481064",
+        "url": "https://x.com/astronomer_zero/status/2132798835290481064",
+        "image": "https://pbs.twimg.com/media/HZk3o5mbYAABttt?format=jpg&name=orig",
+        "date": "Tue Dec 15 11:24:02 +0000 2026",
+        "texte": "$btc 44.3k longs\n\n45.4k, target 1 reached (going higher btw)\n\nAlright, not much comment is needed here beyond the obvious of what we have been planning for recently inside the community.\n\nThe plan of:\n\n➡️A false move was coming.\n➡️Next, I revealed how the false move would be a drop.\n➡️A drop into our magical level of 44k.\n➡️The level where I announced to close shorts and flip long.\n\nNow that long has received the reaction it deserved.\n\nApparently this is my fourth win in a row in the making.\n\n4 trades without losing and you're witnessing it in front of you.\n\nAnyways, time to remain humble duri",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 44300,
+        "zone_entree": null,
+        "stop": 43631.7,
+        "stop_source": "chart",
+        "take_profits": [
+          45400
+        ],
+        "cloture_pct": null,
+        "resume": "Le plan s'est deroule exactement comme prevu dans la communaute : un faux mouvement baissier est alle chercher notre niveau magique des 44k. J'ai cloture mes shorts pour flip long sur ce support.\n\nLa premiere cible a 45.4k a ete atteinte apres un beau mouvement de 1100 points. J'ai pris un peu de benefice pour alleger le risque face a la premiere resistance locale, tout en visant plus haut pour la suite.\n\nJe vais maintenant gerer mes longs et prendre des TP sur le chemin de la remontee pendant que je vais me reposer. C'est ma quatrieme reussite d'affilee.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>44 300</b>\nStop : <b>43 631.7</b> <i>(chart)</i>\nTP : 45 400\n\nLe plan s'est deroule exactement comme prevu dans la communaute : un faux mouvement baissier est alle chercher notre niveau magique des 44k. J'ai cloture mes shorts pour flip long sur ce support.\n\nLa premiere cible a 45.4k a ete atteinte apres un beau mouvement de 1100 points. J'ai pris un peu de benefice pour alleger le risque face a la premiere resistance locale, tout en visant plus haut pour la suite.\n\nJe vais maintenant gerer mes longs et prendre des TP sur le chemin de la remontee pendant que je vais me reposer. C'est ma quatrieme reussite d'affilee.\n\n<a href=\"https://x.com/astronomer_zero/status/2132798835290481064\">X</a>  ·  <i>15/12/2026 a 12h24</i>",
+        "vu": 1797333876.4963868
       }
     ]
   },
