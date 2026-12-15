@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-11.1";
+const VERSION = "2026-12-15.2";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -173,12 +173,16 @@ export class Copieur extends DurableObject {
       offreMin: Number(env.COPY_OFFRE_MIN || 30),
       simulation: env.COPY_SIMULATION === "1",
       budget: Number(env.COPY_EDITIONS_MIN || 17),
-      // Entrée partielle (sans vrai stop d'Astro) : stop à 5 % du prix, levier plafonné
+      // Entrée partielle (sans vrai stop d'Astro) : stop à 3 % du prix, levier plafonné
       // pour que la liquidation reste loin et que les ajouts suivants tiennent.
-      partielPct: Number(env.COPY_PARTIEL_PCT || 5) / 100,
+      partielPct: Number(env.COPY_PARTIEL_PCT || 3) / 100,
       partielLev: Number(env.COPY_PARTIEL_LEV || 10),
     };
     this.bx = new Bitunix(env, this.cfg.simulation);
+    // L'état est chargé AVANT tout évènement : deux requêtes arrivant en même temps sur un
+    // objet endormi chargeaient chacune leur copie, et la seconde écrasait la première
+    // (cartes de position envoyées en double).
+    ctx.blockConcurrencyWhile(() => this.charger());
     this.prixCache = {};
     this.paires = {};
     this.editions = [];
@@ -196,9 +200,21 @@ export class Copieur extends DurableObject {
   sauver() { return this.ctx.storage.put("e", this.e); }
   id() { this.e.compteur += 1; return String(this.e.compteur); }
 
+  // Un seul traitement à la fois : l'alarme (suivi des positions) et un clic sur un bouton
+  // ne s'entremêlent plus, donc plus de carte réécrite par un état périmé.
+  verrou(fn) {
+    const avant = this.file || Promise.resolve();
+    let fin; this.file = new Promise(r => { fin = r; });
+    return avant.then(fn).finally(fin);
+  }
+
   async fetch(req) {
     const v = req.headers.get("x-version");
     if (v && v !== VERSION) { this.ctx.abort("nouvelle version"); }
+    return this.verrou(() => this.requete(req));
+  }
+
+  async requete(req) {
     await this.charger();
     const url = new URL(req.url);
     try {
@@ -241,7 +257,9 @@ export class Copieur extends DurableObject {
     return new Response("ok");
   }
 
-  async alarm() {
+  async alarm() { return this.verrou(() => this.tic()); }
+
+  async tic() {
     await this.charger();
     try {
       await this.rafraichirOffres();
@@ -415,10 +433,13 @@ export class Copieur extends DurableObject {
     return null;
   }
 
-  // Stop utilisé pour cette entrée : celui d'Astro, ou 5 % du prix en entrée partielle
+  // Stop utilisé pour cette entrée : celui d'Astro, ou 3 % du prix en entrée partielle
   // (jamais plus près que le stop déjà en place sur la position).
   stopOffre(o, live) {
     const s = o.signal;
+    // SL choisi par toi : prix exact, ou % du prix actuel.
+    if (o.sl?.prix > 0) return o.sl.prix;
+    if (o.sl?.pct > 0 && live) return live * (1 + (s.sens === "long" ? -1 : 1) * o.sl.pct / 100);
     if (o.mode !== "partiel") return Number(s.stop);
     const sg = s.sens === "long" ? -1 : 1;
     let st = live * (1 + sg * this.cfg.partielPct);
@@ -453,7 +474,7 @@ export class Copieur extends DurableObject {
       d.marge = q * live / d.levier;
     }
     // TP break-even : toujours calculé depuis l'entrée réelle et le SL de CETTE entrée
-    // (0,9 % ou chart, ou 5 % en partielle). Sur un ajout : recalculé sur la position
+    // (0,9 % ou chart, ou 3 % en partielle). Sur un ajout : recalculé sur la position
     // entière (entry moyenne, quantité totale, nouveau SL).
     let be = null;
     if (o.mode !== "partiel" || pos) {
@@ -476,14 +497,15 @@ export class Copieur extends DurableObject {
     // d'entrée réel (au marché) et le stop d'Astro.
     const niveaux = this.niveauxOffre(s, live);
     const posOuv = this.positionOuverte(o);
-    const partiel = o.mode === "partiel" && live && ["montant", "confirmation"].includes(o.etape);
+    const partiel = (o.mode === "partiel" || o.sl) && live && ["montant", "confirmation"].includes(o.etape);
     if (partiel) {
       const st = this.stopOffre(o, live);
       const k = niveaux.findIndex(x => x.nom === "SL");
-      const item = { nom: "SL", prix: st, texte: px(st), note: "entrée partielle " + g(this.cfg.partielPct * 100) + " %" };
+      const note = o.sl ? (o.sl.pct ? "choisi, " + g(o.sl.pct) + " % du prix" : "choisi") : "entrée partielle " + g(this.cfg.partielPct * 100) + " %";
+      const item = { nom: "SL", prix: st, texte: px(st), note };
       if (k >= 0) niveaux[k] = item; else niveaux.push(item);
     }
-    // TP break-even qui correspond au choix en cours : SL d'Astro (Oui) ou SL à 5 %
+    // TP break-even qui correspond au choix en cours : SL d'Astro (Oui) ou SL à 3 %
     // (Entrée partielle) ; sur un ajout, calculé sur toute la position une fois le montant choisi.
     if (live && s.stop) {
       let bp = null;
@@ -499,7 +521,13 @@ export class Copieur extends DurableObject {
       + (eA ? "  <i>(" + pct((live - eA) / eA * 100) + " vs son entry)</i>" : "") : "");
     const bas = []; let boutons = [];
     const id = o.id;
-    if (o.sur) {
+    if (o.menuSl) {
+      bas.push("<b>Où mets-tu ton SL ?</b>  <i>(% du prix actuel, ou prix exact)</i>");
+      boutons = [[1, 2, 3, 5].map(v => bouton(v + " %", "i:" + id + ":" + v)),
+                 [bouton("Autre %", "i:" + id + ":autre"), bouton("Prix exact", "i:" + id + ":prix")],
+                 [bouton(o.sl ? "Reprendre le SL d'origine" : "Retour", "i:" + id + ":" + (o.sl ? "auto" : "retour")),
+                  ...(o.sl ? [bouton("Retour", "i:" + id + ":retour")] : [])]];
+    } else if (o.sur) {
       // « Non » demande d'abord confirmation : une carte supprimée ne se récupère pas.
       bas.push("<b>Tu es sûr de ne pas entrer ?</b>  <i>(la carte sera supprimée)</i>");
       boutons = [[bouton("Oui, supprimer", "d:" + id), bouton("Retour", "g:" + id)]];
@@ -514,7 +542,7 @@ export class Copieur extends DurableObject {
         const p = await this.paire(sym).catch(() => ({ levMax: 100 }));
         const plafond = Math.min(live ? L.risqueMax(sens, live, this.stopOffre(o, live), sol || 0,
           o.mode === "partiel" ? Math.min(p.levMax, this.cfg.partielLev) : p.levMax) : 0, sol || 0);
-        if (o.mode === "partiel") bas.push("<b>Entrée partielle</b>  <i>(SL à " + g(this.cfg.partielPct * 100) + " % du prix)</i>");
+        if (o.mode === "partiel" && !o.sl) bas.push("<b>Entrée partielle</b>  <i>(SL à " + g(this.cfg.partielPct * 100) + " % du prix)</i>");
         if (posOuv) bas.push("<i>Ajout à ta position " + sens.toUpperCase() + " " + h(baseDe(sym)) + ".</i>");
         const fictif = o.test && sol === 100 ? "  <i>(fictif, pour le test)</i>" : "";
         const n2 = x => (Math.floor((x || 0) * 100) / 100).toLocaleString("fr-FR", { maximumFractionDigits: 2 }).replace(/\u202f|\u00a0/g, " ");
@@ -523,6 +551,7 @@ export class Copieur extends DurableObject {
         const choix = this.cfg.risques.filter(r => r <= plafond).map(r => bouton(g(r) + " USDT", "r:" + id + ":" + g(r)));
         for (let i = 0; i < choix.length; i += 3) boutons.push(choix.slice(i, i + 3));
         boutons.push([bouton("Autre montant", "a:" + id), bouton(o.frais ? "Frais inclus ✓" : "Frais non inclus", "f:" + id)]);
+        boutons.push([bouton("Changer le SL", "h:" + id)]);
         boutons.push([bouton("Retour", "b:" + id), bouton("Non", "n:" + id)]);
         break;
       }
@@ -530,11 +559,11 @@ export class Copieur extends DurableObject {
         const [d, err] = await this.devisOffre(o, live);
         if (err) {
           bas.push("<b>Impossible :</b> " + h(err.charAt(0).toUpperCase() + err.slice(1)) + ".");
-          boutons = [[bouton("Autre montant", "o:" + id), bouton("Non", "n:" + id)]];
+          boutons = [[bouton("Autre montant", "o:" + id), bouton("Changer le SL", "h:" + id)], [bouton("Non", "n:" + id)]];
         } else {
           bas.push((o.mode === "partiel" ? "<b>Entrée partielle</b>\n" : "") + "Risque : <b>" + g(o.risque) + " USDT</b>"
             + (d.ajout ? "\n\nAprès cet ajout :\nSL de la position : <b>" + px(d.stop) + " $</b>\nRisque total : <b>" + usd(d.ajout.risqueTotal) + "</b>" : ""));
-          boutons = [[bouton("Entrer", "c:" + id)], [bouton("Changer le montant", "o:" + id), bouton("Non", "n:" + id)]];
+          boutons = [[bouton("Entrer", "c:" + id)], [bouton("Changer le montant", "o:" + id), bouton("Changer le SL", "h:" + id)], [bouton("Non", "n:" + id)]];
         }
         break;
       }
@@ -734,6 +763,11 @@ export class Copieur extends DurableObject {
       l.push("\nTP à <b>" + px(a.prix) + " $</b> : quelle part fermer à ce prix ?");
       boutons = [[["25 %", "25"], ["50 %", "50"], ["Tout", "100"]].map(([t, v]) => bouton(t, "q:" + pid + ":" + v)),
                  [bouton("Autre %", "v:" + pid), bouton("Annuler", "z:" + pid)]];
+    } else if (a.type === "sl") {
+      l.push("\n<b>Nouveau SL ?</b>  <i>(% du prix actuel, ou prix exact)</i>");
+      boutons = [[1, 2, 3, 5].map(v => bouton(v + " %", "S:" + pid + ":" + v)),
+                 [bouton("Autre %", "A:" + pid), bouton("Prix exact", "P:" + pid)],
+                 [bouton("Retour", "z:" + pid)]];
     } else if (a.type === "annulerTp") {
       // Un bouton par TP (même numérotation que la carte), plus « Tous ».
       l.push("\nQuel TP annuler ?");
@@ -742,7 +776,7 @@ export class Copieur extends DurableObject {
       for (let i = 0; i < nums.length; i += 3) boutons.push(nums.slice(i, i + 3));
       boutons.push([bouton("Tous", "x:" + pid + ":tous"), bouton("Retour", "z:" + pid)]);
     } else {
-      boutons = [[bouton(this.aBe(pos, carte) ? "TP break-even ✓" : "TP break-even", "e:" + pid)],
+      boutons = [[bouton("Modifier le SL", "s:" + pid), bouton(this.aBe(pos, carte) ? "TP break-even ✓" : "TP break-even", "e:" + pid)],
                  [bouton("Ajouter un TP", "t:" + pid), ...(pos.tps.length ? [bouton("Annuler un TP", "w:" + pid)] : [])],
                  [bouton("Fermer 25 %", "k:" + pid + ":25"), bouton("Fermer 50 %", "k:" + pid + ":50"), bouton("Fermer … %", "m:" + pid)],
                  [bouton("Tout fermer", "k:" + pid + ":100")]];
@@ -802,7 +836,15 @@ export class Copieur extends DurableObject {
     try {
       if (part >= 100) {
         q = pos.qte;
-        if (pos.test) delete this.e.tests[pid]; else await bx.fermer(pid);
+        if (pos.test) delete this.e.tests[pid];
+        else {
+          // « Flash close » de Bitunix ; s'il refuse, plan B éprouvé : ordre de fermeture au marché de toute la quantité.
+          try { await bx.fermer(pid); }
+          catch (e1) {
+            console.log("[fermer] flash close refusé :", e1.message);
+            await bx.marche(pos.symbole, pos.sens === "long" ? "SELL" : "BUY", pos.qte, null, true);
+          }
+        }
       } else {
         const p = await this.paire(pos.symbole);
         q = L.caler(pos.qte * part / 100, p.pas);
@@ -814,6 +856,16 @@ export class Copieur extends DurableObject {
     await this.envoyer("trades", "" + (raison ? raison + "\n→ " : "") + "Fermé <b>" + this.usdt(q, (await this.prix(pos.symbole)) || pos.entree) + "</b> de " + h(baseDe(pos.symbole)) + " au marché.",
                        { reponseA: carte.message_id });
     return null;
+  }
+
+  // SL à X % du prix actuel (sous le prix pour un long, au-dessus pour un short).
+  async actStopPct(pid, pctv) {
+    const [, pos] = this.pos(pid);
+    if (!pos) return "position introuvable";
+    if (!(pctv > 0 && pctv <= 50)) return "le pourcentage doit être entre 0 et 50";
+    const live = await this.prix(pos.symbole);
+    if (!live) return "prix Bitunix indisponible";
+    return this.actStop(pid, live * (1 + (pos.sens === "long" ? -1 : 1) * pctv / 100));
   }
 
   async actStop(pid, prix) {
@@ -1013,6 +1065,18 @@ export class Copieur extends DurableObject {
     await this.effacer(rep, m.message_id);
     const v = L.nombreSaisi(texte);
     if (!(v > 0)) return this.envoyer(saisie.sujet || "trades", "Nombre illisible : « " + h(texte.slice(0, 40)) + " ». Réessaie avec le bouton.");
+    if (saisie.type === "slPct" || saisie.type === "slPrix") {
+      const o = this.e.offres[saisie.offre];
+      if (!o || !ACTIVES.includes(o.etape)) return;
+      const sym = symboleDe(o.signal.ticker), live = await this.prix(sym), long = o.signal.sens === "long";
+      if (saisie.type === "slPct" && v > 50) return this.envoyer("astro", "Un SL à plus de 50 % n'a pas de sens : réessaie avec « Changer le SL ».");
+      if (saisie.type === "slPrix" && live && (long ? v >= live : v <= live))
+        return this.envoyer("astro", "Un SL de " + o.signal.sens + " doit être " + (long ? "sous le" : "au-dessus du") + " prix actuel (" + px(live) + " $). Réessaie avec « Changer le SL ».");
+      o.sl = saisie.type === "slPct" ? { pct: v } : { prix: v };
+      o.menuSl = false;
+      await this.majOffre(o, true);
+      return;
+    }
     if (saisie.type === "montant") {
       const o = this.e.offres[saisie.offre];
       if (o && ["montant", "confirmation"].includes(o.etape)) { o.risque = v; o.etape = "confirmation"; await this.majOffre(o, true); }
@@ -1022,6 +1086,7 @@ export class Copieur extends DurableObject {
     if (!carte) return;
     let err = null;
     if (saisie.type === "stop") err = await this.actStop(saisie.pid, v);
+    else if (saisie.type === "stopPct") err = await this.actStopPct(saisie.pid, v);
     else if (saisie.type === "fermer" || saisie.type === "partTp") {
       if (v > 100) err = "le pourcentage doit être entre 1 et 100";
       else if (saisie.type === "fermer") carte.action = { type: "fermer", part: v };
@@ -1040,9 +1105,10 @@ export class Copieur extends DurableObject {
     if (!this.proprio(cb.from)) return this.repondre(cb, "Réservé au propriétaire du compte.", true);
     const parts = String(cb.data || "").split(":");
     const [action, ident] = parts;
-    if ("kyzsetquwxmvjl".includes(action) && action.length === 1) return this.clicPosition(cb, action, ident, parts);
+    if ("kyzsetquwxmvjlSPA".includes(action) && action.length === 1) return this.clicPosition(cb, action, ident, parts);
     const o = this.e.offres[ident];
     if (!o || !ACTIVES.includes(o.etape)) return this.repondre(cb, "Cette offre est terminée.");
+    if (action !== "h" && action !== "i") o.menuSl = false;     // le menu du SL se referme dès qu'on fait autre chose
     if (action === "n") { o.sur = true; }
     else if (action === "g") { o.sur = false; }
     else if (action === "d") {
@@ -1058,6 +1124,18 @@ export class Copieur extends DurableObject {
       o.etape = action === "o" ? "montant" : "proposee"; await this.solde(true);
     }
     else if (action === "f") o.frais = !o.frais;
+    else if (action === "h") o.menuSl = true;
+    else if (action === "i") {
+      const c = parts[2];
+      if (c === "autre" || c === "prix") {
+        await this.repondre(cb);
+        return this.demander("astro", c === "autre" ? "Quel % de SL (par rapport au prix actuel) ? <i>Réponds avec un nombre, ex : 2,5</i>"
+          : "À quel prix exact mets-tu ton SL ? <i>Réponds avec le prix, ex : 46800</i>", { type: c === "autre" ? "slPct" : "slPrix", offre: o.id, sujet: "astro" });
+      }
+      if (c === "auto") o.sl = null;
+      else if (c !== "retour" && Number(c) > 0) o.sl = { pct: Number(c) };
+      o.menuSl = false;
+    }
     else if (action === "r") { o.risque = Number(parts[2]); o.etape = "confirmation"; }
     else if (action === "a") {
       await this.repondre(cb);
@@ -1080,13 +1158,23 @@ export class Copieur extends DurableObject {
   async clicPosition(cb, action, pid, parts) {
     const [carte, pos] = this.pos(pid);
     if (!carte || !pos) return this.repondre(cb, "Position introuvable ou déjà fermée.");
+    // Si plusieurs cartes existent pour cette position, celle où tu appuies devient LA carte
+    // suivie (les autres sont supprimées) : le résultat s'affiche toujours là où tu cliques.
+    const mid = cb.message?.message_id;
+    if (mid && carte.message_id !== mid) { const ancien = carte.message_id; carte.message_id = mid; if (ancien) await this.effacer(ancien); }
     let err = null, info = "";
     if (action === "k") carte.action = { type: "fermer", part: Number(parts[2]) };
     else if (action === "y") {
       const a = carte.action || {};
       if (a.type === "fermer") { carte.action = null; err = await this.actFermer(pid, a.part); info = "Ordre envoyé"; }
     } else if (action === "z") carte.action = null;
-    else if (action === "s") {
+    else if (action === "s") carte.action = { type: "sl" };
+    else if (action === "S") { carte.action = null; err = await this.actStopPct(pid, Number(parts[2])); }
+    else if (action === "A") {
+      await this.repondre(cb);
+      return this.demander("trades", "Quel % de SL (par rapport au prix actuel) ? <i>Réponds avec un nombre, ex : 2,5</i>", { type: "stopPct", pid, sujet: "trades" });
+    }
+    else if (action === "P") {
       await this.repondre(cb);
       return this.demander("trades", "Nouveau SL pour " + h(baseDe(pos.symbole)) + " " + pos.sens.toUpperCase()
         + " ? <i>Réponds avec le prix (actuel " + px(await this.prix(pos.symbole)) + ")</i>", { type: "stop", pid, sujet: "trades" });
