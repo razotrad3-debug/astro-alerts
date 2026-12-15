@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2130836183672607163",
       "2130842726048624647",
       "2130846289445466213",
       "2130900013345915122",
@@ -200,10 +199,10 @@
       "tg-10156",
       "tg-10158",
       "tg-10160",
-      "tg-10161"
+      "tg-10161",
+      "2132794388241875411"
     ],
     "empreintes": [
-      "img:HZDICp0bEAAIs9o",
       "txt:ffc1e548b3694f97",
       "img:HZFqu3vacAERGPD",
       "img:HZGDa66a4AAowKB",
@@ -402,7 +401,8 @@
       "txt:0ff4bcbfc41bf4a1",
       "txt:1d311e8902d21884",
       "txt:dc25c883fa413713",
-      "txt:93670cd6815f74c8"
+      "txt:93670cd6815f74c8",
+      "img:HZkyn6kbAAAGZLx"
     ],
     "trades": [
       {
@@ -1065,6 +1065,26 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>44 300</b>\nStop : <b>~43 900</b> <i>(est. 0,9 %)</i>\n\nJ'ai atteint mon niveau de prix cible sous les 44k et je prends le temps de tout couper mes shorts pour retourner acheteur.\n\nJe reste prudent avec un faible levier et une taille confortable pour absorber la volatilité, car c'est dans la peur qu'on achète.\n\nJe vise un retour progressif vers les liquidités plus hautes après ce retest macro.\n\n<a href=\"https://x.com/astronomer_zero/status/2132759475480326197\">X</a>  ·  <i>15/12/2026 a 09h47</i>",
         "vu": 1797324519.8404243
+      },
+      {
+        "tweet_id": "2132794388241875411",
+        "url": "https://x.com/astronomer_zero/status/2132794388241875411",
+        "image": "https://pbs.twimg.com/media/HZkyn6kbAAAGZLx?format=jpg&name=orig",
+        "date": "2026-12-15T11:06:22.217000+00:00",
+        "texte": "$btc \n\nSo I shared the 44k level in advance, the idea that this false move is down, the plan, even the entry was shared right as I entered.\n\nFrom 1 to 10, how entertained are we?",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "cloture",
+        "entree": 44153,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 100,
+        "resume": "J'ai clôturé mes shorts et je suis passé long sur le BTC. Le niveau des 44k que j'avais partagé en avance a parfaitement fonctionné comme support pour ce rebond.\n\nJe suis satisfait de la précision de ce trade, de l'entrée jusqu'à la sortie.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\nEntry : <b>44 153</b>\n\nJ'ai clôturé mes shorts et je suis passé long sur le BTC. Le niveau des 44k que j'avais partagé en avance a parfaitement fonctionné comme support pour ce rebond.\n\nJe suis satisfait de la précision de ce trade, de l'entrée jusqu'à la sortie.\n\n<a href=\"https://x.com/astronomer_zero/status/2132794388241875411\">X</a>  ·  <i>15/12/2026 a 12h06</i>",
+        "vu": 1797332860.6227572
       }
     ]
   },
