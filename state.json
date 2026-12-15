@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2130287602637177071",
       "2130410707862839429",
       "2130422914000548025",
       "2130465449867636867",
@@ -200,10 +199,10 @@
       "2132661231333089393",
       "2132673207538974722",
       "2132711070938841417",
-      "2132740057786405192"
+      "2132740057786405192",
+      "2132759475480326197"
     ],
     "empreintes": [
-      "img:HY-k6NRbgAAqU33",
       "img:HY_3tyUbIAAXJAA",
       "txt:8d7affcaa4ce217f",
       "txt:39be60922ae8cb33",
@@ -402,18 +401,10 @@
       "txt:46e76ab87e42922b",
       "img:HZjG2fpawAALiUd",
       "img:HZjo4QwaMAEU2n4",
-      "img:HZkDeFIbwAAhoas"
+      "img:HZkDeFIbwAAhoas",
+      "img:HZkUYgtaIAAUTr9"
     ],
     "trades": [
-      {
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "ouverture",
-        "entree": 86400.0,
-        "instant": 1791171648.0,
-        "message_id": 267,
-        "tweet_id": "2106952722138460424"
-      },
       {
         "ticker": "BTC",
         "sens": "short",
@@ -764,6 +755,15 @@
         "instant": 1797027935.0,
         "message_id": 583,
         "tweet_id": "2131515769913786523"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": 44300.0,
+        "instant": 1797324458.0,
+        "message_id": 643,
+        "tweet_id": "2132759475480326197"
       }
     ],
     "essais": {},
@@ -1045,6 +1045,26 @@
         "confiance": "haute",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>cloture</i>\n\nJe prends mes profits sur mes shorts avec mes ordres limites, mais ils n'ont ete rempilis qu'a 60% pour l'instant.\n\nJe m'attends toujours a voir les prix plus bas, mais la gestion du risque reste la priorite.\n\n<a href=\"https://x.com/astronomer_zero/status/2132618566424006691\">X</a>  ·  <i>15/12/2026 a 00h27</i>",
         "vu": 1797290911.9708238
+      },
+      {
+        "tweet_id": "2132759475480326197",
+        "url": "https://x.com/astronomer_zero/status/2132759475480326197",
+        "image": "https://pbs.twimg.com/media/HZkUYgtaIAAUTr9?format=jpg&name=orig",
+        "date": "Tue Dec 15 08:47:38 +0000 2026",
+        "texte": "$btc \n\nSub 44k reached. I fully closed shorts, and went long. Can we get 4 wins in a row?\n\n➡️Context\n\nAlright, as called out a week ago, 44k is a level of interest to me. One I wanted to see for a long time now, one I gave 10/10 confidence of it coming.\n\nOne we shorted towards, and continued the win streak counter towards 3 now.\n\nAnd now that we reached it, it is no less but also a good level to begin a long.\n\nIt might not be the pico bottom level, of it all flipping around and full sending. But I don't think this is far off, it is a higher timeframe level after all.\n\n➡️Plan outlines\n\nAfter al",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": 44300,
+        "zone_entree": null,
+        "stop": 43900,
+        "stop_source": "estime",
+        "take_profits": [],
+        "cloture_pct": 100,
+        "resume": "J'ai atteint mon niveau de prix cible sous les 44k et je prends le temps de tout couper mes shorts pour retourner acheteur.\n\nJe reste prudent avec un faible levier et une taille confortable pour absorber la volatilité, car c'est dans la peur qu'on achète.\n\nJe vise un retour progressif vers les liquidités plus hautes après ce retest macro.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>44 300</b>\nStop : <b>~43 900</b> <i>(est. 0,9 %)</i>\n\nJ'ai atteint mon niveau de prix cible sous les 44k et je prends le temps de tout couper mes shorts pour retourner acheteur.\n\nJe reste prudent avec un faible levier et une taille confortable pour absorber la volatilité, car c'est dans la peur qu'on achète.\n\nJe vise un retour progressif vers les liquidités plus hautes après ce retest macro.\n\n<a href=\"https://x.com/astronomer_zero/status/2132759475480326197\">X</a>  ·  <i>15/12/2026 a 09h47</i>",
+        "vu": 1797324519.8404243
       }
     ]
   },
