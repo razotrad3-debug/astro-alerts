@@ -1,15 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10095",
-      "2131348908689199584",
-      "tg-10096",
-      "tg-10097",
-      "tg-10098",
-      "1959679695366275143",
-      "1959683892614766599",
-      "1959788212345610671",
-      "1960264456904249647",
       "1960358009093448016",
       "1960712018119549333",
       "1960736163515523337",
@@ -200,18 +191,18 @@
       "1951417950113767840",
       "1951715673694159247",
       "2133228416543646140",
-      "2133246221469016468"
+      "2133246221469016468",
+      "1951996881279815895",
+      "1952316884344304005",
+      "1952742463069995426",
+      "1953089404488303071",
+      "1955577371366715731",
+      "1956380202793398371",
+      "1957258025015853306",
+      "1957968910873174389",
+      "1958587110224798120"
     ],
     "empreintes": [
-      "img:Gy9cXhNbIAA7r-5",
-      "txt:e1135fd90e8a15cd",
-      "txt:bb9959126a9e8a8f",
-      "txt:dd21d9ffd744569a",
-      "txt:098db71cdc71e7bf",
-      "txt:c40926130bbe23f4",
-      "txt:79dc9ea17f90fe07",
-      "txt:a3e232d16225705a",
-      "txt:a36ec2f0cbf71250",
       "txt:7135dc2f426cc5dd",
       "txt:100ec1ad3b767c6e",
       "img:HZQShkCb0AACX37",
@@ -402,7 +393,16 @@
       "img:GxTSlZoaIAI3JEe",
       "img:GxXhWifa4AAlOes",
       "img:HZq_naKaYAAgMzG",
-      "img:HZrPjviawAAOcVj"
+      "img:HZrPjviawAAOcVj",
+      "img:GxbhNr3a4AEcjrX",
+      "img:GxgDxGsaAAA75L7",
+      "img:GxmIX_3bcAASFbn",
+      "img:GxrB7U8awAAa5vY",
+      "img:GyOZdRJbwAAk8gY",
+      "img:GyZyqUSbIAAAaO7",
+      "img:GymTVdDbIAA3ipg",
+      "img:GywZyYSbAAAtj-6",
+      "img:Gy5MNUibkAA5PUN"
     ],
     "trades": [
       {
