@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2130954453092339775",
       "2130986855713915263",
       "2131010772381897150",
       "2131028697662812610",
@@ -200,10 +199,10 @@
       "2132820157126865176",
       "2132885319959900574",
       "tg-10163",
-      "2132903007927025922"
+      "2132903007927025922",
+      "2133016530803900621"
     ],
     "empreintes": [
-      "img:HZHwqWaa4AABYP0",
       "txt:fe85f23345df7a01",
       "img:HZJF8e0bEAAEW3j",
       "img:HZJHS57aYAANooV",
@@ -402,7 +401,8 @@
       "img:HZk3o5mbYAABttt",
       "txt:76915f906b989326",
       "txt:73df2328fbf0a255",
-      "txt:4f345bb6e22d63a2"
+      "txt:4f345bb6e22d63a2",
+      "img:HZn7NxwbwAAMFj2"
     ],
     "trades": [
       {
@@ -1107,6 +1107,29 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>44 300</b>\nStop : <b>43 631.7</b> <i>(chart)</i>\nTP : 45 400\n\nLe plan s'est deroule exactement comme prevu dans la communaute : un faux mouvement baissier est alle chercher notre niveau magique des 44k. J'ai cloture mes shorts pour flip long sur ce support.\n\nLa premiere cible a 45.4k a ete atteinte apres un beau mouvement de 1100 points. J'ai pris un peu de benefice pour alleger le risque face a la premiere resistance locale, tout en visant plus haut pour la suite.\n\nJe vais maintenant gerer mes longs et prendre des TP sur le chemin de la remontee pendant que je vais me reposer. C'est ma quatrieme reussite d'affilee.\n\n<a href=\"https://x.com/astronomer_zero/status/2132798835290481064\">X</a>  ·  <i>15/12/2026 a 12h24</i>",
         "vu": 1797333876.4963868
+      },
+      {
+        "tweet_id": "2133016530803900621",
+        "url": "https://x.com/astronomer_zero/status/2133016530803900621",
+        "image": "https://pbs.twimg.com/media/HZn7NxwbwAAMFj2?format=jpg&name=orig",
+        "date": "Wed Dec 16 01:49:05 +0000 2026",
+        "texte": "$btc\n\n44.3k longs caught, and TP1. What's next? Local tr pattern, liquidate late longs into my TP1 resistance zone first, and then 50k+.\n\nAlright, quick update on bitcoin. Before you read, I am quite exhausted from catching the first long in this downtrend at my 44k level and yesterday's travels, so writing quality might suffer. I don't use AI to write after all, this is me talking to you directly.\n\nBut these are critical times where we I went crystal clear of how I pivoted from shorts only all week last week, to longs only now.\n\nI have some energy left, so I will keep going.\n\nSo yesterday, we",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 44300,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [
+          45402.1,
+          48000
+        ],
+        "cloture_pct": null,
+        "resume": "J'ai pris un long sur mon niveau des 44k qui a offert un magnifique rebond de 5% au creux de la baisse.\n\nJe suis maintenant long et uniquement long, ayant pivoter mes shorts de la semaine derniere. Je laisse purger les retards sur ma resistance TP1 avant de viser les 50k et plus.\n\nJe patiente pour la suite de la structure et continuerai de chasser les longs sur mes niveaux cles.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>44 300</b>\nTP : 45 402.1 · 48 000 <i>(chart)</i>\n\nJ'ai pris un long sur mon niveau des 44k qui a offert un magnifique rebond de 5% au creux de la baisse.\n\nJe suis maintenant long et uniquement long, ayant pivoter mes shorts de la semaine derniere. Je laisse purger les retards sur ma resistance TP1 avant de viser les 50k et plus.\n\nJe patiente pour la suite de la structure et continuerai de chasser les longs sur mes niveaux cles.\n\n<a href=\"https://x.com/astronomer_zero/status/2133016530803900621\">X</a>  ·  <i>16/12/2026 a 02h49</i>",
+        "vu": 1797385781.580177
       }
     ]
   },
