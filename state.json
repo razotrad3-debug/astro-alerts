@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1952742463069995426",
       "1953089404488303071",
       "1955577371366715731",
       "1956380202793398371",
@@ -200,10 +199,10 @@
       "1906605081711296939",
       "1908757460212736280",
       "1910202783560843602",
-      "2133212935858364768"
+      "2133212935858364768",
+      "2133214846338691449"
     ],
     "empreintes": [
-      "txt:6e8394a8b98c8ab7",
       "img:Gtr9qfQa0AAevfw",
       "img:GviDXNgaUAAfx2q",
       "img:GwAms9obkAgh7d8",
@@ -402,7 +401,8 @@
       "img:GnWWTCnaoAAfb-B",
       "img:Gn0-NhVbYAMJqQ2",
       "img:GoJh2K9aUAAkxqQ",
-      "img:HZqxe5abwAADS5h"
+      "img:HZqxe5abwAADS5h",
+      "img:HZqzGk_bgAArPYk"
     ],
     "trades": [
       {
@@ -1170,6 +1170,29 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe suis toujours en position sur mes longs, mais le prix bute contre ma zone de TP1, le dvwap et le dPOC. Je gère ma position de manière très serrée en attendant la cassure de la tendance parabolique.\n\nJe reste prudent car le marché n'est pas encore aligné pour un mouvement majeur. Je préfère sécuriser de petits gains plutôt que de forcer des trades agressifs avant que la structure ne se confirme.\n\nSi la tendance ne casse pas, je patienterai jusqu'à mon niveau macro des 40k pour recharger.\n\n<a href=\"https://x.com/astronomer_zero/status/2133212935858364768\">X</a>  ·  <i>16/12/2026 a 15h49</i>",
         "vu": 1797432668.1790473
+      },
+      {
+        "tweet_id": "2133214846338691449",
+        "url": "https://x.com/astronomer_zero/status/2133214846338691449",
+        "image": "https://pbs.twimg.com/media/HZqzGk_bgAArPYk?format=jpg&name=orig",
+        "date": "2026-12-16T14:57:07.239000+00:00",
+        "texte": "$btc longs VI.2\n\n\"Are you still holding astro?\"\n\nYes, remainders still in tact, just managing it aggressively.\n\nI call every out or share SL as to when I'm out or not so you never have to wonder.\n\nIf remainder SL hit, I walk away with 0.0 RR.\n\nI set some limit orders for TP2, where I walk away with 1.27 RR.\n\nGood night.",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": 43078.9,
+        "stop_source": "chart",
+        "take_profits": [
+          44714.1,
+          45570.6
+        ],
+        "cloture_pct": null,
+        "resume": "Je garde mes positions restantes ouvertes et je les gère de manière agressive. Je communique toujours mes sorties et mes niveaux de stop pour que vous sachiez exactement où j'en suis.\n\nSi mon stop est touché, je sortirai avec un RR de 0.0. J'ai placé des ordres limites pour mon deuxième TP, ce qui me permettrait de sécuriser un RR de 1.27.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nStop : <b>43 078.9</b> <i>(chart)</i>\nTP : 44 714.1 · 45 570.6 <i>(chart)</i>\n\nJe garde mes positions restantes ouvertes et je les gère de manière agressive. Je communique toujours mes sorties et mes niveaux de stop pour que vous sachiez exactement où j'en suis.\n\nSi mon stop est touché, je sortirai avec un RR de 0.0. J'ai placé des ordres limites pour mon deuxième TP, ce qui me permettrait de sécuriser un RR de 1.27.\n\n<a href=\"https://x.com/astronomer_zero/status/2133214846338691449\">X</a>  ·  <i>16/12/2026 a 15h57</i>",
+        "vu": 1797433062.0356064
       }
     ]
   },
