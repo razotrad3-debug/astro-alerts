@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-15.2";
+const VERSION = "2026-12-16.1";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -491,7 +491,7 @@ export class Copieur extends DurableObject {
   async carteOffre(o) {
     const s = o.signal, sens = s.sens, sym = symboleDe(s.ticker);
     const live = o.etape === "prise" ? null : await this.prix(sym);
-    const tete = this.titre(sens, sym, s.statut === "intention" ? "   <i>à venir</i>" : "");
+    const tete = this.titre(sens, sym, (s.statut === "intention" ? "   <i>à venir</i>" : "") + (o.test ? "   🧪 <i>TEST</i>" : ""));
     let resume = this.resumeDe(s);
     // Le seul TP posé à l'entrée : le TP break-even (50 % fermés), calculé depuis le prix
     // d'entrée réel (au marché) et le stop d'Astro.
@@ -715,7 +715,7 @@ export class Copieur extends DurableObject {
 
   async cartePosition(pos, carte) {
     const live = await this.prix(pos.symbole);
-    const l = [this.titre(pos.sens, pos.symbole)];
+    const l = [this.titre(pos.sens, pos.symbole, pos.test ? "   🧪 <i>TEST</i>" : "")];
     const n = [];
     // Distance du stop au prix actuel, en % (négatif si le prix a déjà passé le stop).
     const dStop = pos.stop && live ? (pos.sens === "long" ? live - pos.stop : pos.stop - live) / live * 100 : null;
@@ -757,7 +757,7 @@ export class Copieur extends DurableObject {
     if (a.type === "fermer") {
       const p = await this.paire(pos.symbole).catch(() => ({ pas: 0 }));
       const q = a.part >= 100 ? pos.qte : L.caler(pos.qte * a.part / 100, p.pas);
-      l.push("\n<b>" + (a.part >= 100 ? "Tout fermer" : "Fermer " + g(a.part) + " %") + "</b>, soit " + this.usdt(q, live || pos.entree) + ", au marché ?");
+      l.push("\n<b>" + (a.part >= 100 ? "Tout fermer" : "Fermer " + g(a.part) + " % de la position") + " ?</b>\n" + this.bilan(pos, q, live).split("\n").slice(1).join("\n"));
       boutons = [[bouton("Confirmer", "y:" + pid), bouton("Annuler", "z:" + pid)]];
     } else if (a.type === "tp") {
       l.push("\nTP à <b>" + px(a.prix) + " $</b> : quelle part fermer à ce prix ?");
@@ -828,6 +828,20 @@ export class Copieur extends DurableObject {
 
   pos(pid) { const c = this.e.cartes[pid]; return [c, c?.dernier]; }
 
+  // Bilan d'une fermeture (partielle ou totale) : part de la position, profit de cette part,
+  // et ce que le reste gagne ou perd si le SL est touché.
+  bilan(pos, q, live) {
+    const sg = pos.sens === "long" ? 1 : -1, p = live || pos.entree;
+    const part = pos.qte > 0 ? q / pos.qte * 100 : 100;
+    const gain = sg * (p - pos.entree) * q;
+    const reste = Math.max(0, pos.qte - q);
+    const l = ["<b>" + (part >= 99.5 ? "Position fermée" : "Fermé " + g(Math.round(part * 10) / 10) + " % de la position") + "</b>",
+               "Profit : <b>" + L.usd(gain, true) + "</b>"];
+    if (reste > 1e-12 && pos.stop) l.push("Reste ouvert : " + g(Math.round((100 - part) * 10) / 10) + " %\nSi le SL est touché : <b>" + L.usd(sg * (pos.stop - pos.entree) * reste, true) + "</b>");
+    else if (reste > 1e-12) l.push("Reste ouvert : " + g(Math.round((100 - part) * 10) / 10) + " %  <i>(aucun SL)</i>");
+    return l.join("\n");
+  }
+
   async actFermer(pid, part, raison = "") {
     const [carte, pos] = this.pos(pid);
     if (!pos) return "position introuvable";
@@ -853,7 +867,7 @@ export class Copieur extends DurableObject {
         if (pos.test && this.e.tests[pid]) this.e.tests[pid].qty = Number((pos.qte - q).toFixed(10));
       }
     } catch (e) { return e.message; }
-    await this.envoyer("trades", "" + (raison ? raison + "\n→ " : "") + "Fermé <b>" + this.usdt(q, (await this.prix(pos.symbole)) || pos.entree) + "</b> de " + h(baseDe(pos.symbole)) + " au marché.",
+    await this.envoyer("trades", (raison ? raison + "\n\n" : "") + this.bilan(pos, q, await this.prix(pos.symbole)),
                        { reponseA: carte.message_id });
     return null;
   }
