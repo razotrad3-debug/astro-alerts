@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10093",
       "tg-10095",
       "2131348908689199584",
       "tg-10096",
@@ -200,10 +199,10 @@
       "1948397797633564896",
       "1951417950113767840",
       "1951715673694159247",
-      "2133228416543646140"
+      "2133228416543646140",
+      "2133246221469016468"
     ],
     "empreintes": [
-      "img:Gy5MNUibkAA5PUN",
       "img:Gy9cXhNbIAA7r-5",
       "txt:e1135fd90e8a15cd",
       "txt:bb9959126a9e8a8f",
@@ -402,18 +401,10 @@
       "img:GwoZdUebAAA16aJ",
       "img:GxTSlZoaIAI3JEe",
       "img:GxXhWifa4AAlOes",
-      "img:HZq_naKaYAAgMzG"
+      "img:HZq_naKaYAAgMzG",
+      "img:HZrPjviawAAOcVj"
     ],
     "trades": [
-      {
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "ouverture",
-        "entree": 83800.0,
-        "instant": 1791869382.0,
-        "message_id": 315,
-        "tweet_id": "2109879227818656037"
-      },
       {
         "ticker": "BTC",
         "sens": "long",
@@ -764,6 +755,15 @@
         "instant": 1797414426.0,
         "message_id": 665,
         "tweet_id": "2133136829729935471"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": 42862.0,
+        "instant": 1797440507.0,
+        "message_id": 681,
+        "tweet_id": "2133246221469016468"
       }
     ],
     "essais": {},
@@ -1193,6 +1193,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nStop : <b>43 078.9</b> <i>(chart)</i>\nTP : 44 714.1 · 45 570.6 <i>(chart)</i>\n\nJe garde mes positions restantes ouvertes et je les gère de manière agressive. Je communique toujours mes sorties et mes niveaux de stop pour que vous sachiez exactement où j'en suis.\n\nSi mon stop est touché, je sortirai avec un RR de 0.0. J'ai placé des ordres limites pour mon deuxième TP, ce qui me permettrait de sécuriser un RR de 1.27.\n\n<a href=\"https://x.com/astronomer_zero/status/2133214846338691449\">X</a>  ·  <i>16/12/2026 a 15h57</i>",
         "vu": 1797433062.0356064
+      },
+      {
+        "tweet_id": "2133246221469016468",
+        "url": "https://x.com/astronomer_zero/status/2133246221469016468",
+        "image": "https://pbs.twimg.com/media/HZrPjviawAAOcVj?format=jpg&name=orig",
+        "date": "Wed Dec 16 17:01:47 +0000 2026",
+        "texte": "$btc btc longs (longed again starting here)\n\nLast long remainder is out after TP1. I am looking to long again, this time, for a bigger move.\n\nSame plan as for the 50k shorts, this time, for the 40k longs.\n\nAfter some smaller moves and bounces, I talked at length what sort of zone this is here.\n\nSo this time again aiming for a broader move and not just a bounce.\n\nQuite pleased with the symmetry so far of execution. With shorts only in week 1 and 2 of December, small move shorts first, then the bigger short.\n\nLikewise, small move longs only done so far in the second half of December (Albeit 2 of",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": 42862.0,
+        "zone_entree": "39000 - 43000",
+        "stop": 42500,
+        "stop_source": "estime",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je prends une nouvelle position sur ce mouvement de swing pour viser un rebond d'envergure, en répliquant la stratégie que j'ai appliquée sur les shorts à 50k.\n\nIl s'agit d'une entrée anticipée et j'accepte d'avoir un peu moins de précision en passant sur une timeframe supérieure en H6. Je planifie d'autres niveaux d'achat plus bas si le marché continue de corriger.\n\nJe gère mon risque avec une exposition raisonnable sans effet de levier excessif. Le mouvement de fond est enclenché.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>42 862</b> <i>(chart)</i>\nStop : <b>~42 500</b> <i>(est. 0,9 %)</i>\n\nJe prends une nouvelle position sur ce mouvement de swing pour viser un rebond d'envergure, en répliquant la stratégie que j'ai appliquée sur les shorts à 50k.\n\nIl s'agit d'une entrée anticipée et j'accepte d'avoir un peu moins de précision en passant sur une timeframe supérieure en H6. Je planifie d'autres niveaux d'achat plus bas si le marché continue de corriger.\n\nJe gère mon risque avec une exposition raisonnable sans effet de levier excessif. Le mouvement de fond est enclenché.\n\n<a href=\"https://x.com/astronomer_zero/status/2133246221469016468\">X</a>  ·  <i>16/12/2026 a 18h01</i>",
+        "vu": 1797440584.4377558
       }
     ]
   },
