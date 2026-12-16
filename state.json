@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1960712018119549333",
       "1960736163515523337",
       "1961430550843207831",
       "1962271190703382932",
@@ -200,10 +199,10 @@
       "1957258025015853306",
       "1957968910873174389",
       "1958587110224798120",
-      "1958889721180168358"
+      "1958889721180168358",
+      "2133323832975048713"
     ],
     "empreintes": [
-      "txt:100ec1ad3b767c6e",
       "img:HZQShkCb0AACX37",
       "txt:edc11e346df876ea",
       "txt:33541ed7fa87c0c1",
@@ -402,7 +401,8 @@
       "img:GymTVdDbIAA3ipg",
       "img:GywZyYSbAAAtj-6",
       "img:Gy5MNUibkAA5PUN",
-      "img:Gy9cXhNbIAA7r-5"
+      "img:Gy9cXhNbIAA7r-5",
+      "img:HZsWQxgbMAATH5G"
     ],
     "trades": [
       {
@@ -1213,6 +1213,28 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>42 862</b> <i>(chart)</i>\nStop : <b>~42 500</b> <i>(est. 0,9 %)</i>\n\nJe prends une nouvelle position sur ce mouvement de swing pour viser un rebond d'envergure, en répliquant la stratégie que j'ai appliquée sur les shorts à 50k.\n\nIl s'agit d'une entrée anticipée et j'accepte d'avoir un peu moins de précision en passant sur une timeframe supérieure en H6. Je planifie d'autres niveaux d'achat plus bas si le marché continue de corriger.\n\nJe gère mon risque avec une exposition raisonnable sans effet de levier excessif. Le mouvement de fond est enclenché.\n\n<a href=\"https://x.com/astronomer_zero/status/2133246221469016468\">X</a>  ·  <i>16/12/2026 a 18h01</i>",
         "vu": 1797440584.4377558
+      },
+      {
+        "tweet_id": "2133323832975048713",
+        "url": "https://x.com/astronomer_zero/status/2133323832975048713",
+        "image": "https://pbs.twimg.com/media/HZsWQxgbMAATH5G?format=jpg&name=orig",
+        "date": "Wed Dec 16 22:10:11 +0000 2026",
+        "texte": "$btc btc longs VI.3\n\nAlright, upper long entry level is printing. Up 1300 points ✅. TP1 here.\n\nGave you three levels (42.7k, 40k and 38k), which are prone to give a big bounce.\n\nReaction at upper level was excellent so I'm proceeding with this long.\n\nTP1 on that long on 1400 points right here right now, ideal point to TP1 for a long with a big move.\n\nHopefully, the trade goes beyond TP1 this time. This is the third time we caught one with a good reaction while it hits TP1 in a row.\n\nReason is quite simple, because 40k is at risk still so approach needs to be humble and risk managed.\n\nDoesn't m",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 42692.0,
+        "zone_entree": null,
+        "stop": 41799.8,
+        "stop_source": "chart",
+        "take_profits": [
+          44753.5
+        ],
+        "cloture_pct": null,
+        "resume": "J'ai pris ce long sur le niveau supérieur à 42.7k, qui a bien réagi comme prévu. Je sécurise un premier TP après une hausse de 1300 points.\n\nLe risque reste présent avec la menace des 40k, donc je gère mon risque prudemment tout en prenant mes profits intermédiaires.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 692</b>\nStop : <b>41 799.8</b> <i>(chart)</i>\nTP : 44 753.5 <i>(chart)</i>\n\nJ'ai pris ce long sur le niveau supérieur à 42.7k, qui a bien réagi comme prévu. Je sécurise un premier TP après une hausse de 1300 points.\n\nLe risque reste présent avec la menace des 40k, donc je gère mon risque prudemment tout en prenant mes profits intermédiaires.\n\n<a href=\"https://x.com/astronomer_zero/status/2133323832975048713\">X</a>  ·  <i>16/12/2026 a 23h10</i>",
+        "vu": 1797459058.360858
       }
     ]
   },
