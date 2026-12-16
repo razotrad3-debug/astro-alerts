@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1952316884344304005",
       "1952742463069995426",
       "1953089404488303071",
       "1955577371366715731",
@@ -200,10 +199,10 @@
       "1899317290681925730",
       "1906605081711296939",
       "1908757460212736280",
-      "1910202783560843602"
+      "1910202783560843602",
+      "2133212935858364768"
     ],
     "empreintes": [
-      "img:GtXAqT5bcAAvwRF",
       "txt:6e8394a8b98c8ab7",
       "img:Gtr9qfQa0AAevfw",
       "img:GviDXNgaUAAfx2q",
@@ -402,7 +401,8 @@
       "img:Glu0v0aa0AAvQ4m",
       "img:GnWWTCnaoAAfb-B",
       "img:Gn0-NhVbYAMJqQ2",
-      "img:GoJh2K9aUAAkxqQ"
+      "img:GoJh2K9aUAAkxqQ",
+      "img:HZqxe5abwAADS5h"
     ],
     "trades": [
       {
@@ -1150,6 +1150,26 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>44 000</b>\nStop : <b>~43 600</b> <i>(est. 0,9 %)</i>\n\nJe reprends un long sur la zone des 44k, qui reste un niveau clé pour moi. Je profite de la liquidation des 'late longs' pour me repositionner.\n\nC'est une entrée affinée basée sur mon plan initial. Je vise toujours les zones de liquidité identifiées plus haut, en gardant une gestion du risque stricte.\n\n<a href=\"https://x.com/astronomer_zero/status/2133136829729935471\">X</a>  ·  <i>16/12/2026 a 10h47</i>",
         "vu": 1797414464.554551
+      },
+      {
+        "tweet_id": "2133212935858364768",
+        "url": "https://x.com/astronomer_zero/status/2133212935858364768",
+        "image": "https://pbs.twimg.com/media/HZqxe5abwAADS5h?format=jpg&name=orig",
+        "date": "Wed Dec 16 14:49:31 +0000 2026",
+        "texte": "$btc longs VI.2\n\nStill rejecting by my TP1 point, dvwap, TPO dPOC & 40 mil longs.\n\nKeeping management tight until the parabolic trend breaks (either in time or price dimension).\n\nThat's what imo separates a move to 50k+ from 44k or from 40k region.\n\nI know you want me to guarantee a big move from here and I know you all want to get rich tonight and reach all targets.\n\nBut I won't tell you what you want to hear, I'll tell you what I see and for now, that was the TP1 into resistance again, where we see higher when the trend breaks.\n\nI know you saw me much more confident and high conviction with ",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je suis toujours en position sur mes longs, mais le prix bute contre ma zone de TP1, le dvwap et le dPOC. Je gère ma position de manière très serrée en attendant la cassure de la tendance parabolique.\n\nJe reste prudent car le marché n'est pas encore aligné pour un mouvement majeur. Je préfère sécuriser de petits gains plutôt que de forcer des trades agressifs avant que la structure ne se confirme.\n\nSi la tendance ne casse pas, je patienterai jusqu'à mon niveau macro des 40k pour recharger.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe suis toujours en position sur mes longs, mais le prix bute contre ma zone de TP1, le dvwap et le dPOC. Je gère ma position de manière très serrée en attendant la cassure de la tendance parabolique.\n\nJe reste prudent car le marché n'est pas encore aligné pour un mouvement majeur. Je préfère sécuriser de petits gains plutôt que de forcer des trades agressifs avant que la structure ne se confirme.\n\nSi la tendance ne casse pas, je patienterai jusqu'à mon niveau macro des 40k pour recharger.\n\n<a href=\"https://x.com/astronomer_zero/status/2133212935858364768\">X</a>  ·  <i>16/12/2026 a 15h49</i>",
+        "vu": 1797432668.1790473
       }
     ]
   },
