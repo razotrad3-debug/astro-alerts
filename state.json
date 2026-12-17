@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1962491664976777523",
-      "1962766402684887149",
       "1963036082834149430",
       "1963762837811282386",
       "1963951449555280120",
@@ -200,10 +198,11 @@
       "2133323832975048713",
       "tg-10182",
       "tg-10183",
-      "2133347808321429639"
+      "2133347808321429639",
+      "tg-10184",
+      "2133378983635067328"
     ],
     "empreintes": [
-      "txt:129f714388baef75",
       "img:GzIpJOQbQAAR8gf",
       "txt:58f78e6538924ae7",
       "img:GzKQgyWbIAAoSYj",
@@ -402,7 +401,8 @@
       "img:HZsWQxgbMAATH5G",
       "txt:00f2b0cd355743a6",
       "txt:3fab3c9db8efd0ef",
-      "img:HZsrEshasAAyxS6"
+      "img:HZsrEshasAAyxS6",
+      "img:HZtIeG_bAAAUG8F"
     ],
     "trades": [
       {
@@ -1255,6 +1255,29 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nMes longs manquent de punch en ce moment et s'arretent systematiquement au premier TP.\n\nJe dois ajuster ma gestion de position pour ne pas laisser tout le profit s'envoler apres un seul objectif atteint.\n\n<a href=\"https://t.me/AstronomerZero/10183\">X</a>  ·  <i>16/12/2026 a 23h10</i>",
         "vu": 1797459105.512651
+      },
+      {
+        "tweet_id": "2133378983635067328",
+        "url": "https://x.com/astronomer_zero/status/2133378983635067328",
+        "image": "https://pbs.twimg.com/media/HZtIeG_bAAAUG8F?format=jpg&name=orig",
+        "date": "Thu Dec 17 01:49:20 +0000 2026",
+        "texte": "$btc 42.7k longs\n\nUp 2300 points now (5%), TP'd a good chunk here. At last, we got 4 wins in a row.\n\nAlright! A beautiful move we got here, pushing back above 45k, showing the hand and nature of the false move down, also breaking the local parabolic move. \n\nAnd so the 42.7k level I shared yesterday, is what brought us home a big move (so far).\n\nAlso delaying that 40k level which is what I wanted to see, to set that trap first, before taking it down only later.\n\nIt took a few tries, with careful risk management, 2 BE's at 44k, but the upper level I presented for the bigger move, is what is brin",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 42700,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [
+          44307.1,
+          45100.0
+        ],
+        "cloture_pct": 20,
+        "resume": "La patience paie enfin avec cette belle serie de quatre trades gagnants d'affilee, grace au niveau des 42.7k qui a parfaitement joue son role de rebond. J'ai evite le piege des 40k pour l'instant, preferant une approche methodique malgre quelques stop loss de securite a break-even.\n\nJe prends de nouveaux profits au niveau du TP2 en alleguant 20% de la position, ce qui assure un ratio de 1.4 deja confortable. Je laisse rouler le reste pour aller chercher les liquidites plus haut.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 700</b>\nTP : 44 307.1 · 45 100\n\nLa patience paie enfin avec cette belle serie de quatre trades gagnants d'affilee, grace au niveau des 42.7k qui a parfaitement joue son role de rebond. J'ai evite le piege des 40k pour l'instant, preferant une approche methodique malgre quelques stop loss de securite a break-even.\n\nJe prends de nouveaux profits au niveau du TP2 en alleguant 20% de la position, ce qui assure un ratio de 1.4 deja confortable. Je laisse rouler le reste pour aller chercher les liquidites plus haut.\n\n<a href=\"https://x.com/astronomer_zero/status/2133378983635067328\">X</a>  ·  <i>17/12/2026 a 02h49</i>",
+        "vu": 1797472188.5897183
       }
     ]
   },
