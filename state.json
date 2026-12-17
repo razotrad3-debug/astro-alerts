@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10117",
       "tg-10118",
       "tg-10119",
       "tg-10120",
@@ -200,10 +199,10 @@
       "1985828599258366279",
       "1987080148408279325",
       "1987656589478871342",
-      "2133509167872930168"
+      "2133509167872930168",
+      "2133617679818965385"
     ],
     "empreintes": [
-      "txt:1d9129f6c2b8424c",
       "txt:3277ed930be3377c",
       "txt:1bb818f56cab9d1f",
       "img:HZXVF1ybIAAgvLA",
@@ -402,7 +401,8 @@
       "img:G48T5-Yb0AAk8o7",
       "img:G5OCkCwbwAAAAi4",
       "img:G5WEhFYboAAbtSt",
-      "txt:15f288805cc88d3f"
+      "txt:15f288805cc88d3f",
+      "img:HZwh3qBaEAAhtdb"
     ],
     "trades": [
       {
@@ -1298,6 +1298,26 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 700</b>\n\nJe fais le point sur mon plan de trading global en daily. Après avoir enchaîné plusieurs trades sur des unités de temps plus courtes, je rappelle que ma stratégie repose sur une vision macro qui justifie mes entrées.\n\nJe suis actuellement en position long, initiée sur les 42.7k. Le trade a déjà atteint mon TP2 et je maintiens ma série de victoires en cours.\n\nJe m'attends à un rebond significatif à partir de cette zone avant de viser plus haut, malgré la possibilité d'un retour vers les 40k. Je reste confiant dans ce scénario de 'bears demise' qui devrait marquer la fin de la pression vendeuse.\n\n<a href=\"https://x.com/astronomer_zero/status/2133446602576822479\">X</a>  ·  <i>17/12/2026 a 07h18</i>",
         "vu": 1797488343.9366453
+      },
+      {
+        "tweet_id": "2133617679818965385",
+        "url": "https://x.com/astronomer_zero/status/2133617679818965385",
+        "image": "https://pbs.twimg.com/media/HZwh3qBaEAAhtdb?format=jpg&name=orig",
+        "date": "Thu Dec 17 17:37:50 +0000 2026",
+        "texte": "$btc btc 42.7k longs\n\n46k now, up 3500 points. TP'd some more here.\n\nAlright, the longs where we aimed to catch a bigger move, are now up 3500 points.\n\nA bigger move indeed, a trend shift, and retracing the false move down as talked about.\n\nAlso breaking that parabolic trend down which would send the market. An excellent trend shift detector.\n\nWhat a journey it has been. After 2 trades only hitting first target off 44k and hitting a BE as we dealt with late longs into our first target, the 42.7kk upper level set our record back to 4 wins without losses.\n\nAnd plan wise, calling 4 moves both up ",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 42700,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 33,
+        "resume": "Je suis toujours en position sur mes longs ouverts plus bas. Le mouvement de fond que j'attendais s'est bien produit, validant mon scénario de retournement de tendance.\n\nJe prends des profits supplémentaires sur ce niveau, il ne me reste plus qu'un tiers de ma position initiale. Le plan se déroule parfaitement avec la reprise de la liquidité et le rebond avant les 40k.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 700</b>\n\nJe suis toujours en position sur mes longs ouverts plus bas. Le mouvement de fond que j'attendais s'est bien produit, validant mon scénario de retournement de tendance.\n\nJe prends des profits supplémentaires sur ce niveau, il ne me reste plus qu'un tiers de ma position initiale. Le plan se déroule parfaitement avec la reprise de la liquidité et le rebond avant les 40k.\n\n<a href=\"https://x.com/astronomer_zero/status/2133617679818965385\">X</a>  ·  <i>17/12/2026 a 18h37</i>",
+        "vu": 1797529124.1544194
       }
     ]
   },
