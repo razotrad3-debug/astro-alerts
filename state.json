@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1985828599258366279",
       "1987080148408279325",
       "1987656589478871342",
       "2131499046418407436",
@@ -200,10 +199,10 @@
       "1975166216470970731",
       "1975674405750784426",
       "1976037735640203318",
-      "1976238680709968048"
+      "1976238680709968048",
+      "2133446602576822479"
     ],
     "empreintes": [
-      "img:G3clD-NWkAA52w_",
       "img:G3imVOuXoAA-cRc",
       "img:G3nm9C5XwAAMiz_",
       "txt:09aa65d8bce71b73",
@@ -402,7 +401,8 @@
       "img:G2kv17rbAAAZucH",
       "img:G2sBVrhaUAAf2Tj",
       "img:G2xK9wXaQAA21JS",
-      "img:G20COuVaAAIeqYM"
+      "img:G20COuVaAAIeqYM",
+      "img:HZuGP-fasAA1Y1W"
     ],
     "trades": [
       {
@@ -1278,6 +1278,26 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 700</b>\nTP : 44 307.1 · 45 100\n\nLa patience paie enfin avec cette belle serie de quatre trades gagnants d'affilee, grace au niveau des 42.7k qui a parfaitement joue son role de rebond. J'ai evite le piege des 40k pour l'instant, preferant une approche methodique malgre quelques stop loss de securite a break-even.\n\nJe prends de nouveaux profits au niveau du TP2 en alleguant 20% de la position, ce qui assure un ratio de 1.4 deja confortable. Je laisse rouler le reste pour aller chercher les liquidites plus haut.\n\n<a href=\"https://x.com/astronomer_zero/status/2133378983635067328\">X</a>  ·  <i>17/12/2026 a 02h49</i>",
         "vu": 1797472188.5897183
+      },
+      {
+        "tweet_id": "2133446602576822479",
+        "url": "https://x.com/astronomer_zero/status/2133446602576822479",
+        "image": "https://pbs.twimg.com/media/HZuGP-fasAA1Y1W?format=jpg&name=orig",
+        "date": "Thu Dec 17 06:18:02 +0000 2026",
+        "texte": "$btc - daily masterplan update\n\nQuick update on the zoomed-out look.\n\nAfter taking some trades on the bread-and-butter hourly timeframe like we have been doing, it's always good to go back to a zoomed-out look on the bellwether chart, which is the daily (always).\n\nNothing has changed on that plan pretty much, but just reminding you how it helps you understand when and why I go for smaller moves at times, and bigger moves at other times, why I look for shorts only first, and now for longs only next.\n\nWithin the uptrend after the low, we shorted a few small move shorts, and you can see how I dre",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 42700,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je fais le point sur mon plan de trading global en daily. Après avoir enchaîné plusieurs trades sur des unités de temps plus courtes, je rappelle que ma stratégie repose sur une vision macro qui justifie mes entrées.\n\nJe suis actuellement en position long, initiée sur les 42.7k. Le trade a déjà atteint mon TP2 et je maintiens ma série de victoires en cours.\n\nJe m'attends à un rebond significatif à partir de cette zone avant de viser plus haut, malgré la possibilité d'un retour vers les 40k. Je reste confiant dans ce scénario de 'bears demise' qui devrait marquer la fin de la pression vendeuse.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 700</b>\n\nJe fais le point sur mon plan de trading global en daily. Après avoir enchaîné plusieurs trades sur des unités de temps plus courtes, je rappelle que ma stratégie repose sur une vision macro qui justifie mes entrées.\n\nJe suis actuellement en position long, initiée sur les 42.7k. Le trade a déjà atteint mon TP2 et je maintiens ma série de victoires en cours.\n\nJe m'attends à un rebond significatif à partir de cette zone avant de viser plus haut, malgré la possibilité d'un retour vers les 40k. Je reste confiant dans ce scénario de 'bears demise' qui devrait marquer la fin de la pression vendeuse.\n\n<a href=\"https://x.com/astronomer_zero/status/2133446602576822479\">X</a>  ·  <i>17/12/2026 a 07h18</i>",
+        "vu": 1797488343.9366453
       }
     ]
   },
