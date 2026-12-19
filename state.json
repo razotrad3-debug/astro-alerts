@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10130",
       "tg-10131",
       "tg-10132",
       "2132009189597990913",
@@ -200,10 +199,10 @@
       "tg-10209",
       "2134027756883390929",
       "2134051096012451959",
-      "2134098707339673762"
+      "2134098707339673762",
+      "2134126989808431260"
     ],
     "empreintes": [
-      "txt:1d318d90e11f6bcb",
       "txt:564c1892be75d8cb",
       "txt:d34ccb84c4a7feeb",
       "txt:413082f54d2f83fa",
@@ -402,18 +401,10 @@
       "img:HZzw4nxa4AAHL41",
       "img:HZ2U3I_bQAEybss",
       "img:HZ2rqonaYAAYEd7",
-      "img:HZ3XZfha4AEyLXw"
+      "img:HZ3XZfha4AEyLXw",
+      "img:HZ3vaaCbUAAWy1A"
     ],
     "trades": [
-      {
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": 82400.0,
-        "instant": 1791984635.0,
-        "message_id": 322,
-        "tweet_id": "2110362636802261104"
-      },
       {
         "ticker": "BTC",
         "sens": "long",
@@ -764,6 +755,15 @@
         "instant": 1797440507.0,
         "message_id": 681,
         "tweet_id": "2133246221469016468"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": 46720.2,
+        "instant": 1797650499.0,
+        "message_id": 711,
+        "tweet_id": "2134126989808431260"
       }
     ],
     "essais": {},
@@ -1338,6 +1338,26 @@
         "confiance": "haute",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>cloture</i>\n\nJe coupe mes shorts contre-tendance avec une petite perte d'un demi pour cent.\n\nLe prix teste les plus hauts et l'edge initial se dissipe, je préfère sortir proprement plutôt que de forcer ce trade.\n\nCela met fin à ma série de victoires, mais je partage mes pertes avec la même transparence que mes gains.\n\n<a href=\"https://x.com/astronomer_zero/status/2134098707339673762\">X</a>  ·  <i>19/12/2026 a 02h29</i>",
         "vu": 1797643865.4143448
+      },
+      {
+        "tweet_id": "2134126989808431260",
+        "url": "https://x.com/astronomer_zero/status/2134126989808431260",
+        "image": "https://pbs.twimg.com/media/HZ3vaaCbUAAWy1A?format=jpg&name=orig",
+        "date": "Sat Dec 19 03:21:39 +0000 2026",
+        "texte": "$btc btc 42.7k longs\n\nCompounded 42.7k longs here.\n\nSo countertrend short didn't work and we're seeing good local strength.\n\nOnly countertrend play I cared about not working can be seen as strength here, so decided to scale a late compound on the long here on the same account. Adding back in the portion I took out at 4.7 RR TP (so in dollar value it's 4.7x larger than the initial risk for that portion) at 300 points higher.\n\nEssentially a scale back into the price-point where my last short was invalidated at the same time.\n\nNot my usual play where I typically buy my frame worked levels into fe",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": 46720.2,
+        "zone_entree": null,
+        "stop": 46300,
+        "stop_source": "estime",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Le short contre-tendance a échoué et la force locale se confirme. Je renforce mes positions acheteuses en augmentant mon exposition sur ce mouvement.\n\nJe reprends la taille allégée plus tôt pour surfer sur la dynamique haussière du week-end. Deux longs sont désormais actifs sur le compte pour viser la continuation.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>46 720.2</b> <i>(chart)</i>\nStop : <b>~46 300</b> <i>(est. 0,9 %)</i>\n\nLe short contre-tendance a échoué et la force locale se confirme. Je renforce mes positions acheteuses en augmentant mon exposition sur ce mouvement.\n\nJe reprends la taille allégée plus tôt pour surfer sur la dynamique haussière du week-end. Deux longs sont désormais actifs sur le compte pour viser la continuation.\n\n<a href=\"https://x.com/astronomer_zero/status/2134126989808431260\">X</a>  ·  <i>19/12/2026 a 04h21</i>",
+        "vu": 1797651072.1033223
       }
     ]
   },
