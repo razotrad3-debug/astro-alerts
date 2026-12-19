@@ -308,7 +308,9 @@ def noter_signal(etat: dict, handle: str, tweet: dict, analyse: dict,
     sens = (analyse.get("sens") or "").lower()
     if sens not in ("short", "long"):
         return None
-    entree_ok = statut in ("ouverture", "intention") and analyse.get("stop_loss")
+    # Une entree part meme sans SL lisible (ex. « 46k took short » sans prix
+    # d'entree chiffre) : le bot pose alors un SL estime depuis le prix du moment.
+    entree_ok = statut in ("ouverture", "intention")
     sortie_ok = statut in ("en_cours", "cloture") and (
         analyse.get("cloture_pct") or statut == "cloture"
         or "tp" in (analyse.get("resume") or "").lower())

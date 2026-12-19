@@ -18,7 +18,7 @@ function avecVersion(url, init = {}) {
 
 // Version du code : le Worker l'envoie à l'objet durable, qui se relance s'il tourne
 // encore sur une version précédente (sinon il peut garder l'ancien code des minutes).
-const VERSION = "2026-12-16.1";
+const VERSION = "2026-12-19.1";
 const ACTIVES = ["proposee", "montant", "confirmation"];
 
 export default {
@@ -369,6 +369,18 @@ export class Copieur extends DurableObject {
     if (!tid || this.e.vus.includes(tid)) return;
     this.e.vus = [...this.e.vus, tid].slice(-300);
     s.recu = Date.now();
+    // Entrée sans SL lisible (Astro n'a donné ni SL ni prix d'entrée chiffré) : SL estimé
+    // à 0,9 % du prix actuel, affiché « ~ » comme les autres SL estimés.
+    if (s.statut === "ouverture" && !Number(s.stop) && ["long", "short"].includes(s.sens)) {
+      const live = await this.prix(symboleDe(s.ticker));
+      if (live) {
+        const p = await this.paire(symboleDe(s.ticker)).catch(() => null);
+        const brut = live * (1 + (s.sens === "long" ? -1 : 1) * 0.009);
+        s.stop = p ? L.calerLoin(brut, p.tick, s.sens) : Math.round(brut);
+        s.stop_source = "estime";
+        if (!Number(s.entree)) s.entree = live;
+      }
+    }
     // Seules les vraies entrées (Astro est rentré) sont proposées ; « à venir » et prédictions ignorés.
     this.e.dernier = s.stop && s.statut === "ouverture" ? s : (this.e.dernier || null);
     if (s.statut === "ouverture" && s.stop) await this.proposer(s);
