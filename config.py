@@ -87,7 +87,13 @@ APIFY_MIN_ENTRE_APPELS = _int("APIFY_MIN_ENTRE_APPELS", 4)
 # Quand AUCUN compteur gratuit ne repond (fxtwitter/vxtwitter morts depuis le
 # 10/12/2026), on ne sait plus qu'un post est sorti : on interroge Apify a
 # intervalle fixe, en minutes. 20 min ~ 72 appels/jour, a surveiller cote credits.
-APIFY_SONDE_MIN = _int("APIFY_SONDE_MIN", 240)   # filet de securite : Jina fait le travail
+APIFY_SONDE_MIN = _int("APIFY_SONDE_MIN", 5)
+# Plafond mensuel d'appels Apify, pour rester dans les 5 $ offerts
+# (~0,008 $ l'appel => 625 ; marge gardee). Le budget est etale sur le mois :
+# a un instant donne, on n'a droit qu'a la part du mois deja ecoulee, plus une
+# petite reserve pour encaisser une panne longue sans tout bloquer.
+APIFY_MOIS_MAX = _int("APIFY_MOIS_MAX", 550)
+APIFY_RESERVE = _int("APIFY_RESERVE", 25)
 
 # ── Quelle IA lit les tweets ? ────────────────────────────
 # "gemini"    : gratuit, teste et fonctionnel — defaut

@@ -277,7 +277,12 @@ def passage() -> None:
             # sur X sans avoir ete relaye : c'est le seul cas ou l'on paie
             # un appel Apify.
             from watcher import veille
-            if veille.a_publie(handle, memoire):
+            # Si fxtwitter ou Jina ont rendu son fil ce passage, on a deja ses
+            # posts : un compteur qui bouge ne traduit alors que des reponses
+            # (invisibles dans le fil). Payer Apify pour ca a vide le credit
+            # du mois de decembre 2026. Apify ne sert que quand on est aveugle.
+            vu_gratuit = any(k in source.derniere_source() for k in ("fxtwitter", "jina"))
+            if not vu_gratuit and veille.a_publie(handle, memoire):
                 rattrape = source.complement_apify(handle)
                 if rattrape:
                     etat = memoire.charger()      # complement_apify a ecrit

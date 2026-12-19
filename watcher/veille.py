@@ -49,6 +49,29 @@ def compteur(handle: str):
     return None, None
 
 
+def cle_mois() -> str:
+    return "apify_n_" + time.strftime("%Y-%m", time.gmtime())
+
+
+def budget_apify(etat):
+    """(appels Apify ce mois, appels permis a cet instant).
+
+    Le plafond mensuel est etale sur le mois : au jour 10 d'un mois de 30
+    jours, on a droit a un tiers du plafond, plus une reserve. Une panne en
+    debut de mois ne vide donc pas tout le credit d'un coup.
+    """
+    import calendar
+    t = time.gmtime()
+    jours = calendar.monthrange(t.tm_year, t.tm_mon)[1]
+    ecoule = ((t.tm_mday - 1) + (t.tm_hour + t.tm_min / 60.0) / 24.0) / jours
+    permis = min(config.APIFY_MOIS_MAX, int(config.APIFY_MOIS_MAX * ecoule) + config.APIFY_RESERVE)
+    try:
+        n = int(etat.charger().get("_compteurs", {}).get(cle_mois(), 0))
+    except Exception:
+        n = 0
+    return n, permis
+
+
 def a_publie(handle: str, etat) -> bool:
     """Le compteur a-t-il bouge depuis la derniere verification ?
 
@@ -67,11 +90,16 @@ def a_publie(handle: str, etat) -> bool:
         # inapercu), on sonde Apify a intervalle fixe, garde-fou credits compris.
         from . import etat as _etat
         ecoule = (time.time() - _etat.horodatage("apify")) / 60.0
-        if ecoule >= config.APIFY_SONDE_MIN:
-            print("[veille] aucun compteur gratuit, sonde Apify (dernier appel il y a "
-                  + str(int(min(ecoule, 99999))) + " min)")
-            return True
-        return False
+        if ecoule < config.APIFY_SONDE_MIN:
+            return False
+        n, permis = budget_apify(etat)
+        if n >= permis:
+            print("[veille] aucun compteur gratuit, mais budget Apify du mois atteint ("
+                  + str(n) + "/" + str(permis) + " pour l'instant) : on attend")
+            return False
+        print("[veille] aucun compteur gratuit, sonde Apify (dernier appel il y a "
+              + str(int(min(ecoule, 99999))) + " min, " + str(n) + " appels ce mois)")
+        return True
 
     memoire = etat.charger()
     cles = memoire.setdefault("_compteurs", {})

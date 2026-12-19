@@ -78,12 +78,25 @@ def complement_apify(handle: str):
         print("[source] Apify appele il y a " + str(int(ecoule))
               + " min, on attend (garde-fou credits)")
         return []
+    from . import veille
+    n, permis = veille.budget_apify(etat)
+    if n >= permis:
+        print("[source] budget Apify atteint (" + str(n) + "/" + str(permis) + "), on attend")
+        return []
     try:
         lot = x_apify.derniers_tweets(handle)
     except x_apify.ErreurApify as e:
         print("[source] Apify indisponible : " + str(e)[:90])
         return []
     etat.poser_horodatage("apify")
+    try:
+        from . import veille
+        m = etat.charger()
+        c = m.setdefault("_compteurs", {})
+        c[veille.cle_mois()] = int(c.get(veille.cle_mois(), 0)) + 1
+        etat.sauver(m)
+    except Exception as e:
+        print("[source] compteur Apify non mis a jour : " + str(e)[:60])
     _DERNIERE = (_DERNIERE + "+apify(" + str(len(lot)) + ")").lstrip("+")
     return lot
 
