@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10132",
       "2132009189597990913",
       "tg-10134",
       "2119459663058211298",
@@ -200,10 +199,10 @@
       "2134051096012451959",
       "2134098707339673762",
       "2134126989808431260",
-      "2134141638285152666"
+      "2134141638285152666",
+      "2134196102979272924"
     ],
     "empreintes": [
-      "txt:d34ccb84c4a7feeb",
       "txt:413082f54d2f83fa",
       "txt:6329a1038f709a4d",
       "txt:52f62416b5b53f79",
@@ -402,7 +401,8 @@
       "img:HZ2rqonaYAAYEd7",
       "img:HZ3XZfha4AEyLXw",
       "img:HZ3vaaCbUAAWy1A",
-      "img:HZ3-EXtbYAA197s"
+      "img:HZ3-EXtbYAA197s",
+      "img:HZ4vi3wbsAA7M1H"
     ],
     "trades": [
       {
@@ -1358,6 +1358,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>46 720.2</b> <i>(chart)</i>\nStop : <b>~46 300</b> <i>(est. 0,9 %)</i>\n\nLe short contre-tendance a échoué et la force locale se confirme. Je renforce mes positions acheteuses en augmentant mon exposition sur ce mouvement.\n\nJe reprends la taille allégée plus tôt pour surfer sur la dynamique haussière du week-end. Deux longs sont désormais actifs sur le compte pour viser la continuation.\n\n<a href=\"https://x.com/astronomer_zero/status/2134126989808431260\">X</a>  ·  <i>19/12/2026 a 04h21</i>",
         "vu": 1797651072.1033223
+      },
+      {
+        "tweet_id": "2134196102979272924",
+        "url": "https://x.com/astronomer_zero/status/2134196102979272924",
+        "image": "https://pbs.twimg.com/media/HZ4vi3wbsAA7M1H?format=jpg&name=orig",
+        "date": "Sat Dec 19 07:56:17 +0000 2026",
+        "texte": "$btc btc long compounds\n\nAlright, TP2 filled for me here, up a good 1.7 RR. \n\nGood to see strength continue.\n\nAnd so where this long seemed late, it still offered a good move so far especially within lowered weekend volatility.\n\nA tighter trade indeed, therefore tighter initial management, which I likely look to expand once we exit the weekend price action.\n\nBut for now, any 700 point move = a 1400 point move in weekly pa, which is also why my inval is halved in displacement coverage.\n\nGood gain none the less. Small moves, big moves, late longs, early longs. A good system adjusts for all.\n\nClo",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 50,
+        "resume": "Je prends mes profits sur mon TP2 avec un bon risk-reward.\n\nJe cloture la majorite de ma position tout en gardant un runner pour la suite du weekend.\n\nJe coupe mes ecrans pour le reste du weekend avec mes alertes en place.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe prends mes profits sur mon TP2 avec un bon risk-reward.\n\nJe cloture la majorite de ma position tout en gardant un runner pour la suite du weekend.\n\nJe coupe mes ecrans pour le reste du weekend avec mes alertes en place.\n\n<a href=\"https://x.com/astronomer_zero/status/2134196102979272924\">X</a>  ·  <i>19/12/2026 a 08h56</i>",
+        "vu": 1797667035.2820942
       }
     ]
   },
