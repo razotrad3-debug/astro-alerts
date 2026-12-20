@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10137",
       "tg-10138",
       "tg-10139",
       "tg-10140",
@@ -200,10 +199,10 @@
       "2134253625291751672",
       "2134393751640625586",
       "2134396038173851929",
-      "2134483151028437453"
+      "2134483151028437453",
+      "2134500879978135889"
     ],
     "empreintes": [
-      "txt:6f73b4c4aba269fc",
       "img:HZZOr-jasAACrLR",
       "txt:a1f37f60b046eefb",
       "txt:08ee6f70e859ec11",
@@ -402,7 +401,8 @@
       "txt:047f36bdd5d31247",
       "img:HZ7jGG8acAA0Apd",
       "img:HZ7l3P7boAACz2q",
-      "txt:a06908800b6dc99e"
+      "txt:a06908800b6dc99e",
+      "img:HZ9FGpqaEAAUL5Z"
     ],
     "trades": [
       {
@@ -1378,6 +1378,26 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe prends mes profits sur mon TP2 avec un bon risk-reward.\n\nJe cloture la majorite de ma position tout en gardant un runner pour la suite du weekend.\n\nJe coupe mes ecrans pour le reste du weekend avec mes alertes en place.\n\n<a href=\"https://x.com/astronomer_zero/status/2134196102979272924\">X</a>  ·  <i>19/12/2026 a 08h56</i>",
         "vu": 1797667035.2820942
+      },
+      {
+        "tweet_id": "2134500879978135889",
+        "url": "https://x.com/astronomer_zero/status/2134500879978135889",
+        "image": "https://pbs.twimg.com/media/HZ9FGpqaEAAUL5Z?format=jpg&name=orig",
+        "date": "Sun Dec 20 04:07:21 +0000 2026",
+        "texte": "$Btc btc\n\nLong compound I secured ✅ Time for long II ⌛\n\nAlright, I presented the long of Saturday, which gave us a nice 700$ move on a weekend. Which is the equivalent of a 1400$ move during the week.\n\nNext, I posted how we likely see another squeeze and prepare for the stops to get taken out, 7m later, we had the squeeze and a good chunk of that liquidity is erased, causing this drop.\n\nBut imo, we haven't squeezed out all high timeframe shorts.\n\nAnd so next, I believe we are ready to position for another long, where the stops get taken out in the course of next week imo.\n\nSo scaling in this l",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je prends mes profits sur mon premier long du weekend après un beau mouvement, et je commence à accumuler pour le deuxième long.\n\nJe réduis mon levier à 1.15x pour gérer au mieux l'imprévisibilité du weekend et la consolidation en cours.\n\nJe m'attends à ce que le marché nettoie les derniers shorts avant de repartir.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b>\n\nJe prends mes profits sur mon premier long du weekend après un beau mouvement, et je commence à accumuler pour le deuxième long.\n\nJe réduis mon levier à 1.15x pour gérer au mieux l'imprévisibilité du weekend et la consolidation en cours.\n\nJe m'attends à ce que le marché nettoie les derniers shorts avant de repartir.\n\n<a href=\"https://x.com/astronomer_zero/status/2134500879978135889\">X</a>  ·  <i>20/12/2026 a 05h07</i>",
+        "vu": 1797740160.063075
       }
     ]
   },
