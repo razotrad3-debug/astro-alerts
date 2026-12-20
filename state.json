@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10139",
       "tg-10140",
       "tg-10141",
       "tg-10142",
@@ -200,10 +199,10 @@
       "2134396038173851929",
       "2134483151028437453",
       "2134500879978135889",
-      "2134594189149208659"
+      "2134594189149208659",
+      "2134740824797937821"
     ],
     "empreintes": [
-      "txt:a1f37f60b046eefb",
       "txt:08ee6f70e859ec11",
       "txt:34049bd872e6dba5",
       "txt:822d5c92356477d6",
@@ -402,7 +401,8 @@
       "img:HZ7l3P7boAACz2q",
       "txt:a06908800b6dc99e",
       "img:HZ9FGpqaEAAUL5Z",
-      "img:HZ-ZW6NaoAAjyTZ"
+      "img:HZ-ZW6NaoAAjyTZ",
+      "img:HaAeGWybUAAYWzb"
     ],
     "trades": [
       {
@@ -1398,6 +1398,26 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b>\n\nJe prends mes profits sur mon premier long du weekend après un beau mouvement, et je commence à accumuler pour le deuxième long.\n\nJe réduis mon levier à 1.15x pour gérer au mieux l'imprévisibilité du weekend et la consolidation en cours.\n\nJe m'attends à ce que le marché nettoie les derniers shorts avant de repartir.\n\n<a href=\"https://x.com/astronomer_zero/status/2134500879978135889\">X</a>  ·  <i>20/12/2026 a 05h07</i>",
         "vu": 1797740160.063075
+      },
+      {
+        "tweet_id": "2134740824797937821",
+        "url": "https://x.com/astronomer_zero/status/2134740824797937821",
+        "image": "https://pbs.twimg.com/media/HaAeGWybUAAYWzb?format=jpg&name=orig",
+        "date": "Sun Dec 20 20:00:48 +0000 2026",
+        "texte": "$btc btc longs II\n\nStop-hunting 1 done ✅ Missed original TP. But I took first TP here.\n\nAlright, stophunt took place I talked about yesterday.\n\nUnfortunately, the market has slightly front run my stop hunt level and price moved too fast to take advantage and pulled back heavily.\n\nJustifies why I de-risked after that delay we detected yesterday into volatility likely coiling up into thin liquidity.\n\nThat unless is clearly what we have seen now right into our level we wanted to see stop hunted. But it's front run.\n\nSometimes the reality of trading.\n\nDealing with some more unorthodox setups durin",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 46400.9,
+        "zone_entree": null,
+        "stop": 46074.5,
+        "stop_source": "chart",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "La chasse aux stops annoncée hier s'est produite, bien que le marché ait légèrement devancé mon niveau.\n\nJ'ai pris un premier TP pour sécuriser le trade et éliminer le risque en plaçant le stop sous le range.\n\nJe reste positionné pour viser de nouveaux plus hauts malgré un week-end peu orthodoxe et volatil.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>46 400.9</b> <i>(chart)</i>\nStop : <b>46 074.5</b> <i>(chart)</i>\n\nLa chasse aux stops annoncée hier s'est produite, bien que le marché ait légèrement devancé mon niveau.\n\nJ'ai pris un premier TP pour sécuriser le trade et éliminer le risque en plaçant le stop sous le range.\n\nJe reste positionné pour viser de nouveaux plus hauts malgré un week-end peu orthodoxe et volatil.\n\n<a href=\"https://x.com/astronomer_zero/status/2134740824797937821\">X</a>  ·  <i>20/12/2026 a 21h00</i>",
+        "vu": 1797796884.0144112
       }
     ]
   },
