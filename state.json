@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2132618566424006691",
       "2132626082285408573",
       "2129775409269284946",
       "2132643335521325350",
@@ -200,10 +199,10 @@
       "tg-10220",
       "tg-10221",
       "tg-10223",
-      "2134874339921342767"
+      "2134874339921342767",
+      "2134917932560134491"
     ],
     "empreintes": [
-      "txt:05d10f2aca75eaa6",
       "txt:e38866a72cc70acb",
       "txt:28d433f974e854b0",
       "txt:3e9619a9c0d60849",
@@ -402,7 +401,8 @@
       "img:HaCV3QkaYAAyQGH",
       "txt:731d04eac2ea097d",
       "txt:cbe3c8e44905e0c1",
-      "img:HaCYzQdaEAAKI3_"
+      "img:HaCYzQdaEAAKI3_",
+      "img:HaC_uBbaQAEHffN"
     ],
     "trades": [
       {
@@ -1481,6 +1481,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> — <i>a venir</i>\nEntry : <b>45 509</b> <i>(chart)</i>\nStop : <b>~45 100</b> <i>(est. 0,9 %)</i>\nTP : 46 034.6 · 47 361.1 <i>(chart)</i>\n\nJe termine mes trades intrajournaliers du weekend avec un bilan plutot positif malgre quelques TP front-run.\n\nJe me tourne maintenant vers le mouvement majeur a venir et je commence a construire ma position avec une taille normale, prevoit d'ajouter du volume dans la zone de liquidite plus bas et garde un ordre limite en attente.\n\nJe reste globalement expose a 90% sur les longs pour cette seconde moitie de decembre.\n\n<a href=\"https://x.com/astronomer_zero/status/2134874339921342767\">X</a>  ·  <i>21/12/2026 a 05h51</i>",
         "vu": 1797828720.3364108
+      },
+      {
+        "tweet_id": "2134917932560134491",
+        "url": "https://x.com/astronomer_zero/status/2134917932560134491",
+        "image": "https://pbs.twimg.com/media/HaC_uBbaQAEHffN?format=jpg&name=orig",
+        "date": "Mon Dec 21 07:44:34 +0000 2026",
+        "texte": "$btc btc longs \n\nTrade up again, but I am not TP'ing here. This trade is to plan for the bigger move. + some more journaling thoughts.\n\n📫TLDR:\n\nTrade is up again now approaching local liquidity but I am not TP'ing this time with my thoughts journaled below.\n\n📜Post\n\nQuick notes here, where I just want to go a bit deeper here and highlight how I am not TP'ing into local liquidity here despite the level working again.\n\nI could here, and if you follow the outlines and my system, you could have.\n\nBut, I remember how this is aimed to go for a bigger move again compared to the weekend intraday trades",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Mon long est a nouveau dans le vert et approche de la liquidite locale, mais je refuse de prendre mes TP ici. Contrairement aux trades intraday du week-end, je me positionne pour attraper un mouvement bien plus large.\n\nJe choisis de garder une approche patiente et de conserver toute ma position. Volontairement, je ne TP pas sur ce niveau pour maximiser le gain sur la grande vague a venir.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nMon long est a nouveau dans le vert et approche de la liquidite locale, mais je refuse de prendre mes TP ici. Contrairement aux trades intraday du week-end, je me positionne pour attraper un mouvement bien plus large.\n\nJe choisis de garder une approche patiente et de conserver toute ma position. Volontairement, je ne TP pas sur ce niveau pour maximiser le gain sur la grande vague a venir.\n\n<a href=\"https://x.com/astronomer_zero/status/2134917932560134491\">X</a>  ·  <i>21/12/2026 a 08h44</i>",
+        "vu": 1797839270.5335777
       }
     ]
   },
