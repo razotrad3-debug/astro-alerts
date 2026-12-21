@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2132419865319264710",
       "2132438279513678172",
       "2132438619461956060",
       "2132602607537631318",
@@ -200,10 +199,10 @@
       "tg-10218",
       "2134773053418823685",
       "2134781065734873417",
-      "2134793145418412192"
+      "2134793145418412192",
+      "2134873599949594943"
     ],
     "empreintes": [
-      "txt:9847439106dd1851",
       "img:HWnVU1caUAA2u22",
       "img:HZazhiRboAAWZHe",
       "txt:0427fbdb1a459839",
@@ -402,7 +401,8 @@
       "txt:91a15ac15946ea46",
       "img:HaA7WJGagAAbRWl",
       "img:HaBCYWaboAAsWs-",
-      "img:HaBOFxPaUAAOB3P"
+      "img:HaBOFxPaUAAOB3P",
+      "img:HaCV3QkaYAAyQGH"
     ],
     "trades": [
       {
@@ -1438,6 +1438,26 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b>\n\nJe prends un nouveau long ici sur ce niveau et cette POI, en faisant pivoter la liquidité de mes TP précédents pour construire ma position. Je nomme ce trade Long II.2.\n\nJe construis cette position en vue d'un mouvement plus important qui se prépare pour la semaine prochaine, malgré le sentiment contre-intuitif.\n\nJe joue la transparence totale sur mon bilan, sans chercher à embellir mes trades.\n\n<a href=\"https://x.com/astronomer_zero/status/2134781065734873417\">X</a>  ·  <i>20/12/2026 a 23h40</i>",
         "vu": 1797806769.4697134
+      },
+      {
+        "tweet_id": "2134873599949594943",
+        "url": "https://x.com/astronomer_zero/status/2134873599949594943",
+        "image": "https://pbs.twimg.com/media/HaCV3QkaYAAyQGH?format=jpg&name=orig",
+        "date": "Mon Dec 21 04:48:24 +0000 2026",
+        "texte": "$btc btc longs \n\nWeekend intraday late long plays done. ✅ Now, again, time for the bigger move coming ⌛\n\n📫TLDR:\n\nWeekend: performed some precision late-long moves with 1 W secured, and 2 tiny BE scrapes of which one should have been a W but frontrun.\n\nWeek: after smaller moves done now, time to plan for the bigger move. Slowly building into it.\n\nAnd overall plan: still 90% longs.\n\n📜Post:\n\nAlright, all intraday late long levels I wanted to play are done now for this weekend.\n\nDecent weekend, a lot of smaller moves but with decent volatility.\n\nReview I would give an 8/10. Would give it 9/10 if w",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": null,
+        "zone_entree": "45400 - 45750",
+        "stop": 45000,
+        "stop_source": "estime",
+        "take_profits": [],
+        "cloture_pct": 100,
+        "resume": "Je cloture mes moves de ce week-end, plutot satisfaisants malgre quelques petits ratés sur les entrées.\n\nJe commence a me positionner avec une taille normale en vue du prochain gros mouvement, en attendant de rajouter du volume plus bas sur mes zones clefs.\n\nJe reste globalement positionné acheteur pour cette fin de mois.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>45400 - 45750</b>\nStop : <b>~45 000</b> <i>(est. 0,9 %)</i>\n\nJe cloture mes moves de ce week-end, plutot satisfaisants malgre quelques petits ratés sur les entrées.\n\nJe commence a me positionner avec une taille normale en vue du prochain gros mouvement, en attendant de rajouter du volume plus bas sur mes zones clefs.\n\nJe reste globalement positionné acheteur pour cette fin de mois.\n\n<a href=\"https://x.com/astronomer_zero/status/2134873599949594943\">X</a>  ·  <i>21/12/2026 a 05h48</i>",
+        "vu": 1797828522.6581337
       }
     ]
   },
