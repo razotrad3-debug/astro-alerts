@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2132626082285408573",
       "2129775409269284946",
       "2132643335521325350",
       "2132661128979431704",
@@ -200,10 +199,10 @@
       "tg-10221",
       "tg-10223",
       "2134874339921342767",
-      "2134917932560134491"
+      "2134917932560134491",
+      "2134960089387991051"
     ],
     "empreintes": [
-      "txt:e38866a72cc70acb",
       "txt:28d433f974e854b0",
       "txt:3e9619a9c0d60849",
       "txt:37cc1de9e32c12a5",
@@ -402,7 +401,8 @@
       "txt:731d04eac2ea097d",
       "txt:cbe3c8e44905e0c1",
       "img:HaCYzQdaEAAKI3_",
-      "img:HaC_uBbaQAEHffN"
+      "img:HaC_uBbaQAEHffN",
+      "img:HaDl39CbYAEgF2e"
     ],
     "trades": [
       {
@@ -1501,6 +1501,26 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nMon long est a nouveau dans le vert et approche de la liquidite locale, mais je refuse de prendre mes TP ici. Contrairement aux trades intraday du week-end, je me positionne pour attraper un mouvement bien plus large.\n\nJe choisis de garder une approche patiente et de conserver toute ma position. Volontairement, je ne TP pas sur ce niveau pour maximiser le gain sur la grande vague a venir.\n\n<a href=\"https://x.com/astronomer_zero/status/2134917932560134491\">X</a>  ·  <i>21/12/2026 a 08h44</i>",
         "vu": 1797839270.5335777
+      },
+      {
+        "tweet_id": "2134960089387991051",
+        "url": "https://x.com/astronomer_zero/status/2134960089387991051",
+        "image": "https://pbs.twimg.com/media/HaDl39CbYAEgF2e?format=jpg&name=orig",
+        "date": "Mon Dec 21 10:32:05 +0000 2026",
+        "texte": "$btc btc longs\n\nNotice local liquidity rejection again (at 46k) for the precision in-and-out play.\n\nWhich is good to see work out. But again not what I am doing here with this compound. I am holding it to bring the bigger swing home which is I am planning here.\n\nStill not added in the other 2 opportunistic limits pending.\n\nThey are only for if the longs TP2 and TP1 levels (where I took profits on the long) are comparable to how the first compound is on done below TP3 (sell high buy low principle).",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je garde mes longs ouverts pour aller chercher le grand swing prevu plus bas. Le rejet de la liquidite locale a 46k fonctionne bien, mais ce n'est pas le cœur de ma strategie actuelle avec ce compound.\n\nJe n'ai pas encore ajoute mes deux limites opportunistes en attente. Elles ne serviront que si les niveaux de TP1 et TP2 reagissent correctement par rapport au premier compound.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe garde mes longs ouverts pour aller chercher le grand swing prevu plus bas. Le rejet de la liquidite locale a 46k fonctionne bien, mais ce n'est pas le cœur de ma strategie actuelle avec ce compound.\n\nJe n'ai pas encore ajoute mes deux limites opportunistes en attente. Elles ne serviront que si les niveaux de TP1 et TP2 reagissent correctement par rapport au premier compound.\n\n<a href=\"https://x.com/astronomer_zero/status/2134960089387991051\">X</a>  ·  <i>21/12/2026 a 11h32</i>",
+        "vu": 1797849164.0531833
       }
     ]
   },
