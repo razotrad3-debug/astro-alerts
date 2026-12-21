@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2132661231333089393",
       "2132673207538974722",
       "2132711070938841417",
       "2132740057786405192",
@@ -200,10 +199,10 @@
       "2134960089387991051",
       "2134965065904488854",
       "2134989762243232132",
-      "2135119514346180928"
+      "2135119514346180928",
+      "2135136286226911570"
     ],
     "empreintes": [
-      "txt:c33c27e8b5ca6798",
       "txt:b4fcd57131bfeb95",
       "txt:859c5bde6305c8d0",
       "img:HZdoNPrbIAAxqrO",
@@ -402,7 +401,8 @@
       "img:HaDl39CbYAEgF2e",
       "img:HaDrYtVbwAAK1mN",
       "img:HaEBDA9aYAAyjwm",
-      "img:HaF0t9zaQAAa1Io"
+      "img:HaF0t9zaQAAa1Io",
+      "img:HaGGul4a0AASjxI"
     ],
     "trades": [
       {
@@ -1521,6 +1521,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe garde mes longs ouverts pour aller chercher le grand swing prevu plus bas. Le rejet de la liquidite locale a 46k fonctionne bien, mais ce n'est pas le cœur de ma strategie actuelle avec ce compound.\n\nJe n'ai pas encore ajoute mes deux limites opportunistes en attente. Elles ne serviront que si les niveaux de TP1 et TP2 reagissent correctement par rapport au premier compound.\n\n<a href=\"https://x.com/astronomer_zero/status/2134960089387991051\">X</a>  ·  <i>21/12/2026 a 11h32</i>",
         "vu": 1797849164.0531833
+      },
+      {
+        "tweet_id": "2135136286226911570",
+        "url": "https://x.com/astronomer_zero/status/2135136286226911570",
+        "image": "https://pbs.twimg.com/media/HaGGul4a0AASjxI?format=jpg&name=orig",
+        "date": "Mon Dec 21 22:12:14 +0000 2026",
+        "texte": "$btc \n\nSo again note the reaction. If you want to use my entries as intraday, you can form a more aggressive TP plan with in-and-outs.\n\nBut I am staying in for the bigger move, compounding my longs from 42.7k, so an earlier TP doesn't make sense for me personally.\n\nSo intraday trades as I have shown during the weekend versus a bigger move now, are two completely different strategies, yet the technical entries still overlap, depending on your approach.",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 42700,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je garde mes longs ouverts depuis 42.7k pour viser un mouvement plus large, contrairement aux stratégies intraday plus courtes.\n\nLes entrées techniques se ressemblent, mais la gestion dépend de votre approche et de votre plan de TP.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 700</b>\n\nJe garde mes longs ouverts depuis 42.7k pour viser un mouvement plus large, contrairement aux stratégies intraday plus courtes.\n\nLes entrées techniques se ressemblent, mais la gestion dépend de votre approche et de votre plan de TP.\n\n<a href=\"https://x.com/astronomer_zero/status/2135136286226911570\">X</a>  ·  <i>21/12/2026 a 23h12</i>",
+        "vu": 1797891374.112242
       }
     ]
   },
