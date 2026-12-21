@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2132612506946556295",
       "2132618566424006691",
       "2132626082285408573",
       "2129775409269284946",
@@ -200,10 +199,10 @@
       "tg-10219",
       "tg-10220",
       "tg-10221",
-      "tg-10223"
+      "tg-10223",
+      "2134874339921342767"
     ],
     "empreintes": [
-      "txt:0427fbdb1a459839",
       "txt:05d10f2aca75eaa6",
       "txt:e38866a72cc70acb",
       "txt:28d433f974e854b0",
@@ -402,18 +401,10 @@
       "img:HaBOFxPaUAAOB3P",
       "img:HaCV3QkaYAAyQGH",
       "txt:731d04eac2ea097d",
-      "txt:cbe3c8e44905e0c1"
+      "txt:cbe3c8e44905e0c1",
+      "img:HaCYzQdaEAAKI3_"
     ],
     "trades": [
-      {
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": 81250.0,
-        "instant": 1792051076.0,
-        "message_id": 325,
-        "tweet_id": "2110641309031743579"
-      },
       {
         "ticker": "BTC",
         "sens": "long",
@@ -764,6 +755,15 @@
         "instant": 1797650499.0,
         "message_id": 711,
         "tweet_id": "2134126989808431260"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "intention",
+        "entree": 45509.0,
+        "instant": 1797828697.0,
+        "message_id": 733,
+        "tweet_id": "2134874339921342767"
       }
     ],
     "essais": {},
@@ -1458,12 +1458,35 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>45400 - 45750</b>\nStop : <b>~45 000</b> <i>(est. 0,9 %)</i>\n\nJe cloture mes moves de ce week-end, plutot satisfaisants malgre quelques petits ratés sur les entrées.\n\nJe commence a me positionner avec une taille normale en vue du prochain gros mouvement, en attendant de rajouter du volume plus bas sur mes zones clefs.\n\nJe reste globalement positionné acheteur pour cette fin de mois.\n\n<a href=\"https://x.com/astronomer_zero/status/2134873599949594943\">X</a>  ·  <i>21/12/2026 a 05h48</i>",
         "vu": 1797828522.6581337
+      },
+      {
+        "tweet_id": "2134874339921342767",
+        "url": "https://x.com/astronomer_zero/status/2134874339921342767",
+        "image": "https://pbs.twimg.com/media/HaCYzQdaEAAKI3_.jpg?name=orig",
+        "date": "2026-12-21T04:51:37+00:00",
+        "texte": "$btc btc longs \n\nWeekend intraday late long plays done. ✅ Now, again, time for the bigger move coming ⌛\n\n📫TLDR:\n\nWeekend: performed some precision late-long moves with 1 W secured, and 2 TP1 scrapes of which one should have been a W but ended up front run.\n\nWeek: after smaller moves done now, time to plan for the bigger move. Slowly building into it.\n\nAnd overall plan: still 90% longs.\n\n📜Post:\n\nAlright, all intraday late long levels I wanted to play are done now for this weekend.\n\nDecent weekend, a lot of smaller moves but with decent volatility.\n\nWeekend review I would give an 8/10. Would giv",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "intention",
+        "entree": 45509,
+        "zone_entree": "44897.5 - 45750.0",
+        "stop": 45100,
+        "stop_source": "estime",
+        "take_profits": [
+          46034.6,
+          47361.1
+        ],
+        "cloture_pct": null,
+        "resume": "Je termine mes trades intrajournaliers du weekend avec un bilan plutot positif malgre quelques TP front-run.\n\nJe me tourne maintenant vers le mouvement majeur a venir et je commence a construire ma position avec une taille normale, prevoit d'ajouter du volume dans la zone de liquidite plus bas et garde un ordre limite en attente.\n\nJe reste globalement expose a 90% sur les longs pour cette seconde moitie de decembre.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> — <i>a venir</i>\nEntry : <b>45 509</b> <i>(chart)</i>\nStop : <b>~45 100</b> <i>(est. 0,9 %)</i>\nTP : 46 034.6 · 47 361.1 <i>(chart)</i>\n\nJe termine mes trades intrajournaliers du weekend avec un bilan plutot positif malgre quelques TP front-run.\n\nJe me tourne maintenant vers le mouvement majeur a venir et je commence a construire ma position avec une taille normale, prevoit d'ajouter du volume dans la zone de liquidite plus bas et garde un ordre limite en attente.\n\nJe reste globalement expose a 90% sur les longs pour cette seconde moitie de decembre.\n\n<a href=\"https://x.com/astronomer_zero/status/2134874339921342767\">X</a>  ·  <i>21/12/2026 a 05h51</i>",
+        "vu": 1797828720.3364108
       }
     ]
   },
   "_horodatages": {
     "apify": 1797512804.0419562,
-    "x_429": 1797827804.435045
+    "x_429": 1797828714.0409255
   },
   "_compteurs": {
     "astronomer_zero@fxtwitter": 21991,
