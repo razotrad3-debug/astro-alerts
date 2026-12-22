@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10150",
       "tg-10152",
       "tg-10155",
       "tg-10156",
@@ -200,10 +199,10 @@
       "tg-10227",
       "tg-10228",
       "2135204001369268656",
-      "tg-10229"
+      "tg-10229",
+      "2135243766974005495"
     ],
     "empreintes": [
-      "txt:44a16433016a1e7f",
       "txt:2b24430c73bbe7bd",
       "txt:bb6bafdf40914ba6",
       "txt:2fd1d880bcc4b9a4",
@@ -402,7 +401,8 @@
       "txt:4c1a9e9a89174728",
       "txt:343de0fbea5b3a25",
       "img:HaHEuB3aUAAwady",
-      "txt:10485ba45adec435"
+      "txt:10485ba45adec435",
+      "img:HaHo2DXbUAA99TK"
     ],
     "trades": [
       {
@@ -1561,6 +1561,26 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe prends mes profits sur le TP1 de mon long, suite au mouvement haussier de 1000 points. J'ai egalement cloture mon premier compound a breakeven.\n\nJe prefere conserver mon compound inferieur, qui est plus important en taille, pour viser le mouvement de fond. Je continue de gerer mes positions en temps reel.\n\n<a href=\"https://x.com/astronomer_zero/status/2135204001369268656\">X</a>  ·  <i>22/12/2026 a 03h41</i>",
         "vu": 1797907369.1292713
+      },
+      {
+        "tweet_id": "2135243766974005495",
+        "url": "https://x.com/astronomer_zero/status/2135243766974005495",
+        "image": "https://pbs.twimg.com/media/HaHo2DXbUAA99TK?format=jpg&name=orig",
+        "date": "Tue Dec 22 05:19:19 +0000 2026",
+        "texte": "$btc big swing longs (number 3)\n\nApparently, my reasoning for every trade I take is sometimes too long.\n\nSo here is a short version.\n\nA group of mice are on the hunt for cheese.\n\nIf they look for lower, they will starve, if they look for 90% longs, they will feast. https://t.co/6Fd2hqlmtt",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je prends un gros swing long sur le BTC, le troisième de la série.\n\nJe garde mes explications simples cette fois : les acheteurs cherchent le fromage plus haut, viser majoritairement le côté acheteur va payer.\n\nLe graphique montre une structure qui repart vers le haut après ce test.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b>\n\nJe prends un gros swing long sur le BTC, le troisième de la série.\n\nJe garde mes explications simples cette fois : les acheteurs cherchent le fromage plus haut, viser majoritairement le côté acheteur va payer.\n\nLe graphique montre une structure qui repart vers le haut après ce test.\n\n<a href=\"https://x.com/astronomer_zero/status/2135243766974005495\">X</a>  ·  <i>22/12/2026 a 06h19</i>",
+        "vu": 1797917479.740517
       }
     ]
   },
