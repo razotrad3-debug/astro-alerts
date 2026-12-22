@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10161",
       "2132794388241875411",
       "2132798835290481064",
       "2132820157126865176",
@@ -200,10 +199,10 @@
       "2135465933481345110",
       "tg-10231",
       "tg-10233",
-      "2135475166880936190"
+      "2135475166880936190",
+      "tg-10234"
     ],
     "empreintes": [
-      "img:HZiFZfebgAEqrDI",
       "img:HZiPrLqbsAAYvup",
       "img:HZiUue0aYAEb1YL",
       "img:HZia0drawAAFGul",
@@ -402,7 +401,8 @@
       "img:HaKx6lVbgAAnOG5",
       "txt:ef9b229357438ecf",
       "txt:3a2a50b0bdab36ac",
-      "img:HaK5X-pbUAAVbEb"
+      "img:HaK5X-pbUAAVbEb",
+      "txt:092a27465b8178e4"
     ],
     "trades": [
       {
@@ -1604,7 +1604,7 @@
   },
   "_horodatages": {
     "apify": 1797512804.0419562,
-    "x_429": 1797971668.821244
+    "x_429": 1797972338.0292864
   },
   "_compteurs": {
     "astronomer_zero@fxtwitter": 21991,
