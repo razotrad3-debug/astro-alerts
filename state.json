@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2133108766396883453",
-      "2133123878444843105",
       "2133126481538900146",
       "2133136829729935471",
       "2133144110777479262",
@@ -200,10 +198,11 @@
       "2135487207251268093",
       "tg-10242",
       "tg-10243",
-      "tg-10244"
+      "tg-10244",
+      "tg-10246",
+      "2135503316511756663"
     ],
     "empreintes": [
-      "txt:def874ef8672ac4a",
       "txt:360e4bdff7dfeedf",
       "txt:2f64bd02b38fe8a4",
       "txt:0ff4bcbfc41bf4a1",
@@ -402,7 +401,8 @@
       "txt:bcbbaf4a3332ce00",
       "img:HaLGN-kbkAE8l2g",
       "txt:8406155d5b4b5124",
-      "txt:d399ed277d820f49"
+      "txt:d399ed277d820f49",
+      "img:HaLUcdJawAANwRz"
     ],
     "trades": [
       {
@@ -768,30 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2131224575686107298",
-        "url": "https://x.com/astronomer_zero/status/2131224575686107298",
-        "image": "https://pbs.twimg.com/media/HZOgavab0AAbOLd?format=jpg&name=orig",
-        "date": "Fri Dec 11 03:08:29 +0000 2026",
-        "texte": "$btc btc shorts\n\nAnd... third target reached!\n\nShorts now up 4300 points, 7 RR. Big move, big win. Closed 70% by now.\n\nAlright, on the 9th, we made a statement how, after aiming for some smaller moves, how we will get a bigger move next now that FOMC dropped.\n\nNeedless to say, https://t.co/9uBFJpGSya",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "en_cours",
-        "entree": 50757.6,
-        "zone_entree": null,
-        "stop": 51479.31,
-        "stop_source": "chart",
-        "take_profits": [
-          49107.43,
-          48325.78,
-          46034.64
-        ],
-        "cloture_pct": 70,
-        "resume": "Mes shorts atteignent leur troisième objectif et cumulent plus de 4300 points de gain pour un ratio risque/rendement de 7.\n\nJ'ai déjà pris mes profits sur 70% de la position, comme prévu après la baisse consécutive à l'évènement FOMC.\n\nJe laisse courir le reste de la position en attendant la suite des mouvements.",
-        "confiance": "moyenne",
-        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>50 757.6</b> <i>(chart)</i>\nStop : <b>51 479.31</b> <i>(chart)</i>\nTP : 49 107.43 · 48 325.78 · 46 034.64 <i>(chart)</i>\n\nMes shorts atteignent leur troisième objectif et cumulent plus de 4300 points de gain pour un ratio risque/rendement de 7.\n\nJ'ai déjà pris mes profits sur 70% de la position, comme prévu après la baisse consécutive à l'évènement FOMC.\n\nJe laisse courir le reste de la position en attendant la suite des mouvements.\n\n<a href=\"https://x.com/astronomer_zero/status/2131224575686107298\">X</a>  ·  <i>11/12/2026 a 04h08</i>",
-        "vu": 1796958529.6454256
-      },
       {
         "tweet_id": "2131348908689199584",
         "url": "https://x.com/astronomer_zero/status/2131348908689199584",
@@ -1599,6 +1575,26 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>44 600</b>\n\nMes longs pris sur les 44.6k progressent bien et le premier TP est atteint, rendant le trade sans risque. Je laisse courir pour viser les objectifs suivants en attendant les gros gains.\n\nLa structure reste solide pour l'instant.\n\n<a href=\"https://t.me/AstronomerZero/10244\">X</a>  ·  <i>22/12/2026 a 23h29</i>",
         "vu": 1797978608.2593603
+      },
+      {
+        "tweet_id": "2135503316511756663",
+        "url": "https://x.com/astronomer_zero/status/2135503316511756663",
+        "image": "https://pbs.twimg.com/media/HaLUcdJawAANwRz?format=jpg&name=orig",
+        "date": "Tue Dec 22 22:30:41 +0000 2026",
+        "texte": "$btc btc longs and compounds (big move 3)\n\n49.2k reached. ✅Up 4500 points (10.5% move caught). Big move, big W. 💰\n\nOnce upon a time, I said big swing 3 was coming.\n\nAnd once upon another time, I said 90% longs only.\n\nAnd once upon yet another time, I said 40k is coming but we will bounce hard off 44k region first.\n\nSay no more, say no more young sailor. We are bringing the ship home with two bigger size longs, announce and flagged as bigger size during the time I entered.\n\nStops taken out and also first untapped liquidity I talked about earlier evaporated.\n\nSafe to say with 9%, a big W is secu",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "cloture",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 90,
+        "resume": "Le gros mouvement que j'annonçais depuis un moment vient d'atteindre ses objectifs aux alentours des 49.2k, validant une belle hausse de plus de 4500 points.\n\nJe prends mes profits sur la majeure partie de mes longs composés et j'encaisse cette victoire après une longue planification et une forte conviction haussière.\n\nJe laisse courir une petite partie en runners pour voir jusqu'où le prix peut pousser, mais l'essentiel du trade est sécurisé.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\n\nLe gros mouvement que j'annonçais depuis un moment vient d'atteindre ses objectifs aux alentours des 49.2k, validant une belle hausse de plus de 4500 points.\n\nJe prends mes profits sur la majeure partie de mes longs composés et j'encaisse cette victoire après une longue planification et une forte conviction haussière.\n\nJe laisse courir une petite partie en runners pour voir jusqu'où le prix peut pousser, mais l'essentiel du trade est sécurisé.\n\n<a href=\"https://x.com/astronomer_zero/status/2135503316511756663\">X</a>  ·  <i>22/12/2026 a 23h30</i>",
+        "vu": 1797978684.702362
       }
     ]
   },
