@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10152",
       "tg-10155",
       "tg-10156",
       "tg-10158",
@@ -200,10 +199,10 @@
       "tg-10228",
       "2135204001369268656",
       "tg-10229",
-      "2135243766974005495"
+      "2135243766974005495",
+      "2135354799147393305"
     ],
     "empreintes": [
-      "txt:2b24430c73bbe7bd",
       "txt:bb6bafdf40914ba6",
       "txt:2fd1d880bcc4b9a4",
       "txt:16aeac9ba46901e0",
@@ -402,7 +401,8 @@
       "txt:343de0fbea5b3a25",
       "img:HaHEuB3aUAAwady",
       "txt:10485ba45adec435",
-      "img:HaHo2DXbUAA99TK"
+      "img:HaHo2DXbUAA99TK",
+      "img:HaJNIKMbcAACxNW"
     ],
     "trades": [
       {
@@ -1581,6 +1581,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b>\n\nJe prends un gros swing long sur le BTC, le troisième de la série.\n\nJe garde mes explications simples cette fois : les acheteurs cherchent le fromage plus haut, viser majoritairement le côté acheteur va payer.\n\nLe graphique montre une structure qui repart vers le haut après ce test.\n\n<a href=\"https://x.com/astronomer_zero/status/2135243766974005495\">X</a>  ·  <i>22/12/2026 a 06h19</i>",
         "vu": 1797917479.740517
+      },
+      {
+        "tweet_id": "2135354799147393305",
+        "url": "https://x.com/astronomer_zero/status/2135354799147393305",
+        "image": "https://pbs.twimg.com/media/HaJNIKMbcAACxNW?format=jpg&name=orig",
+        "date": "Tue Dec 22 12:40:31 +0000 2026",
+        "texte": "$btc long compounds\n\nAnother 9 hours in. Went ahead and locked in the win with a time based TP2. Higher is still coming, but might take more patience.\n\nAlright, slight unorthodox TP here on my end, TP'ing twice at the same level. Where we are seeing the market prepare for NYO.\n\nStill confident we reach upside. But given NYO nearing and it still being Tuesday/the weekly opening context still shaping its tail, I still want to act cautiously and respect both time and price.\n\nSo with this TP, I am performing a time based take profit 2 of the trade, where last TP was 9 hours ago by now.\n\nFully clos",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 70,
+        "resume": "Je prends mes profits sur une partie importante de mes longs avec un TP temporel basé sur l'approche de l'ouverture de New York, verrouillant ainsi un gain moyen de 1.8 RR.\n\nJe garde une forte conviction haussière pour la suite et je continue de tenir le reste de mes positions, notamment mes swings initiés plus bas sur les 42.7k.\n\nLa patience reste de mise face à une price action parfois décevante, mais la structure globale n'a pas changé et je vise toujours plus haut.",
+        "confiance": null,
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe prends mes profits sur une partie importante de mes longs avec un TP temporel basé sur l'approche de l'ouverture de New York, verrouillant ainsi un gain moyen de 1.8 RR.\n\nJe garde une forte conviction haussière pour la suite et je continue de tenir le reste de mes positions, notamment mes swings initiés plus bas sur les 42.7k.\n\nLa patience reste de mise face à une price action parfois décevante, mais la structure globale n'a pas changé et je vise toujours plus haut.\n\n<a href=\"https://x.com/astronomer_zero/status/2135354799147393305\">X</a>  ·  <i>22/12/2026 a 13h40</i>",
+        "vu": 1797943558.4240255
       }
     ]
   },
