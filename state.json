@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10165",
-      "tg-10166",
-      "2133031438358647261",
       "2133108766396883453",
       "2133123878444843105",
       "2133126481538900146",
@@ -200,11 +197,12 @@
       "tg-10238",
       "tg-10239",
       "tg-10240",
-      "2135487207251268093"
+      "2135487207251268093",
+      "tg-10242",
+      "tg-10243",
+      "tg-10244"
     ],
     "empreintes": [
-      "img:HZkDeFIbwAAhoas",
-      "img:HZkUYgtaIAAUTr9",
       "txt:def874ef8672ac4a",
       "txt:360e4bdff7dfeedf",
       "txt:2f64bd02b38fe8a4",
@@ -402,7 +400,9 @@
       "txt:d9811d9b2f7c8839",
       "txt:e9c1777e16b3a5b3",
       "txt:bcbbaf4a3332ce00",
-      "img:HaLGN-kbkAE8l2g"
+      "img:HaLGN-kbkAE8l2g",
+      "txt:8406155d5b4b5124",
+      "txt:d399ed277d820f49"
     ],
     "trades": [
       {
@@ -768,28 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2131220511728529720",
-        "url": "https://x.com/astronomer_zero/status/2131220511728529720",
-        "image": "https://pbs.twimg.com/media/HZOdIe6aQAA_csz?format=jpg&name=orig",
-        "date": "Fri Dec 11 02:52:20 +0000 2026",
-        "texte": "$btc btc longs and shorts\n\nExited longs break even (still holding 50% of my shorts towards 44k).\n\nWas hoping for a push from daily open but still not seeing much strength.\n\nSideways price action could still very much mean strength.\n\nBut my overall bias is still short and since this is a countertrend play, I'm going to just use the next bounce for a short if we get it.\n\nSo merely a management choice here to exit.\n\nStill holding the shorts of course (50%) as part of my short bias towards 44k at least.",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "en_cours",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [
-          44000
-        ],
-        "cloture_pct": 50,
-        "resume": "Je coupe mes longs a break-even suite au manque de force sur l'open journalier.\n\nJe garde la moitie de mes shorts en cours, avec un objectif vise vers les 44k.\n\nJe reste globalement baissier et je cherche un rebond pour recharger.",
-        "confiance": "haute",
-        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nTP : 44 000\n\nJe coupe mes longs a break-even suite au manque de force sur l'open journalier.\n\nJe garde la moitie de mes shorts en cours, avec un objectif vise vers les 44k.\n\nJe reste globalement baissier et je cherche un rebond pour recharger.\n\n<a href=\"https://x.com/astronomer_zero/status/2131220511728529720\">X</a>  ·  <i>11/12/2026 a 03h52</i>",
-        "vu": 1796957565.1787996
-      },
       {
         "tweet_id": "2131224575686107298",
         "url": "https://x.com/astronomer_zero/status/2131224575686107298",
@@ -1601,6 +1579,26 @@
         "confiance": "haute",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>86 400</b>\nTP : 85 600\n\nMon trade se déroule bien et le premier TP est déjà atteint.\n\nJe laisse courir la position en attendant que les objectifs suivants se déclenchent.\n\n<a href=\"https://t.me/AstronomerZero/10235\">X</a>  ·  <i>22/12/2026 a 21h45</i>",
         "vu": 1797972377.565173
+      },
+      {
+        "tweet_id": "tg-10244",
+        "url": "https://t.me/AstronomerZero/10244",
+        "image": "",
+        "date": "2026-12-22T22:29:32+00:00",
+        "texte": "Let's do this again:  44.6k longs ➡️TP1: you can thank me for the risk free ✅ ➡️TP2: PnL sharing is allowed ✅ ➡️TP3: Big win (loading): load celebrations⏳ ➡️TP4: loading ⏳",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 44600,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Mes longs pris sur les 44.6k progressent bien et le premier TP est atteint, rendant le trade sans risque. Je laisse courir pour viser les objectifs suivants en attendant les gros gains.\n\nLa structure reste solide pour l'instant.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>44 600</b>\n\nMes longs pris sur les 44.6k progressent bien et le premier TP est atteint, rendant le trade sans risque. Je laisse courir pour viser les objectifs suivants en attendant les gros gains.\n\nLa structure reste solide pour l'instant.\n\n<a href=\"https://t.me/AstronomerZero/10244\">X</a>  ·  <i>22/12/2026 a 23h29</i>",
+        "vu": 1797978608.2593603
       }
     ]
   },
