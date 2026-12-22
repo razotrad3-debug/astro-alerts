@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10156",
-      "tg-10158",
-      "tg-10160",
       "tg-10161",
       "2132794388241875411",
       "2132798835290481064",
@@ -200,12 +197,12 @@
       "tg-10229",
       "2135243766974005495",
       "2135354799147393305",
-      "2135465933481345110"
+      "2135465933481345110",
+      "tg-10231",
+      "tg-10233",
+      "2135475166880936190"
     ],
     "empreintes": [
-      "txt:2fd1d880bcc4b9a4",
-      "txt:16aeac9ba46901e0",
-      "txt:15c74c0517369070",
       "img:HZiFZfebgAEqrDI",
       "img:HZiPrLqbsAAYvup",
       "img:HZiUue0aYAEb1YL",
@@ -402,7 +399,10 @@
       "txt:10485ba45adec435",
       "img:HaHo2DXbUAA99TK",
       "img:HaJNIKMbcAACxNW",
-      "img:HaKx6lVbgAAnOG5"
+      "img:HaKx6lVbgAAnOG5",
+      "txt:ef9b229357438ecf",
+      "txt:3a2a50b0bdab36ac",
+      "img:HaK5X-pbUAAVbEb"
     ],
     "trades": [
       {
@@ -768,28 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2131138988618711287",
-        "url": "https://x.com/astronomer_zero/status/2131138988618711287",
-        "image": "https://pbs.twimg.com/media/HZNSZbSbwAA5vUL?format=jpg&name=orig",
-        "date": "Thu Dec 10 21:28:24 +0000 2026",
-        "texte": "$btc btc shorts \n\nTo address some comments, with this short, I aimed for a bigger move down as shown below, and so far, since the low, we have seen the biggest move down already.\n\nBut I still expect more.\n\nThat's why I have been TP'ing slower, am still hold 50% even after TP 2. https://t.co/LR2vU6ZR7W",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "en_cours",
-        "entree": 50757.6,
-        "zone_entree": null,
-        "stop": 51479.31,
-        "stop_source": "chart",
-        "take_profits": [
-          47232.52
-        ],
-        "cloture_pct": null,
-        "resume": "Je vise un mouvement baissier plus important sur ce trade et j'observe déjà la plus forte baisse depuis le plus bas récent.\n\nJe reste confiant pour la suite et je prends mes profits plus lentement.\n\nJe garde encore 50 % de ma position active après avoir pris mes TP.",
-        "confiance": "moyenne",
-        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>50 757.6</b> <i>(chart)</i>\nStop : <b>51 479.31</b> <i>(chart)</i>\nTP : 47 232.52 <i>(chart)</i>\n\nJe vise un mouvement baissier plus important sur ce trade et j'observe déjà la plus forte baisse depuis le plus bas récent.\n\nJe reste confiant pour la suite et je prends mes profits plus lentement.\n\nJe garde encore 50 % de ma position active après avoir pris mes TP.\n\n<a href=\"https://x.com/astronomer_zero/status/2131138988618711287\">X</a>  ·  <i>10/12/2026 a 22h28</i>",
-        "vu": 1796943768.9724214
-      },
       {
         "tweet_id": "2131187721377063266",
         "url": "https://x.com/astronomer_zero/status/2131187721377063266",
@@ -1601,6 +1579,26 @@
         "confiance": null,
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe prends mes profits sur une partie importante de mes longs avec un TP temporel basé sur l'approche de l'ouverture de New York, verrouillant ainsi un gain moyen de 1.8 RR.\n\nJe garde une forte conviction haussière pour la suite et je continue de tenir le reste de mes positions, notamment mes swings initiés plus bas sur les 42.7k.\n\nLa patience reste de mise face à une price action parfois décevante, mais la structure globale n'a pas changé et je vise toujours plus haut.\n\n<a href=\"https://x.com/astronomer_zero/status/2135354799147393305\">X</a>  ·  <i>22/12/2026 a 13h40</i>",
         "vu": 1797943558.4240255
+      },
+      {
+        "tweet_id": "2135475166880936190",
+        "url": "https://x.com/astronomer_zero/status/2135475166880936190",
+        "image": "https://pbs.twimg.com/media/HaK5X-pbUAAVbEb.jpg?name=orig",
+        "date": "2026-12-22T20:40:15+00:00",
+        "texte": "$btc long compounds (the hunt for cheese)\n\n28 minutes later, trade up 4.5 RR. ✅ Next TP locked in here.\n\nAlright, 28 minutes ago I told you higher is loader, since people were absolutely shorting the living mice out of it.\n\nImo the cheese is earnt higher imo.\n\nNot many expected this upside move, most posted some random triangle idea and how lower is coming.\n\nNot the way it was meant to be, the cheese was located higher instead...\n\nNow 3/4th on the way to the cheese.\n\nA great spot for a next TP. Taking off the next TP here.\n\nThis trade is now a proper W, because no trade up 4.5 RR should ever e",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Mes longs progressent bien et le trade affiche déjà un bel avantage avec un TP pris sur ce niveau.\n\nJe sécurise la suite car un trade à ce stade ne doit jamais se terminer en perte ou même à break-even.\n\nIl me reste environ un tiers de la position pour viser plus haut et aller chercher les derniers objectifs.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nMes longs progressent bien et le trade affiche déjà un bel avantage avec un TP pris sur ce niveau.\n\nJe sécurise la suite car un trade à ce stade ne doit jamais se terminer en perte ou même à break-even.\n\nIl me reste environ un tiers de la position pour viser plus haut et aller chercher les derniers objectifs.\n\n<a href=\"https://x.com/astronomer_zero/status/2135475166880936190\">X</a>  ·  <i>22/12/2026 a 21h40</i>",
+        "vu": 1797972123.706356
       }
     ]
   },
