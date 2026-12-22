@@ -1,10 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2132673207538974722",
-      "2132711070938841417",
-      "2132740057786405192",
-      "2132759475480326197",
       "tg-10149",
       "tg-10150",
       "tg-10152",
@@ -200,13 +196,13 @@
       "2134965065904488854",
       "2134989762243232132",
       "2135119514346180928",
-      "2135136286226911570"
+      "2135136286226911570",
+      "tg-10226",
+      "tg-10227",
+      "tg-10228",
+      "2135204001369268656"
     ],
     "empreintes": [
-      "txt:b4fcd57131bfeb95",
-      "txt:859c5bde6305c8d0",
-      "img:HZdoNPrbIAAxqrO",
-      "img:HZdo9ZwbQAAoXKA",
       "txt:a67759bc923f9908",
       "txt:44a16433016a1e7f",
       "txt:2b24430c73bbe7bd",
@@ -402,7 +398,11 @@
       "img:HaDrYtVbwAAK1mN",
       "img:HaEBDA9aYAAyjwm",
       "img:HaF0t9zaQAAa1Io",
-      "img:HaGGul4a0AASjxI"
+      "img:HaGGul4a0AASjxI",
+      "txt:b826d5f7993146ea",
+      "txt:4c1a9e9a89174728",
+      "txt:343de0fbea5b3a25",
+      "img:HaHEuB3aUAAwady"
     ],
     "trades": [
       {
@@ -1541,6 +1541,26 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 700</b>\n\nJe garde mes longs ouverts depuis 42.7k pour viser un mouvement plus large, contrairement aux stratégies intraday plus courtes.\n\nLes entrées techniques se ressemblent, mais la gestion dépend de votre approche et de votre plan de TP.\n\n<a href=\"https://x.com/astronomer_zero/status/2135136286226911570\">X</a>  ·  <i>21/12/2026 a 23h12</i>",
         "vu": 1797891374.112242
+      },
+      {
+        "tweet_id": "2135204001369268656",
+        "url": "https://x.com/astronomer_zero/status/2135204001369268656",
+        "image": "https://pbs.twimg.com/media/HaHEuB3aUAAwady.jpg?name=orig",
+        "date": "2026-12-22T02:41:35+00:00",
+        "texte": "?a=uUVBBhpS6T_rh6XNdPg&s=19\n\n$btc long compounds\n\nAnd, the push 😉 Up 1000 points. TP1 here.✅️\n\nAlright! Beautiful push here. And so the 44.6k long compounds, positioned for the bigger move are indeed doing bigger move things.\n\nI said at 45k that if you want to play intraday, it's good to TP. We then pulled back locally from liquidity, but then coiled up for another move higher.\n\nAs promised, I said I wouldn't TP 45k and instead hold for a bigger move since we are outside of the weekend.\n\nAnd so where a 500 point move didn't, this 1000 point move brings us elegantly into TP1 territory for  the ",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je prends mes profits sur le TP1 de mon long, suite au mouvement haussier de 1000 points. J'ai egalement cloture mon premier compound a breakeven.\n\nJe prefere conserver mon compound inferieur, qui est plus important en taille, pour viser le mouvement de fond. Je continue de gerer mes positions en temps reel.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe prends mes profits sur le TP1 de mon long, suite au mouvement haussier de 1000 points. J'ai egalement cloture mon premier compound a breakeven.\n\nJe prefere conserver mon compound inferieur, qui est plus important en taille, pour viser le mouvement de fond. Je continue de gerer mes positions en temps reel.\n\n<a href=\"https://x.com/astronomer_zero/status/2135204001369268656\">X</a>  ·  <i>22/12/2026 a 03h41</i>",
+        "vu": 1797907369.1292713
       }
     ]
   },
