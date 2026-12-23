@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1790757634133667981",
       "1856280432620515734",
       "1891084337778745686",
       "1891652214328082847",
@@ -200,10 +199,10 @@
       "2135675500077133999",
       "2135742562308624561",
       "2135744537482195272",
-      "2135861985241907242"
+      "2135861985241907242",
+      "2135870382859337853"
     ],
     "empreintes": [
-      "txt:0c4c830c154fb759",
       "img:HZpSGucakAELI7X",
       "txt:4f9cb715ac2c51e3",
       "txt:d0faed4a643fd9a0",
@@ -402,7 +401,8 @@
       "img:HaNwJADb0AARbp2",
       "img:HaOr4QXaAAAnczJ",
       "img:HaOv0jjbMAIleVe",
-      "img:HaQbJAMbAAAiT08"
+      "img:HaQbJAMbAAAiT08",
+      "img:HaQiyaObEAAb1oy"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2131681146895491348",
-        "url": "https://x.com/astronomer_zero/status/2131681146895491348",
-        "image": "https://pbs.twimg.com/media/HZU_49ybAAAiAPT?format=jpg&name=orig",
-        "date": "Sat Dec 12 09:22:44 +0000 2026",
-        "texte": "$btc btc longs \n\nUp ~1200 points. TP 2 for me here. 3 Trades, 3 W's\n\nAs we received that nice secondary push here into the H2 gap. Great liquidity absorption for a weekend into it.\n\nAs promised, I would TP slightly more aggressively on this long as it's a countertrend long.\n\nThis 1200 point move, validates exactly that. And believe it or not, 1200 points is still a 2% move, because $btc is now prices much cheaper, so scoring 1200 points is twice as much relative distance as it was at 125k.\n\nScore 2.5 of these 2% moves on average per week and you get that beloved 5% every week target I often ta",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": 20,
-        "resume": "Je prends mes profits sur ce long, car il s'agit d'une position contre-tendance. J'ai atteint mon deuxième objectif avec un mouvement de 1200 points.\n\nLa liquidité a été parfaitement absorbée dans le gap H2, ce qui valide mon scénario pour ce week-end. Je reste discipliné sur mes objectifs pour viser cette performance hebdomadaire régulière.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe prends mes profits sur ce long, car il s'agit d'une position contre-tendance. J'ai atteint mon deuxième objectif avec un mouvement de 1200 points.\n\nLa liquidité a été parfaitement absorbée dans le gap H2, ce qui valide mon scénario pour ce week-end. Je reste discipliné sur mes objectifs pour viser cette performance hebdomadaire régulière.\n\n<a href=\"https://x.com/astronomer_zero/status/2131681146895491348\">X</a>  ·  <i>12/12/2026 a 10h22</i>",
-        "vu": 1797067413.7106466
-      },
       {
         "tweet_id": "2131978287002079741",
         "url": "https://x.com/astronomer_zero/status/2131978287002079741",
@@ -1591,6 +1571,26 @@
         "confiance": "haute",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>cloture</i>\nEntry : <b>47 000</b>\n\nJe viens de couper mes shorts à l'équilibre sur les 47k après un premier mouvement baissier.\n\nJe constate beaucoup trop de shorts en retard qui s'entassent sur les bas avec une grosse taille, ce qui me rend inconfortable pour maintenir ma position malgré mes convictions baissières.\n\nJe préfère sortir maintenant, laisser purger cette liquidité et attendre qu'ils se fassent squeeze avant de chercher à me repositionner plus haut.\n\n<a href=\"https://x.com/astronomer_zero/status/2135861985241907242\">X</a>  ·  <i>23/12/2026 a 23h15</i>",
         "vu": 1798064169.9948268
+      },
+      {
+        "tweet_id": "2135870382859337853",
+        "url": "https://x.com/astronomer_zero/status/2135870382859337853",
+        "image": "https://pbs.twimg.com/media/HaQiyaObEAAb1oy?format=jpg&name=orig",
+        "date": "Wed Dec 23 22:49:16 +0000 2026",
+        "texte": "$btc shorts\n\nTook an id short entry here\n\nOkay so eth squeezed now so that's a good start.\n\nStill waiting on btc but it does release pressure.\n\nDon't think a big move is evident from here as it stands. But with clear invalidation of their liqs, I think using that as inval to see if they defend on btc after releasing on eth is a risk worth taking. Playing off the downsloping channel where they potentially defend it.\n\nSo going for smaller move short here initially as it stands, then re-evaluate what they do.\n\nSmaller move short so invalidation is holding above 47.6k ish area to not get caught in",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "ouverture",
+        "entree": null,
+        "zone_entree": "47076",
+        "stop": 47600,
+        "stop_source": "texte",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "J'entre en short ici sur le BTC alors que l'ETH subit un squeeze, ce qui libère de la pression sur le marché.\n\nJe vise un mouvement baissier de plus petite envergure en me basant sur le canal descendant.\n\nJe coupe rapidement si le prix dépasse la zone des 47.6k pour éviter de me faire piéger par les liquidations.",
+        "confiance": null,
+        "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>47076</b>\nStop : <b>47 600</b>\n\nJ'entre en short ici sur le BTC alors que l'ETH subit un squeeze, ce qui libère de la pression sur le marché.\n\nJe vise un mouvement baissier de plus petite envergure en me basant sur le canal descendant.\n\nJe coupe rapidement si le prix dépasse la zone des 47.6k pour éviter de me faire piéger par les liquidations.\n\n<a href=\"https://x.com/astronomer_zero/status/2135870382859337853\">X</a>  ·  <i>23/12/2026 a 23h49</i>",
+        "vu": 1798066908.0040271
       }
     ]
   },
