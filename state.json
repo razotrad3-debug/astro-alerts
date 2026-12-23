@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10180",
       "1790757634133667981",
       "1856280432620515734",
       "1891084337778745686",
@@ -200,10 +199,10 @@
       "2135586798097338562",
       "2135675500077133999",
       "2135742562308624561",
-      "2135744537482195272"
+      "2135744537482195272",
+      "2135861985241907242"
     ],
     "empreintes": [
-      "txt:5ba3453f4d790c94",
       "txt:0c4c830c154fb759",
       "img:HZpSGucakAELI7X",
       "txt:4f9cb715ac2c51e3",
@@ -402,7 +401,8 @@
       "img:HaMgiIebkAAYDVz",
       "img:HaNwJADb0AARbp2",
       "img:HaOr4QXaAAAnczJ",
-      "img:HaOv0jjbMAIleVe"
+      "img:HaOv0jjbMAIleVe",
+      "img:HaQbJAMbAAAiT08"
     ],
     "trades": [
       {
@@ -768,28 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2131562530963427701",
-        "url": "https://x.com/astronomer_zero/status/2131562530963427701",
-        "image": "https://pbs.twimg.com/media/HZTUkaPbYAIzWXG?format=jpg&name=orig",
-        "date": "2026-12-12T01:31:24.555000+00:00",
-        "texte": "$btc btc longs \n\nSome added confluences to the 46.5k longs\n\nLocal mild POI, local liquidity sweep, 0.5 overall retracement fib (first market maker reaction), and a few more.\n\nLikely to fall through later down the line, but the first expected countertrend reaction of this large move down.",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": null,
-        "zone_entree": "46400 - 46600",
-        "stop": 46000,
-        "stop_source": "estime",
-        "take_profits": [
-          47433.6
-        ],
-        "cloture_pct": null,
-        "resume": "Je renforce mes longs sur la zone des 46.5k en cumulant plusieurs confluences techniques : un POI local, un balayage de liquidité et le retracement de 0.5 fibonacci qui provoque une première réaction des teneurs de marché.\n\nJe m'attends à une correction plus profonde par la suite, mais c'est ici le rebond contre-tendance attendu sur cette large vague de baisse.\n\nJe gère mon risque avec un stop serré sous la zone.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>46400 - 46600</b>\nStop : <b>~46 000</b> <i>(est. 0,9 %)</i>\nTP : 47 433.6 <i>(chart)</i>\n\nJe renforce mes longs sur la zone des 46.5k en cumulant plusieurs confluences techniques : un POI local, un balayage de liquidité et le retracement de 0.5 fibonacci qui provoque une première réaction des teneurs de marché.\n\nJe m'attends à une correction plus profonde par la suite, mais c'est ici le rebond contre-tendance attendu sur cette large vague de baisse.\n\nJe gère mon risque avec un stop serré sous la zone.\n\n<a href=\"https://x.com/astronomer_zero/status/2131562530963427701\">X</a>  ·  <i>12/12/2026 a 02h31</i>",
-        "vu": 1797039157.7587004
-      },
       {
         "tweet_id": "2131681146895491348",
         "url": "https://x.com/astronomer_zero/status/2131681146895491348",
@@ -1593,6 +1571,26 @@
         "confiance": "moyenne",
         "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>47 361.1</b> <i>(chart)</i>\nStop : <b>~47 800</b> <i>(est. 0,9 %)</i>\n\nJe lance mon short pour ce big move 4. J'ai aussi placé quelques limites plus haut sur le retest pour renforcer si le marché nous y amène.\n\nJe garde une taille doublée par rapport au starter, mais avec un effet de levier faible pour tenir la volatilité.\n\nJe vais rester plutôt inactif mais je surveille de près.\n\n<a href=\"https://x.com/astronomer_zero/status/2135744537482195272\">X</a>  ·  <i>23/12/2026 a 15h29</i>",
         "vu": 1798036294.5110583
+      },
+      {
+        "tweet_id": "2135861985241907242",
+        "url": "https://x.com/astronomer_zero/status/2135861985241907242",
+        "image": "https://pbs.twimg.com/media/HaQbJAMbAAAiT08?format=jpg&name=orig",
+        "date": "Wed Dec 23 22:15:54 +0000 2026",
+        "texte": "$btc shorts to capture big move 4\n\nExited BE here at 47k\n\nSo we had a nice 1k drop yesterday off 47k.\n\nBut since, we had a lot of shorts entering into the lows with large size.\n\nCould still drop from here, but to me it makes me less comfortable to hold now despite still being confident in it going down.\n\nTheir liquidation is most likely right above 47.4 k so price could rally there which I don't want to be in even if my size is small\n\nSo the same way we dealt with late longs at 44k, we are now dealing with late shorts. Simply seeing OI spike and get punished on small green candles gives it awa",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "cloture",
+        "entree": 47000,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 100,
+        "resume": "Je viens de couper mes shorts à l'équilibre sur les 47k après un premier mouvement baissier.\n\nJe constate beaucoup trop de shorts en retard qui s'entassent sur les bas avec une grosse taille, ce qui me rend inconfortable pour maintenir ma position malgré mes convictions baissières.\n\nJe préfère sortir maintenant, laisser purger cette liquidité et attendre qu'ils se fassent squeeze avant de chercher à me repositionner plus haut.",
+        "confiance": "haute",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>cloture</i>\nEntry : <b>47 000</b>\n\nJe viens de couper mes shorts à l'équilibre sur les 47k après un premier mouvement baissier.\n\nJe constate beaucoup trop de shorts en retard qui s'entassent sur les bas avec une grosse taille, ce qui me rend inconfortable pour maintenir ma position malgré mes convictions baissières.\n\nJe préfère sortir maintenant, laisser purger cette liquidité et attendre qu'ils se fassent squeeze avant de chercher à me repositionner plus haut.\n\n<a href=\"https://x.com/astronomer_zero/status/2135861985241907242\">X</a>  ·  <i>23/12/2026 a 23h15</i>",
+        "vu": 1798064169.9948268
       }
     ]
   },
