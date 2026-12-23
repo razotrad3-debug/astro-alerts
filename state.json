@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10168",
       "tg-10170",
       "tg-10171",
       "tg-10172",
@@ -200,10 +199,10 @@
       "tg-10247",
       "tg-10248",
       "tg-10249",
-      "2135527349953442195"
+      "2135527349953442195",
+      "2135543599744090572"
     ],
     "empreintes": [
-      "txt:dc25c883fa413713",
       "txt:93670cd6815f74c8",
       "img:HZkyn6kbAAAGZLx",
       "img:HZk3o5mbYAABttt",
@@ -402,7 +401,8 @@
       "txt:7d4963fe140750e8",
       "txt:d903e1e76198dd58",
       "txt:dde6ee8e41abc755",
-      "img:HaLqrReacAApbk-"
+      "img:HaLqrReacAApbk-",
+      "img:HaL5VAVaAAA6r9g"
     ],
     "trades": [
       {
@@ -768,28 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2131348908689199584",
-        "url": "https://x.com/astronomer_zero/status/2131348908689199584",
-        "image": "https://pbs.twimg.com/media/HZQShkCb0AACX37.jpg?name=orig",
-        "date": "2026-12-11T11:23:06+00:00",
-        "texte": "?a=BoTRqqF9-R0jrJ2yYHk&s=19\n\n$btc btc shorts\n\nMy TP3 level is holding. Any bounce is to remain short and/or ad shorts.\n\nThis statement is adherent to my bulltrap paradigm, where a trap is set before the final move.\n\nThat trap could be small, but the bigger, the better since the more liquidity builds, the more liquidity will be downstairs for us to pinpoint the bottom of the move.\n\nShort any bounce, expect 44k and lower.\n\nThe ancient old gameplan by now, continued.",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "en_cours",
-        "entree": 50757.6,
-        "zone_entree": null,
-        "stop": 51479.31,
-        "stop_source": "chart",
-        "take_profits": [
-          46443.14
-        ],
-        "cloture_pct": null,
-        "resume": "Mon TP3 tient bon et je continue de tenir mes shorts en attendant la suite. Chaque rebond est l'occasion de shorter ou d'ajouter de la taille.\n\nCe mouvement s'inscrit dans mon paradigme de bulltrap, ou un piege est tendu avant le mouvement final. Plus de liquidites se construisent en haut, plus il y en aura en bas pour trouver le bottom.\n\nJe cherche a shorter sur chaque rebond avec un objectif a 44k et en dessous, conformement a mon plan de jeu etabli.",
-        "confiance": "moyenne",
-        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>50 757.6</b> <i>(chart)</i>\nStop : <b>51 479.31</b> <i>(chart)</i>\nTP : 46 443.14 <i>(chart)</i>\n\nMon TP3 tient bon et je continue de tenir mes shorts en attendant la suite. Chaque rebond est l'occasion de shorter ou d'ajouter de la taille.\n\nCe mouvement s'inscrit dans mon paradigme de bulltrap, ou un piege est tendu avant le mouvement final. Plus de liquidites se construisent en haut, plus il y en aura en bas pour trouver le bottom.\n\nJe cherche a shorter sur chaque rebond avec un objectif a 44k et en dessous, conformement a mon plan de jeu etabli.\n\n<a href=\"https://x.com/astronomer_zero/status/2131348908689199584\">X</a>  ·  <i>11/12/2026 a 12h23</i>",
-        "vu": 1796988226.7392478
-      },
       {
         "tweet_id": "2131515769913786523",
         "url": "https://x.com/astronomer_zero/status/2131515769913786523",
@@ -1595,6 +1573,28 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\n\nLe gros mouvement que j'annonçais depuis un moment vient d'atteindre ses objectifs aux alentours des 49.2k, validant une belle hausse de plus de 4500 points.\n\nJe prends mes profits sur la majeure partie de mes longs composés et j'encaisse cette victoire après une longue planification et une forte conviction haussière.\n\nJe laisse courir une petite partie en runners pour voir jusqu'où le prix peut pousser, mais l'essentiel du trade est sécurisé.\n\n<a href=\"https://x.com/astronomer_zero/status/2135503316511756663\">X</a>  ·  <i>22/12/2026 a 23h30</i>",
         "vu": 1797978684.702362
+      },
+      {
+        "tweet_id": "2135543599744090572",
+        "url": "https://x.com/astronomer_zero/status/2135543599744090572",
+        "image": "https://pbs.twimg.com/media/HaL5VAVaAAA6r9g?format=jpg&name=orig",
+        "date": "Wed Dec 23 01:10:45 +0000 2026",
+        "texte": "$btc \n\nHow I TP'd the 49k top\n\nAlright some quick real-time education here on my liquidity levels and why I TP'd 48.8k (49.2k precision level) as we hit it 2 hrs ago (post below).\n\nI flagged the 48.8k level a while ago and how there is a large amount of liquidity untapped there and since, it hasn't left my chart as you could see in every post recently.\n\nHow I knew a lot of liquidity is sat, I can't talk about right here right now, perhaps later.\n\nBut it's not important now since I gave you the level in advance.\n\nWhat I can tell you is how to easily confirm it as it plays out in real time so yo",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "cloture",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [
+          48800
+        ],
+        "cloture_pct": 100,
+        "resume": "J'explique comment j'ai pris mes profits sur le sommet à 48.8k - 49k en profitant des liquidations de shorts.\n\nJ'avais signalé ce niveau de liquidité à l'avance sur mes graphiques. La baisse brutale de l'Open Interest et le pic de liquidations m'ont confirmé le signal pour fermer mes longs.\n\nLes stops des shorts ont agi comme de l'achat forcé, ce qui m'a offert une liquidité idéale pour sortir proprement.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\nTP : 48 800\n\nJ'explique comment j'ai pris mes profits sur le sommet à 48.8k - 49k en profitant des liquidations de shorts.\n\nJ'avais signalé ce niveau de liquidité à l'avance sur mes graphiques. La baisse brutale de l'Open Interest et le pic de liquidations m'ont confirmé le signal pour fermer mes longs.\n\nLes stops des shorts ont agi comme de l'achat forcé, ce qui m'a offert une liquidité idéale pour sortir proprement.\n\n<a href=\"https://x.com/astronomer_zero/status/2135543599744090572\">X</a>  ·  <i>23/12/2026 a 02h10</i>",
+        "vu": 1797988560.4882874
       }
     ]
   },
