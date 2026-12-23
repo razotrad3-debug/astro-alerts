@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1856280432620515734",
       "1891084337778745686",
       "1891652214328082847",
       "tg-10181",
@@ -200,10 +199,10 @@
       "2135742562308624561",
       "2135744537482195272",
       "2135861985241907242",
-      "2135870382859337853"
+      "2135870382859337853",
+      "2135881630606864700"
     ],
     "empreintes": [
-      "img:HZpSGucakAELI7X",
       "txt:4f9cb715ac2c51e3",
       "txt:d0faed4a643fd9a0",
       "img:HZpsg-xbYAA_xOL",
@@ -402,18 +401,10 @@
       "img:HaOr4QXaAAAnczJ",
       "img:HaOv0jjbMAIleVe",
       "img:HaQbJAMbAAAiT08",
-      "img:HaQiyaObEAAb1oy"
+      "img:HaQiyaObEAAb1oy",
+      "img:HaQsNdjacAAz_9q"
     ],
     "trades": [
-      {
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": 81650.5,
-        "instant": 1792750575.0,
-        "message_id": 356,
-        "tweet_id": "2113575218459668563"
-      },
       {
         "ticker": "BTC",
         "sens": "short",
@@ -764,34 +755,19 @@
         "instant": 1798036152.0,
         "message_id": 768,
         "tweet_id": "2135744537482195272"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "ouverture",
+        "entree": 47250.0,
+        "instant": 1798068838.0,
+        "message_id": 771,
+        "tweet_id": "2135881630606864700"
       }
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2131978287002079741",
-        "url": "https://x.com/astronomer_zero/status/2131978287002079741",
-        "image": "https://pbs.twimg.com/media/HZZOr-jasAACrLR?format=jpg&name=orig",
-        "date": "Sun Dec 13 05:03:28 +0000 2026",
-        "texte": "$btc btc longs \n\nMeanwhile, update on my most recent trade - the long.\n\nSome alerts going off as TP3 approaches.\n\nWick liquidity is TP3 for me.\n\nTop liquidity is also coming, but whether it's now, or later is still to be decided and I want to see Monday's pa for that.\n\nRegardless, TP3 will make me a very happy man.\n\nLimits set.\n\nAfter TP 3, 25% will be left running.",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 46539.8,
-        "zone_entree": null,
-        "stop": 46225.0,
-        "stop_source": "chart",
-        "take_profits": [
-          47200.0,
-          47600.0,
-          48800.0
-        ],
-        "cloture_pct": null,
-        "resume": "Je fais le point sur mon trade en cours. Les alertes se declenchent a l'approche de mon dernier objectif.\n\nJe vise la liquidite des meches pour mon TP3. Je verrai lundi si le marche va chercher la liquidite superieure maintenant ou plus tard.\n\nJe laisse 25% de la position courir apres ce dernier TP.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>46 539.8</b> <i>(chart)</i>\nStop : <b>46 225</b> <i>(chart)</i>\nTP : 47 200 · 47 600 · 48 800 <i>(chart)</i>\n\nJe fais le point sur mon trade en cours. Les alertes se declenchent a l'approche de mon dernier objectif.\n\nJe vise la liquidite des meches pour mon TP3. Je verrai lundi si le marche va chercher la liquidite superieure maintenant ou plus tard.\n\nJe laisse 25% de la position courir apres ce dernier TP.\n\n<a href=\"https://x.com/astronomer_zero/status/2131978287002079741\">X</a>  ·  <i>13/12/2026 a 06h03</i>",
-        "vu": 1797138275.4470422
-      },
       {
         "tweet_id": "2132438279513678172",
         "url": "https://x.com/astronomer_zero/status/2132438279513678172",
@@ -1591,6 +1567,28 @@
         "confiance": null,
         "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>47076</b>\nStop : <b>47 600</b>\n\nJ'entre en short ici sur le BTC alors que l'ETH subit un squeeze, ce qui libère de la pression sur le marché.\n\nJe vise un mouvement baissier de plus petite envergure en me basant sur le canal descendant.\n\nJe coupe rapidement si le prix dépasse la zone des 47.6k pour éviter de me faire piéger par les liquidations.\n\n<a href=\"https://x.com/astronomer_zero/status/2135870382859337853\">X</a>  ·  <i>23/12/2026 a 23h49</i>",
         "vu": 1798066908.0040271
+      },
+      {
+        "tweet_id": "2135881630606864700",
+        "url": "https://x.com/astronomer_zero/status/2135881630606864700",
+        "image": "https://pbs.twimg.com/media/HaQsNdjacAAz_9q?format=jpg&name=orig",
+        "date": "Wed Dec 23 23:33:58 +0000 2026",
+        "texte": "$btc shorts \n\nBusy day for me today and yes id means intraday.\n\nHere is the setup. Don't like to share SL whenever it's so closeby, many times it gets run followed by the move.\n\nBut no promises I am able to post when I exit or TP today so here you go.\n\nMy live monitoring might differ so I'd say, perform small risk on your \"demo account\" if you're not experienced with these.\n\nSeparate from that, I'll still leave you with a gift of my main message that matters whether I am able to share the short or not:\n\nOnce xmas and nye are done, upon the yearly 2026-2027 transition: \"this is all coming back ",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "ouverture",
+        "entree": 47250,
+        "zone_entree": null,
+        "stop": 47700,
+        "stop_source": "estime",
+        "take_profits": [
+          46650
+        ],
+        "cloture_pct": null,
+        "resume": "Je partage mon setup short en intraday sur le BTC avec une entrée et un TP. Je préfère ne pas afficher mon stop car il est très proche et se fait souvent chasser avant le mouvement.\n\nJe suis très occupé aujourd'hui et je ne pourrai peut-être pas poster mes sorties ou mes TP en direct, alors gérez bien votre risque.\n\nUne fois les fêtes de fin d'année passées pour la transition 2026-2027, tout va s'effondrer à nouveau.",
+        "confiance": "moyenne",
+        "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>47 250</b> <i>(chart)</i>\nStop : <b>~47 700</b> <i>(est. 0,9 %)</i>\nTP : 46 650 <i>(chart)</i>\n\nJe partage mon setup short en intraday sur le BTC avec une entrée et un TP. Je préfère ne pas afficher mon stop car il est très proche et se fait souvent chasser avant le mouvement.\n\nJe suis très occupé aujourd'hui et je ne pourrai peut-être pas poster mes sorties ou mes TP en direct, alors gérez bien votre risque.\n\nUne fois les fêtes de fin d'année passées pour la transition 2026-2027, tout va s'effondrer à nouveau.\n\n<a href=\"https://x.com/astronomer_zero/status/2135881630606864700\">X</a>  ·  <i>24/12/2026 a 00h33</i>",
+        "vu": 1798069558.639255
       }
     ]
   },
