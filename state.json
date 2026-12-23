@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10178",
-      "tg-10179",
       "tg-10180",
       "1790757634133667981",
       "1856280432620515734",
@@ -200,11 +198,11 @@
       "tg-10255",
       "2135585524425617850",
       "2135586798097338562",
-      "2135675500077133999"
+      "2135675500077133999",
+      "2135742562308624561",
+      "2135744537482195272"
     ],
     "empreintes": [
-      "txt:f97c3378e44d9f1d",
-      "txt:d8f6c53dffb53fcc",
       "txt:5ba3453f4d790c94",
       "txt:0c4c830c154fb759",
       "img:HZpSGucakAELI7X",
@@ -402,27 +400,11 @@
       "txt:b931d2d66fe3a709",
       "img:HaMfOTkawAATLhn",
       "img:HaMgiIebkAAYDVz",
-      "img:HaNwJADb0AARbp2"
+      "img:HaNwJADb0AARbp2",
+      "img:HaOr4QXaAAAnczJ",
+      "img:HaOv0jjbMAIleVe"
     ],
     "trades": [
-      {
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": 80000.0,
-        "instant": 1792071242.0,
-        "message_id": 328,
-        "tweet_id": "2110725889109749922"
-      },
-      {
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": 80700.0,
-        "instant": 1792355713.0,
-        "message_id": 336,
-        "tweet_id": "2111919048619614571"
-      },
       {
         "ticker": "BTC",
         "sens": "long",
@@ -764,52 +746,28 @@
         "instant": 1797828697.0,
         "message_id": 733,
         "tweet_id": "2134874339921342767"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "ouverture",
+        "entree": 47000.0,
+        "instant": 1798035681.0,
+        "message_id": 767,
+        "tweet_id": "2135742562308624561"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "ouverture",
+        "entree": 47361.1,
+        "instant": 1798036152.0,
+        "message_id": 768,
+        "tweet_id": "2135744537482195272"
       }
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2131515769913786523",
-        "url": "https://x.com/astronomer_zero/status/2131515769913786523",
-        "image": "https://pbs.twimg.com/media/HZSnQdJbkAALcmA?format=jpg&name=orig",
-        "date": "Fri Dec 11 22:25:35 +0000 2026",
-        "texte": "$btc btc shorts\n\nReminder: TP3 level holding for a while first. And then, 44k.\n\nWorth a long for me here.\n\nAlright, with the weekly review out of the way, now back to trading.\n\nWhich, is just a quick reminder how I mentioned as core idea how my TP3 level likely holds for a while since it's important.\n\nI continue to expect that, before we do see a move below, towards my beloved 44k level where I look to close shorts and flip long.\n\nSo just a post to prepare you. How this level holding, isn't bullish. In fact, I'm just expressing my conviction, how any bounce from it, will be shorted on my end, ",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": 46542.37,
-        "zone_entree": null,
-        "stop": 46100,
-        "stop_source": "estime",
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Je prends un long contre la tendance pour capturer le rebond local sur mon niveau de TP3.\n\nCe n'est pas un trade haussière de fond, je m'attends toujours à voir les prix descendre vers les 44k par la suite.\n\nLa gestion sera agressive avec un suivi rapproché car on joue un rebond contre-tendance.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>46 542.37</b> <i>(chart)</i>\nStop : <b>~46 100</b> <i>(est. 0,9 %)</i>\n\nJe prends un long contre la tendance pour capturer le rebond local sur mon niveau de TP3.\n\nCe n'est pas un trade haussière de fond, je m'attends toujours à voir les prix descendre vers les 44k par la suite.\n\nLa gestion sera agressive avec un suivi rapproché car on joue un rebond contre-tendance.\n\n<a href=\"https://x.com/astronomer_zero/status/2131515769913786523\">X</a>  ·  <i>11/12/2026 a 23h25</i>",
-        "vu": 1797027947.0402808
-      },
-      {
-        "tweet_id": "2131542129684205928",
-        "url": "https://x.com/astronomer_zero/status/2131542129684205928",
-        "image": "https://pbs.twimg.com/media/HZTBbifbEAAnrXG?format=jpg&name=orig",
-        "date": "Sat Dec 12 00:10:20 +0000 2026",
-        "texte": "$btc btc longs \n\nThere's the first push. Up ~700 points now. TP 1 here\n\nPer plan of a countertrend long shared an hour ago. Always good to see that immediate reaction.\n\nAs promised, more aggressive TP style since this is a countertrend move.\n\nTP1 here, risk is now off the trade.\n\nTrades I hold now:\n\n➡️Longs from 46.5k, shared 1 hour ago, 60% remaining.\n➡️Shorts from 50.8k, shared 9th of Dec, 30% remaining.\n\nExpectations:\n\nStill expect higher locally here and the bounce to continue, and overall, still expecting 44k after this bounce, which is why I still hold shorts too, and why, I took the cou",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 46500.0,
-        "zone_entree": null,
-        "stop": 46034.64,
-        "stop_source": "chart",
-        "take_profits": [
-          47282.62
-        ],
-        "cloture_pct": 40,
-        "resume": "J'encaisse une partie de mes profits sur ce long countertrend suite au premier rebond d'environ 700 points.\n\nJe securise le trade en prenant le TP1, tout en maintenant une position short ouverte en parallele en attendant des prix plus bas par la suite.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>46 500</b>\nStop : <b>46 034.64</b> <i>(chart)</i>\nTP : 47 282.62 <i>(chart)</i>\n\nJ'encaisse une partie de mes profits sur ce long countertrend suite au premier rebond d'environ 700 points.\n\nJe securise le trade en prenant le TP1, tout en maintenant une position short ouverte en parallele en attendant des prix plus bas par la suite.\n\n<a href=\"https://x.com/astronomer_zero/status/2131542129684205928\">X</a>  ·  <i>12/12/2026 a 01h10</i>",
-        "vu": 1797034261.189349
-      },
       {
         "tweet_id": "2131562530963427701",
         "url": "https://x.com/astronomer_zero/status/2131562530963427701",
@@ -1595,6 +1553,46 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\nTP : 48 800\n\nJ'explique comment j'ai pris mes profits sur le sommet à 48.8k - 49k en profitant des liquidations de shorts.\n\nJ'avais signalé ce niveau de liquidité à l'avance sur mes graphiques. La baisse brutale de l'Open Interest et le pic de liquidations m'ont confirmé le signal pour fermer mes longs.\n\nLes stops des shorts ont agi comme de l'achat forcé, ce qui m'a offert une liquidité idéale pour sortir proprement.\n\n<a href=\"https://x.com/astronomer_zero/status/2135543599744090572\">X</a>  ·  <i>23/12/2026 a 02h10</i>",
         "vu": 1797988560.4882874
+      },
+      {
+        "tweet_id": "2135742562308624561",
+        "url": "https://x.com/astronomer_zero/status/2135742562308624561",
+        "image": "https://pbs.twimg.com/media/HaOr4QXaAAAnczJ?format=jpg&name=orig",
+        "date": "Wed Dec 23 14:21:21 +0000 2026",
+        "texte": "$btc btc shorts (big move 4 plan + execution)\n\nMy journey begins at 47k\n\nNYO is approaching. Time for action again.\n\nFlipping long gains into a short next (big move 4).\n\nTLDR:\n\nLong post below because this is me pivoting from long to short again which reflects a series of post coming. TLDR is: starter short is entered here at 47k. Leaving precision aside since this is aimed for a bigger move.\n\nReason for precision sacrifice is because there is a chance the market makes it hard to capture this short with a violent wick, followed by a low retest as an alternative scenario, so a less efficient ap",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "ouverture",
+        "entree": 47000,
+        "zone_entree": null,
+        "stop": 47400,
+        "stop_source": "estime",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je pivote de ma position long vers un short pour capturer un mouvement baissier majeur. Je sacrifie la précision de l'entrée pour privilégier la gestion de ce trade, car le marché pourrait être volatil.\n\nJ'utilise un levier faible pour garder une marge de manœuvre confortable. Mon objectif est de viser les 40k, tout en restant conscient que je suis toujours haussier sur le long terme.",
+        "confiance": "haute",
+        "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>47 000</b>\nStop : <b>~47 400</b> <i>(est. 0,9 %)</i>\n\nJe pivote de ma position long vers un short pour capturer un mouvement baissier majeur. Je sacrifie la précision de l'entrée pour privilégier la gestion de ce trade, car le marché pourrait être volatil.\n\nJ'utilise un levier faible pour garder une marge de manœuvre confortable. Mon objectif est de viser les 40k, tout en restant conscient que je suis toujours haussier sur le long terme.\n\n<a href=\"https://x.com/astronomer_zero/status/2135742562308624561\">X</a>  ·  <i>23/12/2026 a 15h21</i>",
+        "vu": 1798036283.5857987
+      },
+      {
+        "tweet_id": "2135744537482195272",
+        "url": "https://x.com/astronomer_zero/status/2135744537482195272",
+        "image": "https://pbs.twimg.com/media/HaOv0jjbMAIleVe?format=jpg&name=orig",
+        "date": "Wed Dec 23 14:29:12 +0000 2026",
+        "texte": "$btc shorts (big move 4)\n\nUpdate 1: some limits set as well.\n\nSo the short has begun. I have also added some limits at 48.2k in case we do get a proper retest.\n\nI have suspicions the market won't make it that easy. But best to be prepared. Size is 2x size from starter.\n\nWill be fairly inactive but still monitoring.\n\nLow leverage is key for this short imo.",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "ouverture",
+        "entree": 47361.1,
+        "zone_entree": null,
+        "stop": 47800,
+        "stop_source": "estime",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je lance mon short pour ce big move 4. J'ai aussi placé quelques limites plus haut sur le retest pour renforcer si le marché nous y amène.\n\nJe garde une taille doublée par rapport au starter, mais avec un effet de levier faible pour tenir la volatilité.\n\nJe vais rester plutôt inactif mais je surveille de près.",
+        "confiance": "moyenne",
+        "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>47 361.1</b> <i>(chart)</i>\nStop : <b>~47 800</b> <i>(est. 0,9 %)</i>\n\nJe lance mon short pour ce big move 4. J'ai aussi placé quelques limites plus haut sur le retest pour renforcer si le marché nous y amène.\n\nJe garde une taille doublée par rapport au starter, mais avec un effet de levier faible pour tenir la volatilité.\n\nJe vais rester plutôt inactif mais je surveille de près.\n\n<a href=\"https://x.com/astronomer_zero/status/2135744537482195272\">X</a>  ·  <i>23/12/2026 a 15h29</i>",
+        "vu": 1798036294.5110583
       }
     ]
   },
