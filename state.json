@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2133221532931694884",
-      "1935150100088766935",
-      "1943447683483816025",
       "1945600334812111107",
       "1947540261271420998",
       "1948397797633564896",
@@ -200,12 +197,12 @@
       "tg-10266",
       "tg-10267",
       "tg-10268",
-      "tg-10269"
+      "tg-10269",
+      "tg-10270",
+      "tg-10272",
+      "2136029280207532362"
     ],
     "empreintes": [
-      "img:Gj5vuugb0AAnlcR",
-      "img:GkBp0yeaAAI5xyb",
-      "txt:3fc1c018d7c97d06",
       "img:Glu0v0aa0AAvQ4m",
       "img:GnWWTCnaoAAfb-B",
       "img:Gn0-NhVbYAMJqQ2",
@@ -402,7 +399,10 @@
       "txt:150c398e0c12a185",
       "txt:5ed93e79000b1257",
       "txt:924e5a99cb668866",
-      "txt:ccd435f3d6986e53"
+      "txt:ccd435f3d6986e53",
+      "txt:f7287b946abda87e",
+      "txt:09774c0e294e8624",
+      "img:HaSyibnasAAAwwb"
     ],
     "trades": [
       {
@@ -1657,6 +1657,28 @@
         "statut": "analyse",
         "resume": "Je prefere garder ce setup discret et sous les radars le plus longtemps possible pour qu'il puisse se developper correctement.\n\nEviter le bruit des foules me donne la meilleure chance de voir le mouvement se derouler comme prevu.",
         "vu": 1798104494.3921394
+      },
+      {
+        "tweet_id": "tg-10272",
+        "url": "https://t.me/AstronomerZero/10272",
+        "image": "",
+        "date": "2026-12-24T09:28:05+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je vous partage une analyse en vous lançant le défi de deviner la suite.\n\nJe ferai de mon mieux pour ne pas trop en révéler, car la configuration n'est pas forcément évidente.",
+        "vu": 1798104546.8707697
+      },
+      {
+        "tweet_id": "2136029280207532362",
+        "url": "https://x.com/astronomer_zero/status/2136029280207532362",
+        "image": "https://pbs.twimg.com/media/HaSyibnasAAAwwb.jpg?name=orig",
+        "date": "2026-12-24T09:27:22+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prépare mon prochain gros trade, visant un mouvement de plus de 20% sur le BTC. Je patiente pour que les conditions de marché, notamment le sentiment et la liquidité institutionnelle, s'alignent parfaitement.\n\nJe continue de gérer mes positions précédentes qui sont en cours, mais mon attention se porte désormais sur cette opportunité majeure que je partagerai en direct le moment venu.",
+        "vu": 1798104558.848663
       }
     ]
   },
