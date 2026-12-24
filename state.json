@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2133378983635067328",
       "tg-10185",
       "tg-10187",
       "tg-10188",
@@ -200,10 +199,10 @@
       "1947540261271420998",
       "1948397797633564896",
       "1951417950113767840",
-      "1951715673694159247"
+      "1951715673694159247",
+      "2136201594903675377"
     ],
     "empreintes": [
-      "img:HZrPjviawAAOcVj",
       "img:GxbhNr3a4AEcjrX",
       "img:GxgDxGsaAAA75L7",
       "img:GxmIX_3bcAASFbn",
@@ -402,7 +401,8 @@
       "img:GwcNiqfbEAEew7H",
       "img:GwoZdUebAAA16aJ",
       "img:GxTSlZoaIAI3JEe",
-      "img:GxXhWifa4AAlOes"
+      "img:GxXhWifa4AAlOes",
+      "img:HaVOKxzbkAEyQ_w"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2132612506946556295",
-        "url": "https://x.com/astronomer_zero/status/2132612506946556295",
-        "image": "https://pbs.twimg.com/media/HZiPrLqbsAAYvup?format=jpg&name=orig",
-        "date": "Mon Dec 14 23:03:38 +0000 2026",
-        "texte": "$btc btc 50k -> 45k shorts \n\nTP3 held for a while, and then 45k. Fully closed my shorts (aside runners).\n\nAlright! Good times, we entered the 50k+ shorts, we then took some nice initial TP's.\n\nThen said TP3 would hold for a while, took a countertrend long off it. \n\nBut we said ultimately, 44k is coming. Well, here we are, tapping into the 44k's soon. Yes, it's not 44000 itself yet, but whenever you're up like this on a short into a false move, please TP, is what I tell myself.\n\nBig move caught, fully closed my shorts (aside runners).\n\nLeft some runners in case weakness continues here, but I am",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "cloture",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": 100,
-        "resume": "Je clôture l'essentiel de mes shorts pris au-dessus de 50k après avoir capturé ce beau mouvement baissier.\n\nJe garde seulement quelques runners pour profiter d'une éventuelle continuation, mais l'essentiel est pris.\n\nPlace à la célébration avant de chercher la prochaine opportunité.",
-        "confiance": "haute",
-        "alerte": "🔴 <b>BTC : SHORT</b> · <i>cloture</i>\n\nJe clôture l'essentiel de mes shorts pris au-dessus de 50k après avoir capturé ce beau mouvement baissier.\n\nJe garde seulement quelques runners pour profiter d'une éventuelle continuation, mais l'essentiel est pris.\n\nPlace à la célébration avant de chercher la prochaine opportunité.\n\n<a href=\"https://x.com/astronomer_zero/status/2132612506946556295\">X</a>  ·  <i>15/12/2026 a 00h03</i>",
-        "vu": 1797289488.8286662
-      },
       {
         "tweet_id": "2132618566424006691",
         "url": "https://x.com/astronomer_zero/status/2132618566424006691",
@@ -1589,6 +1569,26 @@
         "confiance": null,
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>cloture</i>\n\nJe viens de clôturer mon short intraday pour de petits profits. Le marché reste lent et je n'ai pas le temps de surveiller ces unités de temps inférieures.\n\nMon biais macro et mon plan principal restent en place pour la suite. Restez connectés pour le gros mouvement à venir.\n\n<a href=\"https://x.com/astronomer_zero/status/2135912296849530967\">X</a>  ·  <i>24/12/2026 a 02h35</i>",
         "vu": 1798076766.0657303
+      },
+      {
+        "tweet_id": "2136201594903675377",
+        "url": "https://x.com/astronomer_zero/status/2136201594903675377",
+        "image": "https://pbs.twimg.com/media/HaVOKxzbkAEyQ_w?format=jpg&name=orig",
+        "date": "Thu Dec 24 20:45:23 +0000 2026",
+        "texte": "$eth \n\nTook long.\n\nSo while we wait on $btc for the big 4, shifting interest to $eth to practise patience and leaving $btc untouched at least for one trade.\n\n$eth generally moves almost exactly the same as $btc but with typically more sustained trends, tighter ranges and where $btc has clean and flat ranges, eth tends to follow sloping channel.\n\nIt's what creates the mmd and to make it seem their correlation is lost locally all the time through manipulation, while it isn't.\n\nJust touched a POI with good reaction, also inside larger trade and with $btc still in possession of late shorts being s",
+        "ticker": "ETH",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": null,
+        "zone_entree": "1515 - 1530",
+        "stop": 1500,
+        "stop_source": "estime",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je prends un long sur ETH en laissant le BTC de côté pour l'instant.\n\nJe profite d'un rebond sur une zone clé pour jouer un mouvement intraday vers le void, avec un levier modéré de 1.8x.\n\nJe cherche à travailler ma patience sur cet actif qui offre souvent de belles tendances.",
+        "confiance": null,
+        "alerte": "🟢 <b>ETH : LONG</b>\nEntry : <b>1515 - 1530</b>\nStop : <b>~1 500</b> <i>(est. 0,9 %)</i>\n\nJe prends un long sur ETH en laissant le BTC de côté pour l'instant.\n\nJe profite d'un rebond sur une zone clé pour jouer un mouvement intraday vers le void, avec un levier modéré de 1.8x.\n\nJe cherche à travailler ma patience sur cet actif qui offre souvent de belles tendances.\n\n<a href=\"https://x.com/astronomer_zero/status/2136201594903675377\">X</a>  ·  <i>24/12/2026 a 21h45</i>",
+        "vu": 1798145159.4451587
       }
     ],
     "analyses": [
