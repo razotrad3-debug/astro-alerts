@@ -203,6 +203,13 @@ def fusionner(local: dict, distant: dict) -> dict:
             signaux.sort(key=lambda f: f.get("vu") or 0)
             ref["signaux"] = signaux[-_MAX_SIGNAUX:]
 
+        analyses = {str(f.get("tweet_id")): f
+                    for f in list(bloc.get("analyses", [])) + list(ref.get("analyses", []))
+                    if isinstance(f, dict)}
+        if analyses:
+            ref["analyses"] = sorted(analyses.values(),
+                                     key=lambda f: f.get("vu") or 0)[-_MAX_SIGNAUX:]
+
         sortie[cle_] = ref
 
     for champ in ("_horodatages", "_compteurs"):
@@ -340,6 +347,42 @@ def noter_signal(etat: dict, handle: str, tweet: dict, analyse: dict,
     bloc = etat.setdefault(handle, {})
     liste = [f for f in bloc.get("signaux", []) if f.get("tweet_id") != fiche["tweet_id"]]
     bloc["signaux"] = (liste + [fiche])[-_MAX_SIGNAUX:]
+    return fiche
+
+
+def noter_analyse(etat: dict, handle: str, tweet: dict, analyse: dict):
+    """Publie un post SANS trade, pour que WyckoffView l'affiche aussi.
+
+    Range a part des "signaux" : le bot de copy trading ne doit jamais
+    prendre une simple lecture du marche pour une entree ou une sortie.
+    Rend la fiche a pousser, ou None si elle est deja connue.
+    """
+    tid = str(tweet.get("id") or "")
+    if not tid:
+        return None
+    bloc = etat.setdefault(handle, {})
+    liste = bloc.get("analyses", [])
+    if any(f.get("tweet_id") == tid for f in liste):
+        return None
+    if not isinstance(analyse, dict):
+        analyse = {}
+    images = tweet.get("images") or []
+    sens = (analyse.get("sens") or "").lower()
+    resume = analyse.get("resume") or ""
+    if not resume:
+        resume = " ".join((tweet.get("texte") or tweet.get("text") or "").split())
+    fiche = {
+        "tweet_id": tid,
+        "url": tweet.get("url") or "",
+        "image": images[0] if images else "",
+        "date": tweet.get("date") or "",
+        "ticker": (analyse.get("ticker") or "").upper(),
+        "sens": sens if sens in ("short", "long") else "",
+        "statut": "analyse",
+        "resume": resume[:700],
+        "vu": time.time(),
+    }
+    bloc["analyses"] = (liste + [fiche])[-_MAX_SIGNAUX:]
     return fiche
 
 

@@ -184,6 +184,7 @@ def _traiter_tweet(tweet: dict, etat=None, marque="") -> bool:
               + str(analyse.get("statut"))
               + " / confiance " + str(analyse.get("confiance")))
 
+    fiche_signal = None
     if etat is not None:
         # Pour le bot de copy trading, alerte ou pas : une prise de profit
         # partielle ne declenche pas d'alerte, mais il doit la copier.
@@ -200,6 +201,16 @@ def _traiter_tweet(tweet: dict, etat=None, marque="") -> bool:
     if not interessant and not config.ALERTER_SANS_TRADE:
         print("   (statut " + statut + ", pas une entree -> pas d'alerte)")
         return False
+
+    # Un post sans trade part aussi vers l'application : elle recoit tout ce
+    # que Telegram recoit. Un ennui ici ne doit jamais bloquer l'alerte.
+    if etat is not None and not fiche_signal:
+        try:
+            fiche_analyse = memoire.noter_analyse(etat, marque, tweet, analyse)
+            if fiche_analyse:
+                _pousser_copy_trading(fiche_analyse)
+        except Exception as e:
+            print("   analyse non transmise a l'application : " + str(e)[:80])
 
     texte = message.construire(tweet, analyse)
     images = tweet.get("images") or []
