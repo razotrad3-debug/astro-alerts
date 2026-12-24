@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1913749381477728764",
       "1917160471230321012",
       "1933000437374071290",
       "1933136701565919601",
@@ -200,10 +199,10 @@
       "tg-10259",
       "tg-10260",
       "tg-10261",
-      "tg-10262"
+      "tg-10262",
+      "tg-10263"
     ],
     "empreintes": [
-      "txt:afc76586d9827120",
       "txt:ff038531d4c7e935",
       "txt:3d746ee602c4e0f1",
       "txt:c93121ab143708a3",
@@ -402,7 +401,8 @@
       "txt:b96ee779d0299512",
       "txt:7bda26323269a7a3",
       "txt:20bb3b3139bf01e0",
-      "txt:6ac94d46ad111889"
+      "txt:6ac94d46ad111889",
+      "txt:5f6da7a74331366b"
     ],
     "trades": [
       {
@@ -1635,6 +1635,17 @@
         "statut": "analyse",
         "resume": "Le mouvement attendu n'a pas eu lieu, je suis donc sorti de ma position au point mort.\n\nJe reste en retrait pour le moment, en attendant une meilleure opportunite.",
         "vu": 1798104323.1475558
+      },
+      {
+        "tweet_id": "tg-10263",
+        "url": "https://t.me/AstronomerZero/10263",
+        "image": "",
+        "date": "2026-12-24T09:25:35+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je souligne la performance d'un mouvement de plus de 20 % annonce a l'avance.\n\nJe partage souvent mes analyses avant que le marche ne bouge.",
+        "vu": 1798104360.1951702
       }
     ]
   },
