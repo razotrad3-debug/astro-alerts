@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1899317290681925730",
-      "1906605081711296939",
-      "1908757460212736280",
       "1910202783560843602",
       "2133212935858364768",
       "2133214846338691449",
@@ -200,12 +197,12 @@
       "2135881630606864700",
       "2135905635254595801",
       "2135912296849530967",
-      "2135978439245168986"
+      "2135978439245168986",
+      "tg-10257",
+      "tg-10258",
+      "tg-10259"
     ],
     "empreintes": [
-      "img:HZpy4S-bAAArJf2",
-      "img:HZqSiCibAAA5O7E",
-      "txt:0b22d3c0fd74ec71",
       "txt:03d6409e95f6fc70",
       "txt:065761bc9cc9c15b",
       "txt:2f03fe91fe062a6c",
@@ -402,7 +399,10 @@
       "img:HaQsNdjacAAz_9q",
       "txt:60c56cda60bd1a8a",
       "img:HaRIGKhbUAIE_LQ",
-      "img:HaSEZ0tbAAAeoe3"
+      "img:HaSEZ0tbAAAeoe3",
+      "txt:af4ce1f435c43f77",
+      "txt:6c8ebf6c656ceb74",
+      "txt:b96ee779d0299512"
     ],
     "trades": [
       {
@@ -1602,12 +1602,34 @@
         "statut": "analyse",
         "resume": "J'explique les raisons qui m'ont poussé à sortir de mes shorts à 47k suite au squeeze et à la hausse de l'Open Interest.\n\nJe reste prudent et je ne prends pas encore de grosse taille tant que le consensus vendeur n'est pas total.",
         "vu": 1798092084.9803286
+      },
+      {
+        "tweet_id": "tg-10257",
+        "url": "https://t.me/AstronomerZero/10257",
+        "image": "",
+        "date": "2026-12-24T09:22:14+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prends du recul apres une tentative sur le gros niveau et je prefere chercher des opportunites ailleurs.\n\nJe mets mes plans en pause le temps de voir venir une configuration plus claire.",
+        "vu": 1798104280.5921378
+      },
+      {
+        "tweet_id": "tg-10258",
+        "url": "https://t.me/AstronomerZero/10258",
+        "image": "",
+        "date": "2026-12-24T09:23:25+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je viens de perfectionner ma technique de liquidité en HTF et d'order flow.\n\nC'est un élément clé pour affiner mes futurs trades.",
+        "vu": 1798104287.9532213
       }
     ]
   },
   "_horodatages": {
     "apify": 1797512804.0419562,
-    "x_429": 1798103608.8536308
+    "x_429": 1798104276.5738888
   },
   "_compteurs": {
     "astronomer_zero@fxtwitter": 21991,
