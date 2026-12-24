@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1910202783560843602",
-      "2133212935858364768",
-      "2133214846338691449",
       "1913749381477728764",
       "1917160471230321012",
       "1933000437374071290",
@@ -200,12 +197,12 @@
       "2135978439245168986",
       "tg-10257",
       "tg-10258",
-      "tg-10259"
+      "tg-10259",
+      "tg-10260",
+      "tg-10261",
+      "tg-10262"
     ],
     "empreintes": [
-      "txt:03d6409e95f6fc70",
-      "txt:065761bc9cc9c15b",
-      "txt:2f03fe91fe062a6c",
       "txt:afc76586d9827120",
       "txt:ff038531d4c7e935",
       "txt:3d746ee602c4e0f1",
@@ -402,7 +399,10 @@
       "img:HaSEZ0tbAAAeoe3",
       "txt:af4ce1f435c43f77",
       "txt:6c8ebf6c656ceb74",
-      "txt:b96ee779d0299512"
+      "txt:b96ee779d0299512",
+      "txt:7bda26323269a7a3",
+      "txt:20bb3b3139bf01e0",
+      "txt:6ac94d46ad111889"
     ],
     "trades": [
       {
@@ -1624,6 +1624,17 @@
         "statut": "analyse",
         "resume": "Je viens de perfectionner ma technique de liquidité en HTF et d'order flow.\n\nC'est un élément clé pour affiner mes futurs trades.",
         "vu": 1798104287.9532213
+      },
+      {
+        "tweet_id": "tg-10261",
+        "url": "https://t.me/AstronomerZero/10261",
+        "image": "",
+        "date": "2026-12-24T09:24:32+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Le mouvement attendu n'a pas eu lieu, je suis donc sorti de ma position au point mort.\n\nJe reste en retrait pour le moment, en attendant une meilleure opportunite.",
+        "vu": 1798104323.1475558
       }
     ]
   },
