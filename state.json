@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1891652214328082847",
       "tg-10181",
       "1899317290681925730",
       "1906605081711296939",
@@ -200,10 +199,10 @@
       "2135861985241907242",
       "2135870382859337853",
       "2135881630606864700",
-      "2135905635254595801"
+      "2135905635254595801",
+      "2135912296849530967"
     ],
     "empreintes": [
-      "txt:d0faed4a643fd9a0",
       "img:HZpsg-xbYAA_xOL",
       "img:HZpy4S-bAAArJf2",
       "img:HZqSiCibAAA5O7E",
@@ -402,7 +401,8 @@
       "img:HaQbJAMbAAAiT08",
       "img:HaQiyaObEAAb1oy",
       "img:HaQsNdjacAAz_9q",
-      "txt:60c56cda60bd1a8a"
+      "txt:60c56cda60bd1a8a",
+      "img:HaRIGKhbUAIE_LQ"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2132438279513678172",
-        "url": "https://x.com/astronomer_zero/status/2132438279513678172",
-        "image": "",
-        "date": "Mon Dec 14 11:31:19 +0000 2026",
-        "texte": "Which way is the fake move?\n\nSo 2 posts ago I said: \"a fake move is coming\". Now I didn't say which way yet, and from my execution, it's also hard to tell. I am in a short from 50.8k and a long from 46.6k, both hit multiple targets already and are beyond W secured (but both still",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "en_cours",
-        "entree": 50800,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Je maintiens mon short depuis 50.8k et mon long depuis 46.6k.\n\nLes deux positions ont deja atteint plusieurs TP et sont largement sécurisées, alors qu'on cherche la direction du prochain mouvement.",
-        "confiance": "moyenne",
-        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>50 800</b>\n\nJe maintiens mon short depuis 50.8k et mon long depuis 46.6k.\n\nLes deux positions ont deja atteint plusieurs TP et sont largement sécurisées, alors qu'on cherche la direction du prochain mouvement.\n\n<a href=\"https://x.com/astronomer_zero/status/2132438279513678172\">X</a>  ·  <i>14/12/2026 a 12h31</i>",
-        "vu": 1797247893.0471575
-      },
       {
         "tweet_id": "2132612506946556295",
         "url": "https://x.com/astronomer_zero/status/2132612506946556295",
@@ -1589,6 +1569,26 @@
         "confiance": "moyenne",
         "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>47 250</b> <i>(chart)</i>\nStop : <b>~47 700</b> <i>(est. 0,9 %)</i>\nTP : 46 650 <i>(chart)</i>\n\nJe partage mon setup short en intraday sur le BTC avec une entrée et un TP. Je préfère ne pas afficher mon stop car il est très proche et se fait souvent chasser avant le mouvement.\n\nJe suis très occupé aujourd'hui et je ne pourrai peut-être pas poster mes sorties ou mes TP en direct, alors gérez bien votre risque.\n\nUne fois les fêtes de fin d'année passées pour la transition 2026-2027, tout va s'effondrer à nouveau.\n\n<a href=\"https://x.com/astronomer_zero/status/2135881630606864700\">X</a>  ·  <i>24/12/2026 a 00h33</i>",
         "vu": 1798069558.639255
+      },
+      {
+        "tweet_id": "2135912296849530967",
+        "url": "https://x.com/astronomer_zero/status/2135912296849530967",
+        "image": "https://pbs.twimg.com/media/HaRIGKhbUAIE_LQ?format=jpg&name=orig",
+        "date": "Thu Dec 24 01:35:49 +0000 2026",
+        "texte": "$btc \n\nGetting some initial reactions multiple times, but trade still slow. Closed this intraday in small profits.\n\nNo time to monitor lower timeframe trades further here, apologies.\n\nLtf aside, main message and high timeframe bias on the right remains of course.\n\nAnd stay tuned, for the big one.",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "cloture",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 100,
+        "resume": "Je viens de clôturer mon short intraday pour de petits profits. Le marché reste lent et je n'ai pas le temps de surveiller ces unités de temps inférieures.\n\nMon biais macro et mon plan principal restent en place pour la suite. Restez connectés pour le gros mouvement à venir.",
+        "confiance": null,
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>cloture</i>\n\nJe viens de clôturer mon short intraday pour de petits profits. Le marché reste lent et je n'ai pas le temps de surveiller ces unités de temps inférieures.\n\nMon biais macro et mon plan principal restent en place pour la suite. Restez connectés pour le gros mouvement à venir.\n\n<a href=\"https://x.com/astronomer_zero/status/2135912296849530967\">X</a>  ·  <i>24/12/2026 a 02h35</i>",
+        "vu": 1798076766.0657303
       }
     ]
   },
