@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10187",
-      "tg-10188",
       "tg-10189",
       "tg-10190",
       "tg-10191",
@@ -200,10 +198,11 @@
       "1951417950113767840",
       "1951715673694159247",
       "2136201594903675377",
-      "2136224075651690952"
+      "2136224075651690952",
+      "tg-10275",
+      "2136226298121118113"
     ],
     "empreintes": [
-      "img:GxgDxGsaAAA75L7",
       "img:GxmIX_3bcAASFbn",
       "img:GxrB7U8awAAa5vY",
       "img:GyOZdRJbwAAk8gY",
@@ -402,7 +401,8 @@
       "img:GxTSlZoaIAI3JEe",
       "img:GxXhWifa4AAlOes",
       "img:HaVOKxzbkAEyQ_w",
-      "img:HaVkT6ja8AA6JkT"
+      "img:HaVkT6ja8AA6JkT",
+      "img:HaVmZICaAAAIl8e"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2132618566424006691",
-        "url": "https://x.com/astronomer_zero/status/2132618566424006691",
-        "image": "https://pbs.twimg.com/media/HZiUue0aYAEb1YL?format=jpg&name=orig",
-        "date": "2026-12-14T23:27:43.029000+00:00",
-        "texte": "$btc \n\nWhat's next, teaser\n\nIt also appears my short closing TP limit orders have only been filled for 60%, sigh.\n\nI do still expect lower but of course, risk itself must be managed accordingly.\n\nThere are 80k people watching me every day, every night.",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "cloture",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": 60,
-        "resume": "Je prends mes profits sur mes shorts avec mes ordres limites, mais ils n'ont ete rempilis qu'a 60% pour l'instant.\n\nJe m'attends toujours a voir les prix plus bas, mais la gestion du risque reste la priorite.",
-        "confiance": "haute",
-        "alerte": "🔴 <b>BTC : SHORT</b> · <i>cloture</i>\n\nJe prends mes profits sur mes shorts avec mes ordres limites, mais ils n'ont ete rempilis qu'a 60% pour l'instant.\n\nJe m'attends toujours a voir les prix plus bas, mais la gestion du risque reste la priorite.\n\n<a href=\"https://x.com/astronomer_zero/status/2132618566424006691\">X</a>  ·  <i>15/12/2026 a 00h27</i>",
-        "vu": 1797290911.9708238
-      },
       {
         "tweet_id": "2132759475480326197",
         "url": "https://x.com/astronomer_zero/status/2132759475480326197",
@@ -1589,6 +1569,26 @@
         "confiance": null,
         "alerte": "🟢 <b>ETH : LONG</b>\nEntry : <b>1515 - 1530</b>\nStop : <b>~1 500</b> <i>(est. 0,9 %)</i>\n\nJe prends un long sur ETH en laissant le BTC de côté pour l'instant.\n\nJe profite d'un rebond sur une zone clé pour jouer un mouvement intraday vers le void, avec un levier modéré de 1.8x.\n\nJe cherche à travailler ma patience sur cet actif qui offre souvent de belles tendances.\n\n<a href=\"https://x.com/astronomer_zero/status/2136201594903675377\">X</a>  ·  <i>24/12/2026 a 21h45</i>",
         "vu": 1798145159.4451587
+      },
+      {
+        "tweet_id": "2136226298121118113",
+        "url": "https://x.com/astronomer_zero/status/2136226298121118113",
+        "image": "https://pbs.twimg.com/media/HaVmZICaAAAIl8e.jpg?name=orig",
+        "date": "2026-12-24T22:24:08+00:00",
+        "texte": "$eth longs \n\nTP hit ✅That was fast. Up 1.6%, with 1.8x account leverage.\n\n= up 2.8% on the account.\n\nEnjoy the Christmas present on this intraday.\n\nTP2 limits (20%) set at my next level, but W should be locked in here. Always reward yourself for a good trade entry.",
+        "ticker": "ETH",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Le premier TP est atteint rapidement sur mes longs, validant un gain intéressant avec un levier modéré de 1.8x.\n\nJe place mes limites de TP2 à mon prochain niveau tout en sécurisant la majorité de mes profits ici. Il faut toujours savoir se récompenser après une bonne entrée en trade.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>ETH : LONG</b> · <i>suivi</i>\n\nLe premier TP est atteint rapidement sur mes longs, validant un gain intéressant avec un levier modéré de 1.8x.\n\nJe place mes limites de TP2 à mon prochain niveau tout en sécurisant la majorité de mes profits ici. Il faut toujours savoir se récompenser après une bonne entrée en trade.\n\n<a href=\"https://x.com/astronomer_zero/status/2136226298121118113\">X</a>  ·  <i>24/12/2026 a 23h24</i>",
+        "vu": 1798151090.392044
       }
     ],
     "analyses": [
