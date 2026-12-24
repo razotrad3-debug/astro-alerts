@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10181",
       "1899317290681925730",
       "1906605081711296939",
       "1908757460212736280",
@@ -200,10 +199,10 @@
       "2135870382859337853",
       "2135881630606864700",
       "2135905635254595801",
-      "2135912296849530967"
+      "2135912296849530967",
+      "2135978439245168986"
     ],
     "empreintes": [
-      "img:HZpsg-xbYAA_xOL",
       "img:HZpy4S-bAAArJf2",
       "img:HZqSiCibAAA5O7E",
       "txt:0b22d3c0fd74ec71",
@@ -402,7 +401,8 @@
       "img:HaQiyaObEAAb1oy",
       "img:HaQsNdjacAAz_9q",
       "txt:60c56cda60bd1a8a",
-      "img:HaRIGKhbUAIE_LQ"
+      "img:HaRIGKhbUAIE_LQ",
+      "img:HaSEZ0tbAAAeoe3"
     ],
     "trades": [
       {
@@ -1589,6 +1589,19 @@
         "confiance": null,
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>cloture</i>\n\nJe viens de clôturer mon short intraday pour de petits profits. Le marché reste lent et je n'ai pas le temps de surveiller ces unités de temps inférieures.\n\nMon biais macro et mon plan principal restent en place pour la suite. Restez connectés pour le gros mouvement à venir.\n\n<a href=\"https://x.com/astronomer_zero/status/2135912296849530967\">X</a>  ·  <i>24/12/2026 a 02h35</i>",
         "vu": 1798076766.0657303
+      }
+    ],
+    "analyses": [
+      {
+        "tweet_id": "2135978439245168986",
+        "url": "https://x.com/astronomer_zero/status/2135978439245168986",
+        "image": "https://pbs.twimg.com/media/HaSEZ0tbAAAeoe3?format=jpg&name=orig",
+        "date": "Thu Dec 24 05:58:39 +0000 2026",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "J'explique les raisons qui m'ont poussé à sortir de mes shorts à 47k suite au squeeze et à la hausse de l'Open Interest.\n\nJe reste prudent et je ne prends pas encore de grosse taille tant que le consensus vendeur n'est pas total.",
+        "vu": 1798092084.9803286
       }
     ]
   },
