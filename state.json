@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1965359645369008452",
       "1966302080236450203",
       "1966614042497478899",
       "1967025520266408177",
@@ -200,10 +199,10 @@
       "tg-10283",
       "tg-10284",
       "tg-10285",
-      "2136322505023664190"
+      "2136322505023664190",
+      "2136331440384258210"
     ],
     "empreintes": [
-      "txt:492fddbfe1b98692",
       "img:GzIpJOQbQAAR8gf",
       "txt:58f78e6538924ae7",
       "img:GzKQgyWbIAAoSYj",
@@ -402,7 +401,8 @@
       "txt:e6773294cbaffbc4",
       "txt:d832337fff21a066",
       "txt:996894f8888c5991",
-      "txt:f925ceede91f45d1"
+      "txt:f925ceede91f45d1",
+      "img:HaXF-slbUAAxDWG"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2133136829729935471",
-        "url": "https://x.com/astronomer_zero/status/2133136829729935471",
-        "image": "https://pbs.twimg.com/media/HZpsg-xbYAA_xOL?format=jpg&name=orig",
-        "date": "Wed Dec 16 09:47:06 +0000 2026",
-        "texte": "$btc \n\nHalf of the late longs are rinsed ✅. I am back in with a long here (1.2x acc lev).\n\n➡️Context\n\nAlright, yesterday, we took a long at 44.3k and planned for a nice move up back into the overall post .12%+ bounce range.\n\nLong gave a nice push and lead us to TP1 and I also called for higher beyond that TP1.\n\nSince, we pushed higher and had some late longs pour into my TP1 POI of resistance, which is the reason the longs only reached TP1 and not any further.\n\nRecord-keeping wise, not calling this the fourth win in the streak btw after just 1 TP since I didn't take the actual TP2.\n\nWe are not",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": 44000,
-        "zone_entree": null,
-        "stop": 43600,
-        "stop_source": "estime",
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Je reprends un long sur la zone des 44k, qui reste un niveau clé pour moi. Je profite de la liquidation des 'late longs' pour me repositionner.\n\nC'est une entrée affinée basée sur mon plan initial. Je vise toujours les zones de liquidité identifiées plus haut, en gardant une gestion du risque stricte.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>44 000</b>\nStop : <b>~43 600</b> <i>(est. 0,9 %)</i>\n\nJe reprends un long sur la zone des 44k, qui reste un niveau clé pour moi. Je profite de la liquidation des 'late longs' pour me repositionner.\n\nC'est une entrée affinée basée sur mon plan initial. Je vise toujours les zones de liquidité identifiées plus haut, en gardant une gestion du risque stricte.\n\n<a href=\"https://x.com/astronomer_zero/status/2133136829729935471\">X</a>  ·  <i>16/12/2026 a 10h47</i>",
-        "vu": 1797414464.554551
-      },
       {
         "tweet_id": "2133212935858364768",
         "url": "https://x.com/astronomer_zero/status/2133212935858364768",
@@ -1587,6 +1567,29 @@
         "confiance": null,
         "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\nEntry : <b>42 700</b>\n\nJe prends mes profits sur mes gros longs pris plus bas à 42.7k et 44.6k, en ne gardant que quelques runners.\n\nLa stratégie de longue date a payé avec une exécution propre, entre patience et gestion des mouvements de marché.\n\nJe prépare désormais la suite avec un objectif de plus de 20% de hausse pour le prochain grand mouvement.\n\n<a href=\"https://x.com/astronomer_zero/status/2136314517151965456\">X</a>  ·  <i>25/12/2026 a 05h15</i>",
         "vu": 1798172170.5837514
+      },
+      {
+        "tweet_id": "2136331440384258210",
+        "url": "https://x.com/astronomer_zero/status/2136331440384258210",
+        "image": "https://pbs.twimg.com/media/HaXF-slbUAAxDWG?format=jpg&name=orig",
+        "date": "Fri Dec 25 05:21:21 +0000 2026",
+        "texte": "$eth ETH longs\n\nGave a second chance on TP2 here.\n\nAs per my last message, ride the uptrend, no major pivots expected.\n\nRunners left (20%). https://t.co/0szuSXjIq8",
+        "ticker": "ETH",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 1537.78,
+        "zone_entree": null,
+        "stop": 1524.28,
+        "stop_source": "chart",
+        "take_profits": [
+          1565.0,
+          1572.27
+        ],
+        "cloture_pct": 80,
+        "resume": "J'ai pris une deuxieme chance sur le TP2 pour mes longs.\n\nLa tendance globale reste haussiere et aucun pivot majeur n'est attendu pour l'instant.\n\nJe ne garde plus que 20% de la position en runners.",
+        "confiance": null,
+        "alerte": "🟢 <b>ETH : LONG</b> · <i>suivi</i>\nEntry : <b>1 537.78</b> <i>(chart)</i>\nStop : <b>1 524.28</b> <i>(chart)</i>\nTP : 1 565 · 1 572.27 <i>(chart)</i>\n\nJ'ai pris une deuxieme chance sur le TP2 pour mes longs.\n\nLa tendance globale reste haussiere et aucun pivot majeur n'est attendu pour l'instant.\n\nJe ne garde plus que 20% de la position en runners.\n\n<a href=\"https://x.com/astronomer_zero/status/2136331440384258210\">X</a>  ·  <i>25/12/2026 a 06h21</i>",
+        "vu": 1798176674.1154647
       }
     ],
     "analyses": [
