@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1985684822711550228",
       "1985828599258366279",
       "1987080148408279325",
       "1987656589478871342",
@@ -200,10 +199,10 @@
       "1975674405750784426",
       "1976037735640203318",
       "1976238680709968048",
-      "2136548818380521851"
+      "2136548818380521851",
+      "2136562027166585279"
     ],
     "empreintes": [
-      "txt:3e9c39b25ef04b79",
       "txt:78074fe75dcf0c36",
       "img:G3GLZ1wXIAA_MW4",
       "img:G3Mg8OSaIAAC3uT",
@@ -402,7 +401,8 @@
       "img:G2sBVrhaUAAf2Tj",
       "img:G2xK9wXaQAA21JS",
       "img:G20COuVaAAIeqYM",
-      "txt:2bf22dd6275804d1"
+      "txt:2bf22dd6275804d1",
+      "img:HaaXtrzbwAAMoXo"
     ],
     "trades": [
       {
@@ -768,29 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2133214846338691449",
-        "url": "https://x.com/astronomer_zero/status/2133214846338691449",
-        "image": "https://pbs.twimg.com/media/HZqzGk_bgAArPYk?format=jpg&name=orig",
-        "date": "2026-12-16T14:57:07.239000+00:00",
-        "texte": "$btc longs VI.2\n\n\"Are you still holding astro?\"\n\nYes, remainders still in tact, just managing it aggressively.\n\nI call every out or share SL as to when I'm out or not so you never have to wonder.\n\nIf remainder SL hit, I walk away with 0.0 RR.\n\nI set some limit orders for TP2, where I walk away with 1.27 RR.\n\nGood night.",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": null,
-        "zone_entree": null,
-        "stop": 43078.9,
-        "stop_source": "chart",
-        "take_profits": [
-          44714.1,
-          45570.6
-        ],
-        "cloture_pct": null,
-        "resume": "Je garde mes positions restantes ouvertes et je les gère de manière agressive. Je communique toujours mes sorties et mes niveaux de stop pour que vous sachiez exactement où j'en suis.\n\nSi mon stop est touché, je sortirai avec un RR de 0.0. J'ai placé des ordres limites pour mon deuxième TP, ce qui me permettrait de sécuriser un RR de 1.27.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nStop : <b>43 078.9</b> <i>(chart)</i>\nTP : 44 714.1 · 45 570.6 <i>(chart)</i>\n\nJe garde mes positions restantes ouvertes et je les gère de manière agressive. Je communique toujours mes sorties et mes niveaux de stop pour que vous sachiez exactement où j'en suis.\n\nSi mon stop est touché, je sortirai avec un RR de 0.0. J'ai placé des ordres limites pour mon deuxième TP, ce qui me permettrait de sécuriser un RR de 1.27.\n\n<a href=\"https://x.com/astronomer_zero/status/2133214846338691449\">X</a>  ·  <i>16/12/2026 a 15h57</i>",
-        "vu": 1797433062.0356064
-      },
       {
         "tweet_id": "2133246221469016468",
         "url": "https://x.com/astronomer_zero/status/2133246221469016468",
@@ -1592,6 +1569,28 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>ETH : LONG</b> · <i>suivi</i>\nEntry : <b>1 537.78</b> <i>(chart)</i>\nStop : <b>1 524.28</b> <i>(chart)</i>\nTP : 1 604.02 <i>(chart)</i>\n\nJe suis en train de gerer mon trade actuel qui affiche deja une belle performance de 4%. La tendance de fond reste haussiere, ce qui me conforte dans ma position.\n\nJe place mes ordres limites pour cloturer la moitie de ma position juste au-dessus de la meche actuelle. Je m'attends a ce que ce niveau soit atteint rapidement pour verrouiller une partie de mes gains.\n\n<a href=\"https://x.com/astronomer_zero/status/2136408247070331135\">X</a>  ·  <i>25/12/2026 a 11h27</i>",
         "vu": 1798194559.8750575
+      },
+      {
+        "tweet_id": "2136562027166585279",
+        "url": "https://x.com/astronomer_zero/status/2136562027166585279",
+        "image": "https://pbs.twimg.com/media/HaaXtrzbwAAMoXo?format=jpg&name=orig",
+        "date": "Fri Dec 25 20:37:37 +0000 2026",
+        "texte": "$eth \n\nLimits hit✅\n\nAnd overall mission of \"still higher\" completed. https://t.co/A7IfFkz3Yv",
+        "ticker": "ETH",
+        "sens": "long",
+        "statut": "cloture",
+        "entree": 1537.78,
+        "zone_entree": null,
+        "stop": 1524.28,
+        "stop_source": "chart",
+        "take_profits": [
+          1604.02
+        ],
+        "cloture_pct": 100,
+        "resume": "Mes limites sont atteintes et l'objectif global est rempli.\n\nJe cloture ce trade avec le mouvement haussier complet.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>ETH : LONG</b> · <i>cloture</i>\nEntry : <b>1 537.78</b> <i>(chart)</i>\nStop : <b>1 524.28</b> <i>(chart)</i>\nTP : 1 604.02 <i>(chart)</i>\n\nMes limites sont atteintes et l'objectif global est rempli.\n\nJe cloture ce trade avec le mouvement haussier complet.\n\n<a href=\"https://x.com/astronomer_zero/status/2136562027166585279\">X</a>  ·  <i>25/12/2026 a 21h37</i>",
+        "vu": 1798231084.9179065
       }
     ],
     "analyses": [
