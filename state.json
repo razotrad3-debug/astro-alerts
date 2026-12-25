@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1960358009093448016",
-      "1960712018119549333",
-      "1960736163515523337",
       "1961430550843207831",
       "1962271190703382932",
       "1962491664976777523",
@@ -200,11 +197,12 @@
       "1957258025015853306",
       "1957968910873174389",
       "1958587110224798120",
-      "1958889721180168358"
+      "1958889721180168358",
+      "tg-10276",
+      "tg-10278",
+      "2136283079207772448"
     ],
     "empreintes": [
-      "txt:00f2b0cd355743a6",
-      "txt:3fab3c9db8efd0ef",
       "img:HZsrEshasAAyxS6",
       "img:HZtIeG_bAAAUG8F",
       "txt:411d31e36f6c7d59",
@@ -402,7 +400,9 @@
       "img:GymTVdDbIAA3ipg",
       "img:GywZyYSbAAAtj-6",
       "img:Gy5MNUibkAA5PUN",
-      "img:Gy9cXhNbIAA7r-5"
+      "img:Gy9cXhNbIAA7r-5",
+      "txt:ce0564459a32592d",
+      "img:HaWZ_yyagAAaMYp"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2132759475480326197",
-        "url": "https://x.com/astronomer_zero/status/2132759475480326197",
-        "image": "https://pbs.twimg.com/media/HZkUYgtaIAAUTr9?format=jpg&name=orig",
-        "date": "Tue Dec 15 08:47:38 +0000 2026",
-        "texte": "$btc \n\nSub 44k reached. I fully closed shorts, and went long. Can we get 4 wins in a row?\n\n➡️Context\n\nAlright, as called out a week ago, 44k is a level of interest to me. One I wanted to see for a long time now, one I gave 10/10 confidence of it coming.\n\nOne we shorted towards, and continued the win streak counter towards 3 now.\n\nAnd now that we reached it, it is no less but also a good level to begin a long.\n\nIt might not be the pico bottom level, of it all flipping around and full sending. But I don't think this is far off, it is a higher timeframe level after all.\n\n➡️Plan outlines\n\nAfter al",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": 44300,
-        "zone_entree": null,
-        "stop": 43900,
-        "stop_source": "estime",
-        "take_profits": [],
-        "cloture_pct": 100,
-        "resume": "J'ai atteint mon niveau de prix cible sous les 44k et je prends le temps de tout couper mes shorts pour retourner acheteur.\n\nJe reste prudent avec un faible levier et une taille confortable pour absorber la volatilité, car c'est dans la peur qu'on achète.\n\nJe vise un retour progressif vers les liquidités plus hautes après ce retest macro.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>44 300</b>\nStop : <b>~43 900</b> <i>(est. 0,9 %)</i>\n\nJ'ai atteint mon niveau de prix cible sous les 44k et je prends le temps de tout couper mes shorts pour retourner acheteur.\n\nJe reste prudent avec un faible levier et une taille confortable pour absorber la volatilité, car c'est dans la peur qu'on achète.\n\nJe vise un retour progressif vers les liquidités plus hautes après ce retest macro.\n\n<a href=\"https://x.com/astronomer_zero/status/2132759475480326197\">X</a>  ·  <i>15/12/2026 a 09h47</i>",
-        "vu": 1797324519.8404243
-      },
       {
         "tweet_id": "2132794388241875411",
         "url": "https://x.com/astronomer_zero/status/2132794388241875411",
@@ -1589,6 +1569,29 @@
         "confiance": "haute",
         "alerte": "🟢 <b>ETH : LONG</b> · <i>suivi</i>\n\nLe premier TP est atteint rapidement sur mes longs, validant un gain intéressant avec un levier modéré de 1.8x.\n\nJe place mes limites de TP2 à mon prochain niveau tout en sécurisant la majorité de mes profits ici. Il faut toujours savoir se récompenser après une bonne entrée en trade.\n\n<a href=\"https://x.com/astronomer_zero/status/2136226298121118113\">X</a>  ·  <i>24/12/2026 a 23h24</i>",
         "vu": 1798151090.392044
+      },
+      {
+        "tweet_id": "2136283079207772448",
+        "url": "https://x.com/astronomer_zero/status/2136283079207772448",
+        "image": "https://pbs.twimg.com/media/HaWZ_yyagAAaMYp.jpg?name=orig",
+        "date": "2026-12-25T02:10:05+00:00",
+        "texte": "$eth \n\nETH longs \n\nAnd, limits filled! Trade up 2.24%, up 2.56 RR✅, profits taken right here, right now.\n\nAlright! Trade shared 5 hours ago now printing neatly.\n\nI established all the confluences, gave the entry in live time, and gave the targets before they happened.\n\nFirst target was hit, price pulled back as per usual (price always punishes liquidity which is why you always want to TP even if it goes higher).\n\nAnd now, we hit TP2. Closed large majority of the trade by now aside 20% runner exposure, playing the trend.\n\nWhy trade anything but crypto, with everything closed on Christmas?\n\nMerr",
+        "ticker": "ETH",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 1537.78,
+        "zone_entree": null,
+        "stop": 1530.0,
+        "stop_source": "chart",
+        "take_profits": [
+          1563.0,
+          1575.0
+        ],
+        "cloture_pct": 80.0,
+        "resume": "Mes limites sont remplies et le trade imprime parfaitement comme prévu. J'ai partagé toutes les confluences en live, et le premier target a fait son travail avant le pullback classique.\n\nLe TP2 vient d'être atteint. Je ferme la grande majorité du trade et je ne garde que 20% en runner pour jouer la tendance de fond.\n\nJoyeux Noël à tous, profitons de la crypto quand le reste des marchés est fermé.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>ETH : LONG</b> · <i>suivi</i>\nEntry : <b>1 537.78</b> <i>(chart)</i>\nStop : <b>1 530</b> <i>(chart)</i>\nTP : 1 563 · 1 575 <i>(chart)</i>\n\nMes limites sont remplies et le trade imprime parfaitement comme prévu. J'ai partagé toutes les confluences en live, et le premier target a fait son travail avant le pullback classique.\n\nLe TP2 vient d'être atteint. Je ferme la grande majorité du trade et je ne garde que 20% en runner pour jouer la tendance de fond.\n\nJoyeux Noël à tous, profitons de la crypto quand le reste des marchés est fermé.\n\n<a href=\"https://x.com/astronomer_zero/status/2136283079207772448\">X</a>  ·  <i>25/12/2026 a 03h10</i>",
+        "vu": 1798164688.9368167
       }
     ],
     "analyses": [
@@ -1690,6 +1693,17 @@
         "statut": "analyse",
         "resume": "Je tiens mes longs et je laisse courir jusqu'au target. Le squeeze vers le haut est attendu grace aux late shorts et aux zones de confluence techniques.\n\nLa tendance globale reste haussiere.",
         "vu": 1798150562.293291
+      },
+      {
+        "tweet_id": "tg-10278",
+        "url": "https://t.me/AstronomerZero/10278",
+        "image": "",
+        "date": "2026-12-25T02:10:25+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je regarde les PnL et les emojis de Noël partagés dans le chat.\n\nC'est l'occasion de voir comment se portent les autres traders en cette fin d'année.",
+        "vu": 1798164678.0443435
       }
     ]
   },
