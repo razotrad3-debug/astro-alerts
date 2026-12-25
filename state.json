@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1964808462208205043",
       "1965359645369008452",
       "1966302080236450203",
       "1966614042497478899",
@@ -200,10 +199,10 @@
       "2136314517151965456",
       "tg-10283",
       "tg-10284",
-      "tg-10285"
+      "tg-10285",
+      "2136322505023664190"
     ],
     "empreintes": [
-      "txt:c9ec914b3faadb86",
       "txt:492fddbfe1b98692",
       "img:GzIpJOQbQAAR8gf",
       "txt:58f78e6538924ae7",
@@ -402,7 +401,8 @@
       "img:HaW2YrOaIAAdfNQ",
       "txt:e6773294cbaffbc4",
       "txt:d832337fff21a066",
-      "txt:996894f8888c5991"
+      "txt:996894f8888c5991",
+      "txt:f925ceede91f45d1"
     ],
     "trades": [
       {
@@ -1732,6 +1732,17 @@
         "statut": "analyse",
         "resume": "Je prépare le terrain pour un prochain mouvement majeur de plus de 20%, sans donner plus de détails pour l'instant.\n\nRestez attentifs, la volatilité arrive.",
         "vu": 1798172234.7100034
+      },
+      {
+        "tweet_id": "2136322505023664190",
+        "url": "https://x.com/astronomer_zero/status/2136322505023664190",
+        "image": "",
+        "date": "Fri Dec 25 04:45:50 +0000 2026",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je ne prends plus aucun trade aujourd'hui. J'ai partage un winner et boucle une vieille position, mais l'heure est au repos.\n\nHistoriquement, le Bitcoin ne forme jamais de pivot majeur le jour de Noel, se contentant d'une range a double sens ou de la poursuite de la tendance. Profitez de vos fetes.",
+        "vu": 1798173958.6256247
       }
     ]
   },
