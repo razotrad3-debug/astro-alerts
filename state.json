@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1983832196176867651",
       "1985684822711550228",
       "1985828599258366279",
       "1987080148408279325",
@@ -200,10 +199,10 @@
       "1975166216470970731",
       "1975674405750784426",
       "1976037735640203318",
-      "1976238680709968048"
+      "1976238680709968048",
+      "2136548818380521851"
     ],
     "empreintes": [
-      "txt:ba252dc4e7ae914a",
       "txt:3e9c39b25ef04b79",
       "txt:78074fe75dcf0c36",
       "img:G3GLZ1wXIAA_MW4",
@@ -402,7 +401,8 @@
       "img:G2kv17rbAAAZucH",
       "img:G2sBVrhaUAAf2Tj",
       "img:G2xK9wXaQAA21JS",
-      "img:G20COuVaAAIeqYM"
+      "img:G20COuVaAAIeqYM",
+      "txt:2bf22dd6275804d1"
     ],
     "trades": [
       {
@@ -1781,6 +1781,17 @@
         "statut": "analyse",
         "resume": "Je tease l'arrivee imminente d'une configuration majeure sur le marche.\n\nJe donnerai bientot tous les details pour capturer ce mouvement important.",
         "vu": 1798196486.5377145
+      },
+      {
+        "tweet_id": "2136548818380521851",
+        "url": "https://x.com/astronomer_zero/status/2136548818380521851",
+        "image": "",
+        "date": "Fri Dec 25 19:45:08 +0000 2026",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prends du recul sur le sens de mon travail. Le trading m'a apporte de l'argent, mais ce qui compte vraiment a mes yeux, c'est de laisser une trace durable en partageant mon systeme avec vous.",
+        "vu": 1798227965.3027015
       }
     ]
   },
