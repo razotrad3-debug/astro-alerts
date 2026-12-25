@@ -1,10 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1961430550843207831",
-      "1962271190703382932",
-      "1962491664976777523",
-      "1962766402684887149",
       "1963036082834149430",
       "1963762837811282386",
       "1963951449555280120",
@@ -200,12 +196,13 @@
       "1958889721180168358",
       "tg-10276",
       "tg-10278",
-      "2136283079207772448"
+      "2136283079207772448",
+      "tg-10279",
+      "tg-10280",
+      "tg-10282",
+      "2136314517151965456"
     ],
     "empreintes": [
-      "img:HZsrEshasAAyxS6",
-      "img:HZtIeG_bAAAUG8F",
-      "txt:411d31e36f6c7d59",
       "txt:80a3f54f43f35ac6",
       "txt:f4237dba07fbf087",
       "txt:c6005e6ff14d1292",
@@ -402,18 +399,12 @@
       "img:Gy5MNUibkAA5PUN",
       "img:Gy9cXhNbIAA7r-5",
       "txt:ce0564459a32592d",
-      "img:HaWZ_yyagAAaMYp"
+      "img:HaWZ_yyagAAaMYp",
+      "txt:bea0b23981971f1b",
+      "txt:abcb25f63b2f71e6",
+      "img:HaW2YrOaIAAdfNQ"
     ],
     "trades": [
-      {
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "ouverture",
-        "entree": 80482.1,
-        "instant": 1792907784.0,
-        "message_id": 363,
-        "tweet_id": "2114234601413755139"
-      },
       {
         "ticker": "BTC",
         "sens": "short",
@@ -764,75 +755,19 @@
         "instant": 1798068838.0,
         "message_id": 771,
         "tweet_id": "2135881630606864700"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "intention",
+        "entree": 49400.0,
+        "instant": 1798172113.0,
+        "message_id": 788,
+        "tweet_id": "tg-10280"
       }
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2132794388241875411",
-        "url": "https://x.com/astronomer_zero/status/2132794388241875411",
-        "image": "https://pbs.twimg.com/media/HZkyn6kbAAAGZLx?format=jpg&name=orig",
-        "date": "2026-12-15T11:06:22.217000+00:00",
-        "texte": "$btc \n\nSo I shared the 44k level in advance, the idea that this false move is down, the plan, even the entry was shared right as I entered.\n\nFrom 1 to 10, how entertained are we?",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "cloture",
-        "entree": 44153,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": 100,
-        "resume": "J'ai clôturé mes shorts et je suis passé long sur le BTC. Le niveau des 44k que j'avais partagé en avance a parfaitement fonctionné comme support pour ce rebond.\n\nJe suis satisfait de la précision de ce trade, de l'entrée jusqu'à la sortie.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\nEntry : <b>44 153</b>\n\nJ'ai clôturé mes shorts et je suis passé long sur le BTC. Le niveau des 44k que j'avais partagé en avance a parfaitement fonctionné comme support pour ce rebond.\n\nJe suis satisfait de la précision de ce trade, de l'entrée jusqu'à la sortie.\n\n<a href=\"https://x.com/astronomer_zero/status/2132794388241875411\">X</a>  ·  <i>15/12/2026 a 12h06</i>",
-        "vu": 1797332860.6227572
-      },
-      {
-        "tweet_id": "2132798835290481064",
-        "url": "https://x.com/astronomer_zero/status/2132798835290481064",
-        "image": "https://pbs.twimg.com/media/HZk3o5mbYAABttt?format=jpg&name=orig",
-        "date": "Tue Dec 15 11:24:02 +0000 2026",
-        "texte": "$btc 44.3k longs\n\n45.4k, target 1 reached (going higher btw)\n\nAlright, not much comment is needed here beyond the obvious of what we have been planning for recently inside the community.\n\nThe plan of:\n\n➡️A false move was coming.\n➡️Next, I revealed how the false move would be a drop.\n➡️A drop into our magical level of 44k.\n➡️The level where I announced to close shorts and flip long.\n\nNow that long has received the reaction it deserved.\n\nApparently this is my fourth win in a row in the making.\n\n4 trades without losing and you're witnessing it in front of you.\n\nAnyways, time to remain humble duri",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 44300,
-        "zone_entree": null,
-        "stop": 43631.7,
-        "stop_source": "chart",
-        "take_profits": [
-          45400
-        ],
-        "cloture_pct": null,
-        "resume": "Le plan s'est deroule exactement comme prevu dans la communaute : un faux mouvement baissier est alle chercher notre niveau magique des 44k. J'ai cloture mes shorts pour flip long sur ce support.\n\nLa premiere cible a 45.4k a ete atteinte apres un beau mouvement de 1100 points. J'ai pris un peu de benefice pour alleger le risque face a la premiere resistance locale, tout en visant plus haut pour la suite.\n\nJe vais maintenant gerer mes longs et prendre des TP sur le chemin de la remontee pendant que je vais me reposer. C'est ma quatrieme reussite d'affilee.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>44 300</b>\nStop : <b>43 631.7</b> <i>(chart)</i>\nTP : 45 400\n\nLe plan s'est deroule exactement comme prevu dans la communaute : un faux mouvement baissier est alle chercher notre niveau magique des 44k. J'ai cloture mes shorts pour flip long sur ce support.\n\nLa premiere cible a 45.4k a ete atteinte apres un beau mouvement de 1100 points. J'ai pris un peu de benefice pour alleger le risque face a la premiere resistance locale, tout en visant plus haut pour la suite.\n\nJe vais maintenant gerer mes longs et prendre des TP sur le chemin de la remontee pendant que je vais me reposer. C'est ma quatrieme reussite d'affilee.\n\n<a href=\"https://x.com/astronomer_zero/status/2132798835290481064\">X</a>  ·  <i>15/12/2026 a 12h24</i>",
-        "vu": 1797333876.4963868
-      },
-      {
-        "tweet_id": "2133016530803900621",
-        "url": "https://x.com/astronomer_zero/status/2133016530803900621",
-        "image": "https://pbs.twimg.com/media/HZn7NxwbwAAMFj2?format=jpg&name=orig",
-        "date": "Wed Dec 16 01:49:05 +0000 2026",
-        "texte": "$btc\n\n44.3k longs caught, and TP1. What's next? Local tr pattern, liquidate late longs into my TP1 resistance zone first, and then 50k+.\n\nAlright, quick update on bitcoin. Before you read, I am quite exhausted from catching the first long in this downtrend at my 44k level and yesterday's travels, so writing quality might suffer. I don't use AI to write after all, this is me talking to you directly.\n\nBut these are critical times where we I went crystal clear of how I pivoted from shorts only all week last week, to longs only now.\n\nI have some energy left, so I will keep going.\n\nSo yesterday, we",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 44300,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [
-          45402.1,
-          48000
-        ],
-        "cloture_pct": null,
-        "resume": "J'ai pris un long sur mon niveau des 44k qui a offert un magnifique rebond de 5% au creux de la baisse.\n\nJe suis maintenant long et uniquement long, ayant pivoter mes shorts de la semaine derniere. Je laisse purger les retards sur ma resistance TP1 avant de viser les 50k et plus.\n\nJe patiente pour la suite de la structure et continuerai de chasser les longs sur mes niveaux cles.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>44 300</b>\nTP : 45 402.1 · 48 000 <i>(chart)</i>\n\nJ'ai pris un long sur mon niveau des 44k qui a offert un magnifique rebond de 5% au creux de la baisse.\n\nJe suis maintenant long et uniquement long, ayant pivoter mes shorts de la semaine derniere. Je laisse purger les retards sur ma resistance TP1 avant de viser les 50k et plus.\n\nJe patiente pour la suite de la structure et continuerai de chasser les longs sur mes niveaux cles.\n\n<a href=\"https://x.com/astronomer_zero/status/2133016530803900621\">X</a>  ·  <i>16/12/2026 a 02h49</i>",
-        "vu": 1797385781.580177
-      },
       {
         "tweet_id": "2133136829729935471",
         "url": "https://x.com/astronomer_zero/status/2133136829729935471",
@@ -1592,6 +1527,66 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>ETH : LONG</b> · <i>suivi</i>\nEntry : <b>1 537.78</b> <i>(chart)</i>\nStop : <b>1 530</b> <i>(chart)</i>\nTP : 1 563 · 1 575 <i>(chart)</i>\n\nMes limites sont remplies et le trade imprime parfaitement comme prévu. J'ai partagé toutes les confluences en live, et le premier target a fait son travail avant le pullback classique.\n\nLe TP2 vient d'être atteint. Je ferme la grande majorité du trade et je ne garde que 20% en runner pour jouer la tendance de fond.\n\nJoyeux Noël à tous, profitons de la crypto quand le reste des marchés est fermé.\n\n<a href=\"https://x.com/astronomer_zero/status/2136283079207772448\">X</a>  ·  <i>25/12/2026 a 03h10</i>",
         "vu": 1798164688.9368167
+      },
+      {
+        "tweet_id": "tg-10279",
+        "url": "https://t.me/AstronomerZero/10279",
+        "image": "",
+        "date": "2026-12-25T04:15:11+00:00",
+        "texte": "With this recent push, I also closed off the 42.7k longs here",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "cloture",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 100,
+        "resume": "Je prends mes profits et je ferme l'integralite de mes longs suite a cette poussee recente.\n\nLe mouvement a atteint la cible esperee, il est temps d'encaisser.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\n\nJe prends mes profits et je ferme l'integralite de mes longs suite a cette poussee recente.\n\nLe mouvement a atteint la cible esperee, il est temps d'encaisser.\n\n<a href=\"https://t.me/AstronomerZero/10279\">X</a>  ·  <i>25/12/2026 a 05h15</i>",
+        "vu": 1798172145.2747812
+      },
+      {
+        "tweet_id": "tg-10280",
+        "url": "https://t.me/AstronomerZero/10280",
+        "image": "",
+        "date": "2026-12-25T04:15:13+00:00",
+        "texte": "at 49.4k",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "intention",
+        "entree": 49400,
+        "zone_entree": null,
+        "stop": 49850,
+        "stop_source": "estime",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "J'attends ce niveau précis pour me positionner à la vente.\n\nJe surveille la réaction du prix sur cette zone clé.",
+        "confiance": "moyenne",
+        "alerte": "🔴 <b>BTC : SHORT</b> — <i>a venir</i>\nEntry : <b>49 400</b>\nStop : <b>~49 850</b> <i>(est. 0,9 %)</i>\n\nJ'attends ce niveau précis pour me positionner à la vente.\n\nJe surveille la réaction du prix sur cette zone clé.\n\n<a href=\"https://t.me/AstronomerZero/10280\">X</a>  ·  <i>25/12/2026 a 05h15</i>",
+        "vu": 1798172153.559098
+      },
+      {
+        "tweet_id": "2136314517151965456",
+        "url": "https://x.com/astronomer_zero/status/2136314517151965456",
+        "image": "https://pbs.twimg.com/media/HaW2YrOaIAAdfNQ.jpg?name=orig",
+        "date": "2026-12-25T04:15:14+00:00",
+        "texte": "$btc BTC 42.7k big move longs 2\n\n49.4k (retest) finally, now, I also closed my big longs 2 (aside runners).\n\nAlright, finally, 49.4k is here again. This was the level I closed my big move longs we took at 44.6k, aside from runners, but didn't find a chance to do anything else.\n\nThose longs were compounds on top of the 42.7k longs, and on top of the overall plan of going 90% longs.\n\nThe main message to make this come true, has helped a lot:\n\nGoing 90% long was the path to victory and I am quite happy with my execution.\n\nIt helped being cautious on a first attempt of catching a first 7-12% move ",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "cloture",
+        "entree": 42700,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 70,
+        "resume": "Je prends mes profits sur mes gros longs pris plus bas à 42.7k et 44.6k, en ne gardant que quelques runners.\n\nLa stratégie de longue date a payé avec une exécution propre, entre patience et gestion des mouvements de marché.\n\nJe prépare désormais la suite avec un objectif de plus de 20% de hausse pour le prochain grand mouvement.",
+        "confiance": null,
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\nEntry : <b>42 700</b>\n\nJe prends mes profits sur mes gros longs pris plus bas à 42.7k et 44.6k, en ne gardant que quelques runners.\n\nLa stratégie de longue date a payé avec une exécution propre, entre patience et gestion des mouvements de marché.\n\nJe prépare désormais la suite avec un objectif de plus de 20% de hausse pour le prochain grand mouvement.\n\n<a href=\"https://x.com/astronomer_zero/status/2136314517151965456\">X</a>  ·  <i>25/12/2026 a 05h15</i>",
+        "vu": 1798172170.5837514
       }
     ],
     "analyses": [
@@ -1704,12 +1699,23 @@
         "statut": "analyse",
         "resume": "Je regarde les PnL et les emojis de Noël partagés dans le chat.\n\nC'est l'occasion de voir comment se portent les autres traders en cette fin d'année.",
         "vu": 1798164678.0443435
+      },
+      {
+        "tweet_id": "tg-10282",
+        "url": "https://t.me/AstronomerZero/10282",
+        "image": "",
+        "date": "2026-12-25T04:15:32+00:00",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "analyse",
+        "resume": "J'explique que je n'ai pas eu le temps de fermer tous mes longs et que j'ai priorise l'entree haute.\n\nJe tiens toujours une partie de cette position en attendant la suite des mouvements.",
+        "vu": 1798172161.5240479
       }
     ]
   },
   "_horodatages": {
     "apify": 1797512804.0419562,
-    "x_429": 1798171455.8803155
+    "x_429": 1798172141.245871
   },
   "_compteurs": {
     "astronomer_zero@fxtwitter": 21991,
