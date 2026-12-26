@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2134126989808431260",
       "2134141638285152666",
       "2134196102979272924",
       "2134243371413893532",
@@ -200,10 +199,10 @@
       "2136830376521679010",
       "1982385715548967026",
       "1982729934260080942",
-      "1983145536158142760"
+      "1983145536158142760",
+      "2136839075512623508"
     ],
     "empreintes": [
-      "img:G48T5-Yb0AAk8o7",
       "img:G5OCkCwbwAAAAi4",
       "img:G5WEhFYboAAbtSt",
       "txt:15f288805cc88d3f",
@@ -402,7 +401,8 @@
       "txt:c5ecb544e9cf1a8d",
       "img:G4LXwXjWUAAqMIh",
       "img:G4QJzG_XMAAbi6W",
-      "img:G4WKLkwasAAlqjT"
+      "img:G4WKLkwasAAlqjT",
+      "img:HaeTac5bcAEFoSG"
     ],
     "trades": [
       {
@@ -768,29 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2133378983635067328",
-        "url": "https://x.com/astronomer_zero/status/2133378983635067328",
-        "image": "https://pbs.twimg.com/media/HZtIeG_bAAAUG8F?format=jpg&name=orig",
-        "date": "Thu Dec 17 01:49:20 +0000 2026",
-        "texte": "$btc 42.7k longs\n\nUp 2300 points now (5%), TP'd a good chunk here. At last, we got 4 wins in a row.\n\nAlright! A beautiful move we got here, pushing back above 45k, showing the hand and nature of the false move down, also breaking the local parabolic move. \n\nAnd so the 42.7k level I shared yesterday, is what brought us home a big move (so far).\n\nAlso delaying that 40k level which is what I wanted to see, to set that trap first, before taking it down only later.\n\nIt took a few tries, with careful risk management, 2 BE's at 44k, but the upper level I presented for the bigger move, is what is brin",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 42700,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [
-          44307.1,
-          45100.0
-        ],
-        "cloture_pct": 20,
-        "resume": "La patience paie enfin avec cette belle serie de quatre trades gagnants d'affilee, grace au niveau des 42.7k qui a parfaitement joue son role de rebond. J'ai evite le piege des 40k pour l'instant, preferant une approche methodique malgre quelques stop loss de securite a break-even.\n\nJe prends de nouveaux profits au niveau du TP2 en alleguant 20% de la position, ce qui assure un ratio de 1.4 deja confortable. Je laisse rouler le reste pour aller chercher les liquidites plus haut.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 700</b>\nTP : 44 307.1 · 45 100\n\nLa patience paie enfin avec cette belle serie de quatre trades gagnants d'affilee, grace au niveau des 42.7k qui a parfaitement joue son role de rebond. J'ai evite le piege des 40k pour l'instant, preferant une approche methodique malgre quelques stop loss de securite a break-even.\n\nJe prends de nouveaux profits au niveau du TP2 en alleguant 20% de la position, ce qui assure un ratio de 1.4 deja confortable. Je laisse rouler le reste pour aller chercher les liquidites plus haut.\n\n<a href=\"https://x.com/astronomer_zero/status/2133378983635067328\">X</a>  ·  <i>17/12/2026 a 02h49</i>",
-        "vu": 1797472188.5897183
-      },
       {
         "tweet_id": "2133446602576822479",
         "url": "https://x.com/astronomer_zero/status/2133446602576822479",
@@ -1595,6 +1572,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>48 994.1</b> <i>(chart)</i>\nStop : <b>48 434.5</b> <i>(chart)</i>\nTP : 49 405.7 <i>(chart)</i>\n\nC'est un trade intraday pris pour profiter de cette première impulsion malgré le week-end et la période de fêtes.\n\nJe prends mes profits sur un tiers de la position pour sécuriser le trade pendant que le prix atteint le premier objectif.\n\nJe reste prudent face aux risques de stop hunts en cette période creuse, tout en attendant le mouvement principal plus haut.\n\n<a href=\"https://x.com/astronomer_zero/status/2136783660116595192\">X</a>  ·  <i>26/12/2026 a 12h18</i>",
         "vu": 1798283926.0273144
+      },
+      {
+        "tweet_id": "2136839075512623508",
+        "url": "https://x.com/astronomer_zero/status/2136839075512623508",
+        "image": "https://pbs.twimg.com/media/HaeTac5bcAEFoSG?format=jpg&name=orig",
+        "date": "Sat Dec 26 14:58:30 +0000 2026",
+        "texte": "$btc\n\nDaily view\n\nLow timeframe: I am in the process of  a long capturing local upside. But higher timeframe...\n\n... I remind you how my last move off 44.6k is done in it's high timeframe perspective, and I expect a rotation back down on high timeframes soon.\n\nSo please do not think that the long I am in, is for a big move. It is not.\n\nAn entry is an entry and a local move is a gain none the less.\n\nBut my overall plan of 90% longs, is fading out. And soon we trade back down.\n\nSo as some of you like to use my long entries as inspiration to enter spot, this long isn't one.\n\nAnd if you wonder why",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 42700,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je suis toujours en position sur mon long ouvert à 42.7k, mais il ne me reste plus que 10% de la taille initiale. Je traite ce trade comme une opportunité locale de court terme et non comme un mouvement majeur.\n\nJe reste prudent car ma vision sur les unités de temps supérieures devient baissière. Je prends mes TP rapidement car je ne souhaite pas conserver ces longs sur la durée dans le contexte actuel du marché.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 700</b> <i>(chart)</i>\n\nJe suis toujours en position sur mon long ouvert à 42.7k, mais il ne me reste plus que 10% de la taille initiale. Je traite ce trade comme une opportunité locale de court terme et non comme un mouvement majeur.\n\nJe reste prudent car ma vision sur les unités de temps supérieures devient baissière. Je prends mes TP rapidement car je ne souhaite pas conserver ces longs sur la durée dans le contexte actuel du marché.\n\n<a href=\"https://x.com/astronomer_zero/status/2136839075512623508\">X</a>  ·  <i>26/12/2026 a 15h58</i>",
+        "vu": 1798297287.3379729
       }
     ],
     "analyses": [
