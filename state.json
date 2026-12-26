@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1985828599258366279",
       "1987080148408279325",
       "1987656589478871342",
       "2133509167872930168",
@@ -200,10 +199,10 @@
       "1976037735640203318",
       "1976238680709968048",
       "2136548818380521851",
-      "2136562027166585279"
+      "2136562027166585279",
+      "2136689547438445019"
     ],
     "empreintes": [
-      "txt:78074fe75dcf0c36",
       "img:G3GLZ1wXIAA_MW4",
       "img:G3Mg8OSaIAAC3uT",
       "txt:298741895c85a023",
@@ -402,7 +401,8 @@
       "img:G2xK9wXaQAA21JS",
       "img:G20COuVaAAIeqYM",
       "txt:2bf22dd6275804d1",
-      "img:HaaXtrzbwAAMoXo"
+      "img:HaaXtrzbwAAMoXo",
+      "img:HacJZeebQAA1yYi"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2133246221469016468",
-        "url": "https://x.com/astronomer_zero/status/2133246221469016468",
-        "image": "https://pbs.twimg.com/media/HZrPjviawAAOcVj?format=jpg&name=orig",
-        "date": "Wed Dec 16 17:01:47 +0000 2026",
-        "texte": "$btc btc longs (longed again starting here)\n\nLast long remainder is out after TP1. I am looking to long again, this time, for a bigger move.\n\nSame plan as for the 50k shorts, this time, for the 40k longs.\n\nAfter some smaller moves and bounces, I talked at length what sort of zone this is here.\n\nSo this time again aiming for a broader move and not just a bounce.\n\nQuite pleased with the symmetry so far of execution. With shorts only in week 1 and 2 of December, small move shorts first, then the bigger short.\n\nLikewise, small move longs only done so far in the second half of December (Albeit 2 of",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": 42862.0,
-        "zone_entree": "39000 - 43000",
-        "stop": 42500,
-        "stop_source": "estime",
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Je prends une nouvelle position sur ce mouvement de swing pour viser un rebond d'envergure, en répliquant la stratégie que j'ai appliquée sur les shorts à 50k.\n\nIl s'agit d'une entrée anticipée et j'accepte d'avoir un peu moins de précision en passant sur une timeframe supérieure en H6. Je planifie d'autres niveaux d'achat plus bas si le marché continue de corriger.\n\nJe gère mon risque avec une exposition raisonnable sans effet de levier excessif. Le mouvement de fond est enclenché.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>42 862</b> <i>(chart)</i>\nStop : <b>~42 500</b> <i>(est. 0,9 %)</i>\n\nJe prends une nouvelle position sur ce mouvement de swing pour viser un rebond d'envergure, en répliquant la stratégie que j'ai appliquée sur les shorts à 50k.\n\nIl s'agit d'une entrée anticipée et j'accepte d'avoir un peu moins de précision en passant sur une timeframe supérieure en H6. Je planifie d'autres niveaux d'achat plus bas si le marché continue de corriger.\n\nJe gère mon risque avec une exposition raisonnable sans effet de levier excessif. Le mouvement de fond est enclenché.\n\n<a href=\"https://x.com/astronomer_zero/status/2133246221469016468\">X</a>  ·  <i>16/12/2026 a 18h01</i>",
-        "vu": 1797440584.4377558
-      },
       {
         "tweet_id": "2133323832975048713",
         "url": "https://x.com/astronomer_zero/status/2133323832975048713",
@@ -1591,6 +1571,30 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>ETH : LONG</b> · <i>cloture</i>\nEntry : <b>1 537.78</b> <i>(chart)</i>\nStop : <b>1 524.28</b> <i>(chart)</i>\nTP : 1 604.02 <i>(chart)</i>\n\nMes limites sont atteintes et l'objectif global est rempli.\n\nJe cloture ce trade avec le mouvement haussier complet.\n\n<a href=\"https://x.com/astronomer_zero/status/2136562027166585279\">X</a>  ·  <i>25/12/2026 a 21h37</i>",
         "vu": 1798231084.9179065
+      },
+      {
+        "tweet_id": "2136689547438445019",
+        "url": "https://x.com/astronomer_zero/status/2136689547438445019",
+        "image": "https://pbs.twimg.com/media/HacJZeebQAA1yYi?format=jpg&name=orig",
+        "date": "Sat Dec 26 05:04:20 +0000 2026",
+        "texte": "$btc \n\nAnd why to watch both ETH and BTC.\n\n\"Can I take bitcoin calls off your ethereum entries?\"\n\nYes you can.\n\nFirstly this post is not to engagement farm or repeat myself of how \"i hit this long lately\".\n\nEveryone knows that I lose sometimes. Just scroll down, it's all on my timeline.\n\nBut this is just to highlight something important since I often get asked to chart eth while I prioritize btc or read expressed worries how I might chart btc less than before given my increased interest in eth now.\n\nNeither of that is true, but indeed with my increased interest in eth here, this perspective wi",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 48434.5,
+        "zone_entree": null,
+        "stop": 48087.3,
+        "stop_source": "chart",
+        "take_profits": [
+          49300.0,
+          49600.0,
+          50224.3
+        ],
+        "cloture_pct": null,
+        "resume": "J'explique comment utiliser la forte correlation entre le BTC et l'ETH pour reperer de bons trades sur l'un en observant l'autre.\n\nJe montre sur ce graphique comment mes TP sur l'ETH ont coincide parfaitement avec les niveaux cles et les liquidites du BTC au meme moment.",
+        "confiance": null,
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>48 434.5</b> <i>(chart)</i>\nStop : <b>48 087.3</b> <i>(chart)</i>\nTP : 49 300 · 49 600 · 50 224.3 <i>(chart)</i>\n\nJ'explique comment utiliser la forte correlation entre le BTC et l'ETH pour reperer de bons trades sur l'un en observant l'autre.\n\nJe montre sur ce graphique comment mes TP sur l'ETH ont coincide parfaitement avec les niveaux cles et les liquidites du BTC au meme moment.\n\n<a href=\"https://x.com/astronomer_zero/status/2136689547438445019\">X</a>  ·  <i>26/12/2026 a 06h04</i>",
+        "vu": 1798261731.5220044
       }
     ],
     "analyses": [
