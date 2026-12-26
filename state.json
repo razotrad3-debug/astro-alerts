@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2133509167872930168",
       "2133617679818965385",
       "2133620397069443197",
       "tg-10199",
@@ -200,10 +199,10 @@
       "2136562027166585279",
       "2136689547438445019",
       "2136770147386093959",
-      "2136776049170002049"
+      "2136776049170002049",
+      "2136783660116595192"
     ],
     "empreintes": [
-      "txt:298741895c85a023",
       "txt:3626a7431f4d481d",
       "img:G3ZUqAOWIAIZcYn",
       "img:G3clD-NWkAA52w_",
@@ -402,7 +401,8 @@
       "img:HaaXtrzbwAAMoXo",
       "img:HacJZeebQAA1yYi",
       "img:HadVHNjakAA_M0Z",
-      "img:HadafOfbQAA0Lbi"
+      "img:HadafOfbQAA0Lbi",
+      "img:Hadf6JQbgAEBk9B"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "tg-10183",
-        "url": "https://t.me/AstronomerZero/10183",
-        "image": "",
-        "date": "2026-12-16T22:10:55+00:00",
-        "texte": "That's the second long we only hit TP1",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Mes longs manquent de punch en ce moment et s'arretent systematiquement au premier TP.\n\nJe dois ajuster ma gestion de position pour ne pas laisser tout le profit s'envoler apres un seul objectif atteint.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nMes longs manquent de punch en ce moment et s'arretent systematiquement au premier TP.\n\nJe dois ajuster ma gestion de position pour ne pas laisser tout le profit s'envoler apres un seul objectif atteint.\n\n<a href=\"https://t.me/AstronomerZero/10183\">X</a>  ·  <i>16/12/2026 a 23h10</i>",
-        "vu": 1797459105.512651
-      },
       {
         "tweet_id": "2133378983635067328",
         "url": "https://x.com/astronomer_zero/status/2133378983635067328",
@@ -1593,6 +1573,28 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>48 997</b> <i>(chart)</i>\nStop : <b>~48 550</b> <i>(est. 0,9 %)</i>\n\nJe reprends un long ici. C'est ma tentative pour atteindre une serie de 4 trades gagnants consecutifs.\n\nJ'utilise un levier tres faible de 0.8x compte tenu du week-end et de la periode de vacances, ce qui rend les niveaux techniques potentiellement moins fiables.\n\nLes niveaux sont atteints et je considere que la probabilite d'une hausse est bien superieure a celle d'une baisse. Je me positionne pour rester du bon cote du marche.\n\n<a href=\"https://x.com/astronomer_zero/status/2136776049170002049\">X</a>  ·  <i>26/12/2026 a 11h48</i>",
         "vu": 1798282123.6922657
+      },
+      {
+        "tweet_id": "2136783660116595192",
+        "url": "https://x.com/astronomer_zero/status/2136783660116595192",
+        "image": "https://pbs.twimg.com/media/Hadf6JQbgAEBk9B?format=jpg&name=orig",
+        "date": "Sat Dec 26 11:18:18 +0000 2026",
+        "texte": "$btc late longs \n\nAlright, nice first push. Enough for TP1 during a weekend/holiday period.\n\nGave the entry live as fast as I can so had no time to show you the chart.\n\nMost confluences are added here now aside from the behind-the-screens.\n\nWe are now up ~1% ~ 1/3rd of the way to target. Good spot for TP1.\n\nObviously this is not \"the big one\" since I would have announced that clearly. This is an intraday, but a trade none the less.\n\nThe high is coming, I am very sure. But all good practises are put in place given how it's weekend + holiday in case stop hunts arise.\n\nAnd, we are happy with the ",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 48994.1,
+        "zone_entree": null,
+        "stop": 48434.5,
+        "stop_source": "chart",
+        "take_profits": [
+          49405.7
+        ],
+        "cloture_pct": 33,
+        "resume": "C'est un trade intraday pris pour profiter de cette première impulsion malgré le week-end et la période de fêtes.\n\nJe prends mes profits sur un tiers de la position pour sécuriser le trade pendant que le prix atteint le premier objectif.\n\nJe reste prudent face aux risques de stop hunts en cette période creuse, tout en attendant le mouvement principal plus haut.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>48 994.1</b> <i>(chart)</i>\nStop : <b>48 434.5</b> <i>(chart)</i>\nTP : 49 405.7 <i>(chart)</i>\n\nC'est un trade intraday pris pour profiter de cette première impulsion malgré le week-end et la période de fêtes.\n\nJe prends mes profits sur un tiers de la position pour sécuriser le trade pendant que le prix atteint le premier objectif.\n\nJe reste prudent face aux risques de stop hunts en cette période creuse, tout en attendant le mouvement principal plus haut.\n\n<a href=\"https://x.com/astronomer_zero/status/2136783660116595192\">X</a>  ·  <i>26/12/2026 a 12h18</i>",
+        "vu": 1798283926.0273144
       }
     ],
     "analyses": [
