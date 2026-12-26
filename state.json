@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1987656589478871342",
       "2133509167872930168",
       "2133617679818965385",
       "2133620397069443197",
@@ -200,10 +199,10 @@
       "2136548818380521851",
       "2136562027166585279",
       "2136689547438445019",
-      "2136770147386093959"
+      "2136770147386093959",
+      "2136776049170002049"
     ],
     "empreintes": [
-      "img:G3Mg8OSaIAAC3uT",
       "txt:298741895c85a023",
       "txt:3626a7431f4d481d",
       "img:G3ZUqAOWIAIZcYn",
@@ -402,18 +401,10 @@
       "txt:2bf22dd6275804d1",
       "img:HaaXtrzbwAAMoXo",
       "img:HacJZeebQAA1yYi",
-      "img:HadVHNjakAA_M0Z"
+      "img:HadVHNjakAA_M0Z",
+      "img:HadafOfbQAA0Lbi"
     ],
     "trades": [
-      {
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "intention",
-        "entree": 80699.7,
-        "instant": 1793138032.0,
-        "message_id": 371,
-        "tweet_id": "2115200333421170869"
-      },
       {
         "ticker": "BTC",
         "sens": "long",
@@ -764,32 +755,19 @@
         "instant": 1798172113.0,
         "message_id": 788,
         "tweet_id": "tg-10280"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": 48997.0,
+        "instant": 1798282084.0,
+        "message_id": 803,
+        "tweet_id": "2136776049170002049"
       }
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2133323832975048713",
-        "url": "https://x.com/astronomer_zero/status/2133323832975048713",
-        "image": "https://pbs.twimg.com/media/HZsWQxgbMAATH5G?format=jpg&name=orig",
-        "date": "Wed Dec 16 22:10:11 +0000 2026",
-        "texte": "$btc btc longs VI.3\n\nAlright, upper long entry level is printing. Up 1300 points ✅. TP1 here.\n\nGave you three levels (42.7k, 40k and 38k), which are prone to give a big bounce.\n\nReaction at upper level was excellent so I'm proceeding with this long.\n\nTP1 on that long on 1400 points right here right now, ideal point to TP1 for a long with a big move.\n\nHopefully, the trade goes beyond TP1 this time. This is the third time we caught one with a good reaction while it hits TP1 in a row.\n\nReason is quite simple, because 40k is at risk still so approach needs to be humble and risk managed.\n\nDoesn't m",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 42692.0,
-        "zone_entree": null,
-        "stop": 41799.8,
-        "stop_source": "chart",
-        "take_profits": [
-          44753.5
-        ],
-        "cloture_pct": null,
-        "resume": "J'ai pris ce long sur le niveau supérieur à 42.7k, qui a bien réagi comme prévu. Je sécurise un premier TP après une hausse de 1300 points.\n\nLe risque reste présent avec la menace des 40k, donc je gère mon risque prudemment tout en prenant mes profits intermédiaires.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 692</b>\nStop : <b>41 799.8</b> <i>(chart)</i>\nTP : 44 753.5 <i>(chart)</i>\n\nJ'ai pris ce long sur le niveau supérieur à 42.7k, qui a bien réagi comme prévu. Je sécurise un premier TP après une hausse de 1300 points.\n\nLe risque reste présent avec la menace des 40k, donc je gère mon risque prudemment tout en prenant mes profits intermédiaires.\n\n<a href=\"https://x.com/astronomer_zero/status/2133323832975048713\">X</a>  ·  <i>16/12/2026 a 23h10</i>",
-        "vu": 1797459058.360858
-      },
       {
         "tweet_id": "tg-10183",
         "url": "https://t.me/AstronomerZero/10183",
@@ -1595,6 +1573,26 @@
         "confiance": null,
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>48 434.5</b> <i>(chart)</i>\nStop : <b>48 087.3</b> <i>(chart)</i>\nTP : 49 300 · 49 600 · 50 224.3 <i>(chart)</i>\n\nJ'explique comment utiliser la forte correlation entre le BTC et l'ETH pour reperer de bons trades sur l'un en observant l'autre.\n\nJe montre sur ce graphique comment mes TP sur l'ETH ont coincide parfaitement avec les niveaux cles et les liquidites du BTC au meme moment.\n\n<a href=\"https://x.com/astronomer_zero/status/2136689547438445019\">X</a>  ·  <i>26/12/2026 a 06h04</i>",
         "vu": 1798261731.5220044
+      },
+      {
+        "tweet_id": "2136776049170002049",
+        "url": "https://x.com/astronomer_zero/status/2136776049170002049",
+        "image": "https://pbs.twimg.com/media/HadafOfbQAA0Lbi?format=jpg&name=orig",
+        "date": "Sat Dec 26 10:48:04 +0000 2026",
+        "texte": "$btc \n\nStarted longing here again. Win streak counter 3 with last $eth long. If successful, we will be at 4.\n\nLeverage currently is 0.8x which is on the low side given it's weekend and holiday period as stated and local levels might not be as strong.\n\nBut levels are hit, downside is low probability, upside is high probability.\n\nTo be on the right side of the trade",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": 48997,
+        "zone_entree": null,
+        "stop": 48550,
+        "stop_source": "estime",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je reprends un long ici. C'est ma tentative pour atteindre une serie de 4 trades gagnants consecutifs.\n\nJ'utilise un levier tres faible de 0.8x compte tenu du week-end et de la periode de vacances, ce qui rend les niveaux techniques potentiellement moins fiables.\n\nLes niveaux sont atteints et je considere que la probabilite d'une hausse est bien superieure a celle d'une baisse. Je me positionne pour rester du bon cote du marche.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>48 997</b> <i>(chart)</i>\nStop : <b>~48 550</b> <i>(est. 0,9 %)</i>\n\nJe reprends un long ici. C'est ma tentative pour atteindre une serie de 4 trades gagnants consecutifs.\n\nJ'utilise un levier tres faible de 0.8x compte tenu du week-end et de la periode de vacances, ce qui rend les niveaux techniques potentiellement moins fiables.\n\nLes niveaux sont atteints et je considere que la probabilite d'une hausse est bien superieure a celle d'une baisse. Je me positionne pour rester du bon cote du marche.\n\n<a href=\"https://x.com/astronomer_zero/status/2136776049170002049\">X</a>  ·  <i>26/12/2026 a 11h48</i>",
+        "vu": 1798282123.6922657
       }
     ],
     "analyses": [
