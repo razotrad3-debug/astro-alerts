@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10209",
       "2134027756883390929",
       "2134051096012451959",
       "2134098707339673762",
@@ -200,10 +199,10 @@
       "1980121781399941276",
       "1980758367372292607",
       "1981616754443919742",
-      "1982055032557297919"
+      "1982055032557297919",
+      "2136830376521679010"
     ],
     "empreintes": [
-      "img:G4WKLkwasAAlqjT",
       "img:G4dIzx7bMAAWsxn",
       "img:G4f712pagAAgNet",
       "img:G46NT4fbQAMUbXW",
@@ -402,7 +401,8 @@
       "txt:09aa65d8bce71b73",
       "img:G30MaYdW4AI2yRj",
       "img:G4AdXoKWYAAeXIx",
-      "img:G4Gjz4iWoAAjiQe"
+      "img:G4Gjz4iWoAAjiQe",
+      "txt:c5ecb544e9cf1a8d"
     ],
     "trades": [
       {
@@ -1806,6 +1806,17 @@
         "statut": "analyse",
         "resume": "J'analyse la structure actuelle du marché en comparant la configuration présente avec le mouvement précédent.\n\nJe préviens qu'il ne faut pas shorter sous la zone clé, qualifiée de 'cheese', même si le prix descend chercher de la liquidité ce week-end.\n\nJ'attends le contexte de la semaine prochaine avant de chercher de nouvelles opportunités.",
         "vu": 1798281978.249124
+      },
+      {
+        "tweet_id": "2136830376521679010",
+        "url": "https://x.com/astronomer_zero/status/2136830376521679010",
+        "image": "",
+        "date": "Sat Dec 26 14:23:56 +0000 2026",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je partage une réflexion sur les contradictions que je vois souvent chez certains investisseurs. Ils prônent le DCA comme stratégie fiable tout en étant baissiers sur le marché, ce qui est incohérent.\n\nIl est inutile de donner des conseils financiers que l'on ne suit pas soi-même. Si l'on ne croit pas assez en ses propres prédictions pour agir, il ne faut pas s'attendre à ce que les autres le fassent.",
+        "vu": 1798295479.3031669
       }
     ]
   },
