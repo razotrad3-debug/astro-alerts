@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10220",
       "tg-10221",
       "tg-10223",
       "2134874339921342767",
@@ -200,10 +199,10 @@
       "tg-10301",
       "tg-10302",
       "tg-10303",
-      "tg-10304"
+      "tg-10304",
+      "2137282574087282969"
     ],
     "empreintes": [
-      "img:HZ-ZW6NaoAAjyTZ",
       "img:HaAeGWybUAAYWzb",
       "txt:127fe8fbdd0e834a",
       "txt:d6fdce463040857a",
@@ -402,7 +401,8 @@
       "txt:0721ab2869fd4fde",
       "txt:343e6a5912ba49f3",
       "txt:7c04d8b7528ab6cc",
-      "txt:45535c139d605314"
+      "txt:45535c139d605314",
+      "txt:97ed2846dff4115b"
     ],
     "trades": [
       {
@@ -1932,6 +1932,17 @@
         "statut": "analyse",
         "resume": "Je rappelle qu'il est important de garder la tête froide, surtout lorsqu'on enchaîne les wins. \n\nLa gestion de soi après une série gagnante demande autant de discipline qu'après une série de pertes.",
         "vu": 1798401982.3327513
+      },
+      {
+        "tweet_id": "2137282574087282969",
+        "url": "https://x.com/astronomer_zero/status/2137282574087282969",
+        "image": "",
+        "date": "2026-12-27T20:21:18+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je fais le point sur ma série récente de quatre victoires consécutives et sur la psychologie du trader après une belle série.\n\nJe rappelle qu'il ne faut jamais baisser sa garde, sur-le-levier ou oublier le risque juste parce que le winrate est haut. Restez critiques et suivez strictement le plan.\n\nEncore un peu de patience, je partage le prochain trade dès que l'opportunité se présente.",
+        "vu": 1798402964.8499696
       }
     ]
   },
