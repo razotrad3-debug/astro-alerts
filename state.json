@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10211",
-      "tg-10212",
       "tg-10213",
       "tg-10214",
       "tg-10215",
@@ -200,11 +198,11 @@
       "tg-10293",
       "tg-10294",
       "tg-10295",
-      "tg-10296"
+      "tg-10296",
+      "tg-10297",
+      "tg-10298"
     ],
     "empreintes": [
-      "img:HZ2U3I_bQAEybss",
-      "img:HZ2rqonaYAAYEd7",
       "img:HZ3XZfha4AEyLXw",
       "img:HZ3vaaCbUAAWy1A",
       "img:HZ3-EXtbYAA197s",
@@ -402,7 +400,9 @@
       "txt:3748aeca41808d6f",
       "txt:cf61bb70782917d4",
       "txt:ac4ef5cd06a9e02e",
-      "txt:56a888b99afa1feb"
+      "txt:56a888b99afa1feb",
+      "txt:968062449426490e",
+      "txt:85ff161f2d455f00"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2133617679818965385",
-        "url": "https://x.com/astronomer_zero/status/2133617679818965385",
-        "image": "https://pbs.twimg.com/media/HZwh3qBaEAAhtdb?format=jpg&name=orig",
-        "date": "Thu Dec 17 17:37:50 +0000 2026",
-        "texte": "$btc btc 42.7k longs\n\n46k now, up 3500 points. TP'd some more here.\n\nAlright, the longs where we aimed to catch a bigger move, are now up 3500 points.\n\nA bigger move indeed, a trend shift, and retracing the false move down as talked about.\n\nAlso breaking that parabolic trend down which would send the market. An excellent trend shift detector.\n\nWhat a journey it has been. After 2 trades only hitting first target off 44k and hitting a BE as we dealt with late longs into our first target, the 42.7kk upper level set our record back to 4 wins without losses.\n\nAnd plan wise, calling 4 moves both up ",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 42700,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": 33,
-        "resume": "Je suis toujours en position sur mes longs ouverts plus bas. Le mouvement de fond que j'attendais s'est bien produit, validant mon scénario de retournement de tendance.\n\nJe prends des profits supplémentaires sur ce niveau, il ne me reste plus qu'un tiers de ma position initiale. Le plan se déroule parfaitement avec la reprise de la liquidité et le rebond avant les 40k.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 700</b>\n\nJe suis toujours en position sur mes longs ouverts plus bas. Le mouvement de fond que j'attendais s'est bien produit, validant mon scénario de retournement de tendance.\n\nJe prends des profits supplémentaires sur ce niveau, il ne me reste plus qu'un tiers de ma position initiale. Le plan se déroule parfaitement avec la reprise de la liquidité et le rebond avant les 40k.\n\n<a href=\"https://x.com/astronomer_zero/status/2133617679818965385\">X</a>  ·  <i>17/12/2026 a 18h37</i>",
-        "vu": 1797529124.1544194
-      },
       {
         "tweet_id": "2134098707339673762",
         "url": "https://x.com/astronomer_zero/status/2134098707339673762",
@@ -1596,6 +1576,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>48 994.1</b> <i>(chart)</i>\nStop : <b>48 618</b> <i>(chart)</i>\nTP : 49 318 · 49 942 · 50 709.9 <i>(chart)</i>\n\nJ'encaisse une partie de mes profits sur mes longs partagés en live il y a 21 heures, alors qu'ils affichent une belle progression. C'est ma quatrième win d'affilée sans aucun perdant.\n\nJe verrouille mon TP2 ici. Je considère que les shorts se positionnent beaucoup trop tôt et que le marché va aller chercher les sommets.\n\nJe partage également un aperçu du carnet d'ordres qui confirme la présence de retardataires piégés à la vente.\n\n<a href=\"https://x.com/astronomer_zero/status/2137107506094887087\">X</a>  ·  <i>27/12/2026 a 09h45</i>",
         "vu": 1798361163.1107001
+      },
+      {
+        "tweet_id": "tg-10297",
+        "url": "https://t.me/AstronomerZero/10297",
+        "image": "",
+        "date": "2026-12-27T08:46:39+00:00",
+        "texte": "44.6k longs ➡️TP1: you can thank me for the risk free ✅ ➡️TP2: PnL sharing is allowed ✅ ➡️TP3: Big win (loading): load celebrations✅",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 44600,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "J'encaisse mes premiers TP sur mes longs, le trade est desormais sans risque. Le TP2 est atteint et je profite de mes gains pendant que le TP3 se prepare.\n\nLa structure reste tres haussiere et je laisse courir le reste de ma position pour aller chercher les objectifs superieurs.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>44 600</b>\n\nJ'encaisse mes premiers TP sur mes longs, le trade est desormais sans risque. Le TP2 est atteint et je profite de mes gains pendant que le TP3 se prepare.\n\nLa structure reste tres haussiere et je laisse courir le reste de ma position pour aller chercher les objectifs superieurs.\n\n<a href=\"https://t.me/AstronomerZero/10297\">X</a>  ·  <i>27/12/2026 a 09h46</i>",
+        "vu": 1798361255.9241974
       }
     ],
     "analyses": [
