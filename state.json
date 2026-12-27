@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10214",
       "tg-10215",
       "tg-10217",
       "tg-10218",
@@ -200,10 +199,10 @@
       "tg-10296",
       "tg-10297",
       "tg-10298",
-      "2137144265683939677"
+      "2137144265683939677",
+      "2137156500300918942"
     ],
     "empreintes": [
-      "img:HZ3vaaCbUAAWy1A",
       "img:HZ3-EXtbYAA197s",
       "img:HZ4vi3wbsAA7M1H",
       "img:HZ5a9mOaQAASCPk",
@@ -402,7 +401,8 @@
       "txt:56a888b99afa1feb",
       "txt:968062449426490e",
       "txt:85ff161f2d455f00",
-      "img:HaioquAbQAAhhSL"
+      "img:HaioquAbQAAhhSL",
+      "img:Hai0gHNaMAALKsm"
     ],
     "trades": [
       {
@@ -1855,6 +1855,17 @@
         "statut": "analyse",
         "resume": "J'observe les tentatives de short des autres traders pendant que je réussis à attraper le point bas.\n\nJe reste positionné sur mon trade en profit.",
         "vu": 1798361220.2377462
+      },
+      {
+        "tweet_id": "2137156500300918942",
+        "url": "https://x.com/astronomer_zero/status/2137156500300918942",
+        "image": "https://pbs.twimg.com/media/Hai0gHNaMAALKsm?format=jpg&name=orig",
+        "date": "Sun Dec 27 11:59:50 +0000 2026",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je partage une fable sur le marché, montrant comment beaucoup ont cherché à short trop tôt alors que la liquidité et le véritable objectif se situaient plus haut au-dessus des résistances.\n\nLe graphique en 2h illustre bien cette idée avec des niveaux clés comme le 42.7k long et les zones de \"cheese\" plus haut.",
+        "vu": 1798372897.2769005
       }
     ]
   },
