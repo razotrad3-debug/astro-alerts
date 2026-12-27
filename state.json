@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10217",
-      "tg-10218",
       "2134773053418823685",
       "2134781065734873417",
       "2134793145418412192",
@@ -200,11 +198,11 @@
       "tg-10298",
       "2137144265683939677",
       "2137156500300918942",
-      "2137250641617784861"
+      "2137250641617784861",
+      "tg-10299",
+      "2137278026413129748"
     ],
     "empreintes": [
-      "img:HZ4vi3wbsAA7M1H",
-      "img:HZ5a9mOaQAASCPk",
       "txt:047f36bdd5d31247",
       "img:HZ7jGG8acAA0Apd",
       "img:HZ7l3P7boAACz2q",
@@ -402,7 +400,9 @@
       "txt:85ff161f2d455f00",
       "img:HaioquAbQAAhhSL",
       "img:Hai0gHNaMAALKsm",
-      "txt:478f25d41e314482"
+      "txt:478f25d41e314482",
+      "txt:614bc45aea109bbe",
+      "txt:47cae9f06c8214c7"
     ],
     "trades": [
       {
@@ -1866,6 +1866,28 @@
         "statut": "analyse",
         "resume": "Je partage une fable sur le marché, montrant comment beaucoup ont cherché à short trop tôt alors que la liquidité et le véritable objectif se situaient plus haut au-dessus des résistances.\n\nLe graphique en 2h illustre bien cette idée avec des niveaux clés comme le 42.7k long et les zones de \"cheese\" plus haut.",
         "vu": 1798372897.2769005
+      },
+      {
+        "tweet_id": "tg-10299",
+        "url": "https://t.me/AstronomerZero/10299",
+        "image": "",
+        "date": "2026-12-27T20:03:26+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je fais tourner ma série avec quatre wins au compteur. Je laisse mon plan se dérouler tranquillement sans forcer.\n\nLe trade suit son cours comme prévu, il n'y a plus qu'à laisser faire le marché.",
+        "vu": 1798401827.7043316
+      },
+      {
+        "tweet_id": "2137278026413129748",
+        "url": "https://x.com/astronomer_zero/status/2137278026413129748",
+        "image": "",
+        "date": "Sun Dec 27 20:02:44 +0000 2026",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je fais le point sur ma série en cours avec quatre wins consécutifs, dont mon long d'hier pris à 49k et poussé jusqu'au TP2 à 50k. Je rappelle l'importance de garder la tête froide malgré les séries gagnantes pour éviter le piège de l'arrogance.\n\nJe patiente avant de repartir à l'attaque. Le prochain trade viert en temps voulu, sans précipitation ni excès de confiance.",
+        "vu": 1798401840.2886033
       }
     ]
   },
