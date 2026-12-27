@@ -1,10 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2134500879978135889",
-      "2134594189149208659",
-      "2134740824797937821",
-      "tg-10210",
       "tg-10211",
       "tg-10212",
       "tg-10213",
@@ -200,13 +196,13 @@
       "1985828599258366279",
       "1987080148408279325",
       "1987656589478871342",
-      "2137107506094887087"
+      "2137107506094887087",
+      "tg-10293",
+      "tg-10294",
+      "tg-10295",
+      "tg-10296"
     ],
     "empreintes": [
-      "txt:a9cd5562bcd0824c",
-      "txt:bd882b63638fbf66",
-      "txt:9223cb640f89ce2f",
-      "img:HZzw4nxa4AAHL41",
       "img:HZ2U3I_bQAEybss",
       "img:HZ2rqonaYAAYEd7",
       "img:HZ3XZfha4AEyLXw",
@@ -402,7 +398,11 @@
       "img:G48T5-Yb0AAk8o7",
       "img:G5OCkCwbwAAAAi4",
       "img:G5WEhFYboAAbtSt",
-      "img:HaiH1UiaYAAU6BU"
+      "img:HaiH1UiaYAAU6BU",
+      "txt:3748aeca41808d6f",
+      "txt:cf61bb70782917d4",
+      "txt:ac4ef5cd06a9e02e",
+      "txt:56a888b99afa1feb"
     ],
     "trades": [
       {
@@ -1818,6 +1818,39 @@
         "statut": "analyse",
         "resume": "Je partage une réflexion sur les contradictions que je vois souvent chez certains investisseurs. Ils prônent le DCA comme stratégie fiable tout en étant baissiers sur le marché, ce qui est incohérent.\n\nIl est inutile de donner des conseils financiers que l'on ne suit pas soi-même. Si l'on ne croit pas assez en ses propres prédictions pour agir, il ne faut pas s'attendre à ce que les autres le fassent.",
         "vu": 1798295479.3031669
+      },
+      {
+        "tweet_id": "tg-10293",
+        "url": "https://t.me/AstronomerZero/10293",
+        "image": "",
+        "date": "2026-12-27T08:45:38+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Le TP2 est touché et le trade progresse bien de 1.6%. \n\nJe continue de gérer ma position en cours sans ouvrir de nouveau trade pour l'instant.",
+        "vu": 1798361199.5467875
+      },
+      {
+        "tweet_id": "tg-10295",
+        "url": "https://t.me/AstronomerZero/10295",
+        "image": "",
+        "date": "2026-12-27T08:45:51+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "J'enchaîne une série de quatre trades gagnants d'affilée.\n\nLe momentum est bon et la dynamique actuelle se maintient bien.",
+        "vu": 1798361212.9789798
+      },
+      {
+        "tweet_id": "tg-10296",
+        "url": "https://t.me/AstronomerZero/10296",
+        "image": "",
+        "date": "2026-12-27T08:45:58+00:00",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "analyse",
+        "resume": "J'observe les tentatives de short des autres traders pendant que je réussis à attraper le point bas.\n\nJe reste positionné sur mon trade en profit.",
+        "vu": 1798361220.2377462
       }
     ]
   },
