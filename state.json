@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2134483151028437453",
       "2134500879978135889",
       "2134594189149208659",
       "2134740824797937821",
@@ -200,10 +199,10 @@
       "1985684822711550228",
       "1985828599258366279",
       "1987080148408279325",
-      "1987656589478871342"
+      "1987656589478871342",
+      "2137107506094887087"
     ],
     "empreintes": [
-      "txt:b04be063ff85c720",
       "txt:a9cd5562bcd0824c",
       "txt:bd882b63638fbf66",
       "txt:9223cb640f89ce2f",
@@ -402,7 +401,8 @@
       "img:G46NT4fbQAMUbXW",
       "img:G48T5-Yb0AAk8o7",
       "img:G5OCkCwbwAAAAi4",
-      "img:G5WEhFYboAAbtSt"
+      "img:G5WEhFYboAAbtSt",
+      "img:HaiH1UiaYAAU6BU"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2133446602576822479",
-        "url": "https://x.com/astronomer_zero/status/2133446602576822479",
-        "image": "https://pbs.twimg.com/media/HZuGP-fasAA1Y1W?format=jpg&name=orig",
-        "date": "Thu Dec 17 06:18:02 +0000 2026",
-        "texte": "$btc - daily masterplan update\n\nQuick update on the zoomed-out look.\n\nAfter taking some trades on the bread-and-butter hourly timeframe like we have been doing, it's always good to go back to a zoomed-out look on the bellwether chart, which is the daily (always).\n\nNothing has changed on that plan pretty much, but just reminding you how it helps you understand when and why I go for smaller moves at times, and bigger moves at other times, why I look for shorts only first, and now for longs only next.\n\nWithin the uptrend after the low, we shorted a few small move shorts, and you can see how I dre",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 42700,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Je fais le point sur mon plan de trading global en daily. Après avoir enchaîné plusieurs trades sur des unités de temps plus courtes, je rappelle que ma stratégie repose sur une vision macro qui justifie mes entrées.\n\nJe suis actuellement en position long, initiée sur les 42.7k. Le trade a déjà atteint mon TP2 et je maintiens ma série de victoires en cours.\n\nJe m'attends à un rebond significatif à partir de cette zone avant de viser plus haut, malgré la possibilité d'un retour vers les 40k. Je reste confiant dans ce scénario de 'bears demise' qui devrait marquer la fin de la pression vendeuse.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 700</b>\n\nJe fais le point sur mon plan de trading global en daily. Après avoir enchaîné plusieurs trades sur des unités de temps plus courtes, je rappelle que ma stratégie repose sur une vision macro qui justifie mes entrées.\n\nJe suis actuellement en position long, initiée sur les 42.7k. Le trade a déjà atteint mon TP2 et je maintiens ma série de victoires en cours.\n\nJe m'attends à un rebond significatif à partir de cette zone avant de viser plus haut, malgré la possibilité d'un retour vers les 40k. Je reste confiant dans ce scénario de 'bears demise' qui devrait marquer la fin de la pression vendeuse.\n\n<a href=\"https://x.com/astronomer_zero/status/2133446602576822479\">X</a>  ·  <i>17/12/2026 a 07h18</i>",
-        "vu": 1797488343.9366453
-      },
       {
         "tweet_id": "2133617679818965385",
         "url": "https://x.com/astronomer_zero/status/2133617679818965385",
@@ -1592,6 +1572,30 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 700</b> <i>(chart)</i>\n\nJe suis toujours en position sur mon long ouvert à 42.7k, mais il ne me reste plus que 10% de la taille initiale. Je traite ce trade comme une opportunité locale de court terme et non comme un mouvement majeur.\n\nJe reste prudent car ma vision sur les unités de temps supérieures devient baissière. Je prends mes TP rapidement car je ne souhaite pas conserver ces longs sur la durée dans le contexte actuel du marché.\n\n<a href=\"https://x.com/astronomer_zero/status/2136839075512623508\">X</a>  ·  <i>26/12/2026 a 15h58</i>",
         "vu": 1798297287.3379729
+      },
+      {
+        "tweet_id": "2137107506094887087",
+        "url": "https://x.com/astronomer_zero/status/2137107506094887087",
+        "image": "https://pbs.twimg.com/media/HaiH1UiaYAAU6BU?format=jpg&name=orig",
+        "date": "Sun Dec 27 08:45:09 +0000 2026",
+        "texte": "$btc late longs.\n\nUp 2.2RR, 1.6%✅ 4 wins in a row\n\nAlright, longs I shared 21 hours ago, in live time, once again, up and printing.\n\nUp 1.6%, up 2.2RR. No trade up that much should ever end up in a loss.\n\nI locked in my TP2 here, with the premise, that the highs are coming, people who are shorting, are shorting too early.\n\nI also added my a basic outlook on the order flow, seeing a clear picture of late shorts I talked about in a reply somewhere.\n\nGood times in the office. 4 wins without losing with everything shared live, enjoy.",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 48994.1,
+        "zone_entree": null,
+        "stop": 48618.0,
+        "stop_source": "chart",
+        "take_profits": [
+          49318.0,
+          49942.0,
+          50709.9
+        ],
+        "cloture_pct": null,
+        "resume": "J'encaisse une partie de mes profits sur mes longs partagés en live il y a 21 heures, alors qu'ils affichent une belle progression. C'est ma quatrième win d'affilée sans aucun perdant.\n\nJe verrouille mon TP2 ici. Je considère que les shorts se positionnent beaucoup trop tôt et que le marché va aller chercher les sommets.\n\nJe partage également un aperçu du carnet d'ordres qui confirme la présence de retardataires piégés à la vente.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>48 994.1</b> <i>(chart)</i>\nStop : <b>48 618</b> <i>(chart)</i>\nTP : 49 318 · 49 942 · 50 709.9 <i>(chart)</i>\n\nJ'encaisse une partie de mes profits sur mes longs partagés en live il y a 21 heures, alors qu'ils affichent une belle progression. C'est ma quatrième win d'affilée sans aucun perdant.\n\nJe verrouille mon TP2 ici. Je considère que les shorts se positionnent beaucoup trop tôt et que le marché va aller chercher les sommets.\n\nJe partage également un aperçu du carnet d'ordres qui confirme la présence de retardataires piégés à la vente.\n\n<a href=\"https://x.com/astronomer_zero/status/2137107506094887087\">X</a>  ·  <i>27/12/2026 a 09h45</i>",
+        "vu": 1798361163.1107001
       }
     ],
     "analyses": [
