@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10223",
       "2134874339921342767",
       "2134917932560134491",
       "2134960089387991051",
@@ -200,10 +199,10 @@
       "tg-10303",
       "tg-10304",
       "2137282574087282969",
-      "2137347686416499198"
+      "2137347686416499198",
+      "2137454633161224433"
     ],
     "empreintes": [
-      "txt:127fe8fbdd0e834a",
       "txt:d6fdce463040857a",
       "txt:674987896921e3cd",
       "txt:17dee6a87074cf30",
@@ -402,7 +401,8 @@
       "txt:7c04d8b7528ab6cc",
       "txt:45535c139d605314",
       "txt:97ed2846dff4115b",
-      "txt:bf8e38a0ef302a68"
+      "txt:bf8e38a0ef302a68",
+      "img:HanDjYlbAAAJOBj"
     ],
     "trades": [
       {
@@ -1954,6 +1954,17 @@
         "statut": "analyse",
         "resume": "Je partage mes conseils pour rester critique face aux contenus financiers sur les réseaux sociaux. La plupart des preuves de résultats affichées sont manipulées ou sélectives.\n\nLa transparence et un historique complet sont essentiels. Sans détails sur l'exécution réelle, une stratégie claire ou un suivi rigoureux, il faut se méfier des annonces de gains ou des captures d'écran isolées.",
         "vu": 1798418462.3537004
+      },
+      {
+        "tweet_id": "2137454633161224433",
+        "url": "https://x.com/astronomer_zero/status/2137454633161224433",
+        "image": "https://pbs.twimg.com/media/HanDjYlbAAAJOBj?format=jpg&name=orig",
+        "date": "Mon Dec 28 07:44:31 +0000 2026",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je fais le point sur mes derniers longs qui ont bien joué leur rôle malgré un TP légèrement anticipé par rapport au target final.\n\nJe garde du cash et je ralentis la fréquence pour me préparer au gros mouvement à venir, dont je ne dévoile pas encore le sens exact.\n\nJe partagerai l'entrée, le stop et les TP en amont dès que mon setup sera prêt, patience.",
+        "vu": 1798443968.4971108
       }
     ]
   },
