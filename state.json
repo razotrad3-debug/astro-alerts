@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2134989762243232132",
       "2135119514346180928",
       "2135136286226911570",
       "tg-10226",
@@ -200,10 +199,10 @@
       "2137459284665663962",
       "2137495558520750263",
       "2137528483106705410",
-      "2137529765624184980"
+      "2137529765624184980",
+      "2137544038794563681"
     ],
     "empreintes": [
-      "img:HaA7WJGagAAbRWl",
       "img:HaBCYWaboAAsWs-",
       "img:HaBOFxPaUAAOB3P",
       "img:HaCV3QkaYAAyQGH",
@@ -402,7 +401,8 @@
       "img:HanF6NiaEAEp4ei",
       "txt:d3b62943fcbec5f1",
       "img:HaoDR_vbkAAbP5S",
-      "txt:8b631a02f9fcd1d7"
+      "txt:8b631a02f9fcd1d7",
+      "img:HaoUo2qaYAAQd3H"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2134196102979272924",
-        "url": "https://x.com/astronomer_zero/status/2134196102979272924",
-        "image": "https://pbs.twimg.com/media/HZ4vi3wbsAA7M1H?format=jpg&name=orig",
-        "date": "Sat Dec 19 07:56:17 +0000 2026",
-        "texte": "$btc btc long compounds\n\nAlright, TP2 filled for me here, up a good 1.7 RR. \n\nGood to see strength continue.\n\nAnd so where this long seemed late, it still offered a good move so far especially within lowered weekend volatility.\n\nA tighter trade indeed, therefore tighter initial management, which I likely look to expand once we exit the weekend price action.\n\nBut for now, any 700 point move = a 1400 point move in weekly pa, which is also why my inval is halved in displacement coverage.\n\nGood gain none the less. Small moves, big moves, late longs, early longs. A good system adjusts for all.\n\nClo",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": 50,
-        "resume": "Je prends mes profits sur mon TP2 avec un bon risk-reward.\n\nJe cloture la majorite de ma position tout en gardant un runner pour la suite du weekend.\n\nJe coupe mes ecrans pour le reste du weekend avec mes alertes en place.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe prends mes profits sur mon TP2 avec un bon risk-reward.\n\nJe cloture la majorite de ma position tout en gardant un runner pour la suite du weekend.\n\nJe coupe mes ecrans pour le reste du weekend avec mes alertes en place.\n\n<a href=\"https://x.com/astronomer_zero/status/2134196102979272924\">X</a>  ·  <i>19/12/2026 a 08h56</i>",
-        "vu": 1797667035.2820942
-      },
       {
         "tweet_id": "2134500879978135889",
         "url": "https://x.com/astronomer_zero/status/2134500879978135889",
@@ -1600,6 +1580,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>48 087.3</b> <i>(chart)</i>\nStop : <b>~47 650</b> <i>(est. 0,9 %)</i>\n\nJe prends un nouveau long ici et maintenant pour tenter ma cinquième victoire consécutive sans aucune perte.\n\nLe prix a atteint ma POI locale et mon GP, validant ma zone d'entrée après la purge de liquidité. Je commence avec un levier prudent de 0.9x en raison de la configuration.\n\nJe vais prendre mes profits par paliers en chemin, en surveillant des niveaux clés comme l'ouverture hebdomadaire et les anciens mèches.\n\n<a href=\"https://x.com/astronomer_zero/status/2137528483106705410\">X</a>  ·  <i>28/12/2026 a 13h37</i>",
         "vu": 1798461962.5811043
+      },
+      {
+        "tweet_id": "2137544038794563681",
+        "url": "https://x.com/astronomer_zero/status/2137544038794563681",
+        "image": "https://pbs.twimg.com/media/HaoUo2qaYAAQd3H?format=jpg&name=orig",
+        "date": "Mon Dec 28 13:39:47 +0000 2026",
+        "texte": "$btc longs \n\nNice first push. Up 1.6%. TP1 here.✅\n\nAlright, nice, big green hourly candle and a 1% move about an hour after I shared long.\n\nShorts into the ground of the move slowly closing at a loss as well pushing price higher off my POI.\n\nNow already over halfway to first main inflexion region into my old liquidity level.\n\nUp 1.6%, a perfect spot for a first TP, following my slower TP strategy where I TP'd earlier (under 1% move), on my last long which aimed for a smaller move (since it was a late long).\n\nGood day of trading for me, still largely focused on longs (90%) until the end of the ",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je prends un premier TP sur mes longs après une belle impulsion de 1.6% sur cette bougie horaire.\n\nJe reste principalement positionné à l'achat pour cette fin d'année, même si je commence doucement à réduire mon exposition en attendant le grand mouvement.\n\nJ'attends la session de New York pour voir comment le prix réagit sur les niveaux intermédiaires.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe prends un premier TP sur mes longs après une belle impulsion de 1.6% sur cette bougie horaire.\n\nJe reste principalement positionné à l'achat pour cette fin d'année, même si je commence doucement à réduire mon exposition en attendant le grand mouvement.\n\nJ'attends la session de New York pour voir comment le prix réagit sur les niveaux intermédiaires.\n\n<a href=\"https://x.com/astronomer_zero/status/2137544038794563681\">X</a>  ·  <i>28/12/2026 a 14h39</i>",
+        "vu": 1798465262.6760929
       }
     ],
     "analyses": [
