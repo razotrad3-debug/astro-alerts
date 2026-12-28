@@ -1,10 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2135119514346180928",
-      "2135136286226911570",
-      "tg-10226",
-      "tg-10227",
       "tg-10228",
       "2135204001369268656",
       "tg-10229",
@@ -200,12 +196,13 @@
       "2137495558520750263",
       "2137528483106705410",
       "2137529765624184980",
-      "2137544038794563681"
+      "2137544038794563681",
+      "tg-10306",
+      "tg-10308",
+      "tg-10309",
+      "tg-10310"
     ],
     "empreintes": [
-      "img:HaBCYWaboAAsWs-",
-      "img:HaBOFxPaUAAOB3P",
-      "img:HaCV3QkaYAAyQGH",
       "txt:731d04eac2ea097d",
       "txt:cbe3c8e44905e0c1",
       "img:HaCYzQdaEAAKI3_",
@@ -402,7 +399,10 @@
       "txt:d3b62943fcbec5f1",
       "img:HaoDR_vbkAAbP5S",
       "txt:8b631a02f9fcd1d7",
-      "img:HaoUo2qaYAAQd3H"
+      "img:HaoUo2qaYAAQd3H",
+      "txt:896ed481960e3211",
+      "txt:cd7959e523dfdaf1",
+      "txt:827ed369fc85a074"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2134500879978135889",
-        "url": "https://x.com/astronomer_zero/status/2134500879978135889",
-        "image": "https://pbs.twimg.com/media/HZ9FGpqaEAAUL5Z?format=jpg&name=orig",
-        "date": "Sun Dec 20 04:07:21 +0000 2026",
-        "texte": "$Btc btc\n\nLong compound I secured ✅ Time for long II ⌛\n\nAlright, I presented the long of Saturday, which gave us a nice 700$ move on a weekend. Which is the equivalent of a 1400$ move during the week.\n\nNext, I posted how we likely see another squeeze and prepare for the stops to get taken out, 7m later, we had the squeeze and a good chunk of that liquidity is erased, causing this drop.\n\nBut imo, we haven't squeezed out all high timeframe shorts.\n\nAnd so next, I believe we are ready to position for another long, where the stops get taken out in the course of next week imo.\n\nSo scaling in this l",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Je prends mes profits sur mon premier long du weekend après un beau mouvement, et je commence à accumuler pour le deuxième long.\n\nJe réduis mon levier à 1.15x pour gérer au mieux l'imprévisibilité du weekend et la consolidation en cours.\n\nJe m'attends à ce que le marché nettoie les derniers shorts avant de repartir.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b>\n\nJe prends mes profits sur mon premier long du weekend après un beau mouvement, et je commence à accumuler pour le deuxième long.\n\nJe réduis mon levier à 1.15x pour gérer au mieux l'imprévisibilité du weekend et la consolidation en cours.\n\nJe m'attends à ce que le marché nettoie les derniers shorts avant de repartir.\n\n<a href=\"https://x.com/astronomer_zero/status/2134500879978135889\">X</a>  ·  <i>20/12/2026 a 05h07</i>",
-        "vu": 1797740160.063075
-      },
       {
         "tweet_id": "2134740824797937821",
         "url": "https://x.com/astronomer_zero/status/2134740824797937821",
@@ -1600,6 +1580,26 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe prends un premier TP sur mes longs après une belle impulsion de 1.6% sur cette bougie horaire.\n\nJe reste principalement positionné à l'achat pour cette fin d'année, même si je commence doucement à réduire mon exposition en attendant le grand mouvement.\n\nJ'attends la session de New York pour voir comment le prix réagit sur les niveaux intermédiaires.\n\n<a href=\"https://x.com/astronomer_zero/status/2137544038794563681\">X</a>  ·  <i>28/12/2026 a 14h39</i>",
         "vu": 1798465262.6760929
+      },
+      {
+        "tweet_id": "tg-10306",
+        "url": "https://t.me/AstronomerZero/10306",
+        "image": "",
+        "date": "2026-12-28T13:40:42+00:00",
+        "texte": "49k late longs ➡️TP1: you can thank me for the risk free ✅ ➡️TP2: PnL sharing is allowed ✅ ➡️TP3: Big win (loading): load celebrations⏳",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 49000,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je prends mes profits sur mes longs ouverts plus bas. Le premier objectif est atteint et je sécurise le trade sans risque.\n\nLe deuxième TP valide de beaux gains, et je prépare la suite pour aller chercher le gros objectif.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>49 000</b>\n\nJe prends mes profits sur mes longs ouverts plus bas. Le premier objectif est atteint et je sécurise le trade sans risque.\n\nLe deuxième TP valide de beaux gains, et je prépare la suite pour aller chercher le gros objectif.\n\n<a href=\"https://t.me/AstronomerZero/10306\">X</a>  ·  <i>28/12/2026 a 14h40</i>",
+        "vu": 1798465303.217673
       }
     ],
     "analyses": [
@@ -1998,6 +1998,28 @@
         "statut": "analyse",
         "resume": "Je reduis mon exposition et ma taille de position d'environ un tiers en cette fin d'annee, en attendant de me positionner sur le grand mouvement majeur.\n\nJe garde un oeil sur les opportunites intermédiaires tout en preservant mon capital pour la suite du range.",
         "vu": 1798461971.090496
+      },
+      {
+        "tweet_id": "tg-10308",
+        "url": "https://t.me/AstronomerZero/10308",
+        "image": "",
+        "date": "2026-12-28T13:41:19+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prépare mon cinquième trade de la série.\n\nJe reste à l'affût des prochaines opportunités sur le marché.",
+        "vu": 1798465310.9141073
+      },
+      {
+        "tweet_id": "tg-10310",
+        "url": "https://t.me/AstronomerZero/10310",
+        "image": "",
+        "date": "2026-12-28T13:41:32+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prends une partie de mes profits sur le TP1.\n\nJe sécurise une tranche de la position pendant que le mouvement se développe.",
+        "vu": 1798465324.441026
       }
     ]
   },
