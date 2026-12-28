@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10231",
       "tg-10233",
       "2135475166880936190",
       "tg-10234",
@@ -200,10 +199,10 @@
       "2137545119998054907",
       "tg-10313",
       "tg-10314",
-      "2137659933483225132"
+      "2137659933483225132",
+      "2137696037339058219"
     ],
     "empreintes": [
-      "img:HaDl39CbYAEgF2e",
       "img:HaDrYtVbwAAK1mN",
       "img:HaEBDA9aYAAyjwm",
       "img:HaF0t9zaQAAa1Io",
@@ -402,7 +401,8 @@
       "txt:13e1e4aa1d24957f",
       "txt:562b64c6482a841c",
       "txt:d0aa24b32231fea7",
-      "txt:5fea8fec5bed4913"
+      "txt:5fea8fec5bed4913",
+      "img:HaqdqTnbUAAKJQu"
     ],
     "trades": [
       {
@@ -2031,6 +2031,17 @@
         "statut": "analyse",
         "resume": "Je fais le bilan des concepts que j'ai partagés publiquement avec vous jusqu'ici. Je suis curieux de savoir quel est votre favori parmi cette liste.\n\nDites-moi ce que vous préférez et pourquoi dans les commentaires.",
         "vu": 1798493477.9846807
+      },
+      {
+        "tweet_id": "2137696037339058219",
+        "url": "https://x.com/astronomer_zero/status/2137696037339058219",
+        "image": "https://pbs.twimg.com/media/HaqdqTnbUAAKJQu?format=jpg&name=orig",
+        "date": "Mon Dec 28 23:43:46 +0000 2026",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "analyse",
+        "resume": "Je fais le bilan de mes derniers trades sur le graphique avec une transparence totale, en montrant tous les mouvements de ces dernieres semaines.\n\nJe suis actuellement positionne sur un nouveau long dans le cadre de ma strategie.\n\nJe prepare de jolis mouvements a venir et je me focalise desormais sur un trade majeur qui depassera tout ce qu'on a vu jusqu'ici.",
+        "vu": 1798501560.3311062
       }
     ]
   },
