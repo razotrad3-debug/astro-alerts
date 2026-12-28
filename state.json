@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2134874339921342767",
       "2134917932560134491",
       "2134960089387991051",
       "2134965065904488854",
@@ -200,10 +199,10 @@
       "tg-10304",
       "2137282574087282969",
       "2137347686416499198",
-      "2137454633161224433"
+      "2137454633161224433",
+      "2137459284665663962"
     ],
     "empreintes": [
-      "txt:d6fdce463040857a",
       "txt:674987896921e3cd",
       "txt:17dee6a87074cf30",
       "txt:91a15ac15946ea46",
@@ -402,7 +401,8 @@
       "txt:45535c139d605314",
       "txt:97ed2846dff4115b",
       "txt:bf8e38a0ef302a68",
-      "img:HanDjYlbAAAJOBj"
+      "img:HanDjYlbAAAJOBj",
+      "img:HanF6NiaEAEp4ei"
     ],
     "trades": [
       {
@@ -1965,6 +1965,17 @@
         "statut": "analyse",
         "resume": "Je fais le point sur mes derniers longs qui ont bien joué leur rôle malgré un TP légèrement anticipé par rapport au target final.\n\nJe garde du cash et je ralentis la fréquence pour me préparer au gros mouvement à venir, dont je ne dévoile pas encore le sens exact.\n\nJe partagerai l'entrée, le stop et les TP en amont dès que mon setup sera prêt, patience.",
         "vu": 1798443968.4971108
+      },
+      {
+        "tweet_id": "2137459284665663962",
+        "url": "https://x.com/astronomer_zero/status/2137459284665663962",
+        "image": "https://pbs.twimg.com/media/HanF6NiaEAEp4ei?format=jpg&name=orig",
+        "date": "Mon Dec 28 08:03:00 +0000 2026",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je fais le point sur mon plan macro en timeframe journalier. Mes trades intraday sont terminés, et je n'ai toujours pas pris position pour le fameux 'big move 4'.\n\nLa baisse actuelle ne correspond pas au grand mouvement que j'attends. Je patiente pour le grand mouvement de plus de 20%, qui prendra le temps de se construire avant une véritable opportunité d'entrée.",
+        "vu": 1798445017.4664373
       }
     ]
   },
