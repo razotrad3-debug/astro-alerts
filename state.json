@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2134960089387991051",
-      "2134965065904488854",
       "2134989762243232132",
       "2135119514346180928",
       "2135136286226911570",
@@ -200,11 +198,11 @@
       "2137347686416499198",
       "2137454633161224433",
       "2137459284665663962",
-      "2137495558520750263"
+      "2137495558520750263",
+      "2137528483106705410",
+      "2137529765624184980"
     ],
     "empreintes": [
-      "txt:17dee6a87074cf30",
-      "txt:91a15ac15946ea46",
       "img:HaA7WJGagAAbRWl",
       "img:HaBCYWaboAAsWs-",
       "img:HaBOFxPaUAAOB3P",
@@ -402,18 +400,11 @@
       "txt:bf8e38a0ef302a68",
       "img:HanDjYlbAAAJOBj",
       "img:HanF6NiaEAEp4ei",
-      "txt:d3b62943fcbec5f1"
+      "txt:d3b62943fcbec5f1",
+      "img:HaoDR_vbkAAbP5S",
+      "txt:8b631a02f9fcd1d7"
     ],
     "trades": [
-      {
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": 79733.5,
-        "instant": 1793249213.0,
-        "message_id": 377,
-        "tweet_id": "2115666659218497593"
-      },
       {
         "ticker": "BTC",
         "sens": "short",
@@ -764,30 +755,19 @@
         "instant": 1798282084.0,
         "message_id": 803,
         "tweet_id": "2136776049170002049"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": 48087.3,
+        "instant": 1798461478.0,
+        "message_id": 825,
+        "tweet_id": "2137528483106705410"
       }
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2134126989808431260",
-        "url": "https://x.com/astronomer_zero/status/2134126989808431260",
-        "image": "https://pbs.twimg.com/media/HZ3vaaCbUAAWy1A?format=jpg&name=orig",
-        "date": "Sat Dec 19 03:21:39 +0000 2026",
-        "texte": "$btc btc 42.7k longs\n\nCompounded 42.7k longs here.\n\nSo countertrend short didn't work and we're seeing good local strength.\n\nOnly countertrend play I cared about not working can be seen as strength here, so decided to scale a late compound on the long here on the same account. Adding back in the portion I took out at 4.7 RR TP (so in dollar value it's 4.7x larger than the initial risk for that portion) at 300 points higher.\n\nEssentially a scale back into the price-point where my last short was invalidated at the same time.\n\nNot my usual play where I typically buy my frame worked levels into fe",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": 46720.2,
-        "zone_entree": null,
-        "stop": 46300,
-        "stop_source": "estime",
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Le short contre-tendance a échoué et la force locale se confirme. Je renforce mes positions acheteuses en augmentant mon exposition sur ce mouvement.\n\nJe reprends la taille allégée plus tôt pour surfer sur la dynamique haussière du week-end. Deux longs sont désormais actifs sur le compte pour viser la continuation.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>46 720.2</b> <i>(chart)</i>\nStop : <b>~46 300</b> <i>(est. 0,9 %)</i>\n\nLe short contre-tendance a échoué et la force locale se confirme. Je renforce mes positions acheteuses en augmentant mon exposition sur ce mouvement.\n\nJe reprends la taille allégée plus tôt pour surfer sur la dynamique haussière du week-end. Deux longs sont désormais actifs sur le compte pour viser la continuation.\n\n<a href=\"https://x.com/astronomer_zero/status/2134126989808431260\">X</a>  ·  <i>19/12/2026 a 04h21</i>",
-        "vu": 1797651072.1033223
-      },
       {
         "tweet_id": "2134196102979272924",
         "url": "https://x.com/astronomer_zero/status/2134196102979272924",
@@ -1600,6 +1580,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>48 994.1</b>\nStop : <b>48 618</b> <i>(chart)</i>\nTP : 49 300 · 50 000 · 50 709.9\n\nMes longs se déroulent comme prévu après un test propre de mon point d'entrée.\n\nLe marché est venu retester mon niveau avant de repartir chercher mes TP successifs, ce qui illustre parfaitement pourquoi il ne faut jamais déplacer son stop à break-even.\n\nLes entrées institutionnelles nécessitent de la respiration et se font chahuter avant de payer.\n\n<a href=\"https://x.com/astronomer_zero/status/2137144265683939677\">X</a>  ·  <i>27/12/2026 a 12h11</i>",
         "vu": 1798370171.8215284
+      },
+      {
+        "tweet_id": "2137528483106705410",
+        "url": "https://x.com/astronomer_zero/status/2137528483106705410",
+        "image": "https://pbs.twimg.com/media/HaoDR_vbkAAbP5S?format=jpg&name=orig",
+        "date": "Mon Dec 28 12:37:58 +0000 2026",
+        "texte": "$btc longs \n\nSell high, buy back low. Took the next long right here right now.\n\nCan we get 5 wins in a row?\n\nAlright, time for trade #5. Where we closed off TP2 of last long, a late long that is, during a weekend period, projecting a smaller move according.\n\nBut, still worth taking, even if final target was less likely, simply due to the liquidity structure and plenty of intermediary targets.\n\nWith 2 targets hit, and the third and final target indeed being front run so far, we still received the win, and are now finally getting our weekly context open.\n\nI talked about awaiting this weekly cont",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": 48087.3,
+        "zone_entree": null,
+        "stop": 47650,
+        "stop_source": "estime",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je prends un nouveau long ici et maintenant pour tenter ma cinquième victoire consécutive sans aucune perte.\n\nLe prix a atteint ma POI locale et mon GP, validant ma zone d'entrée après la purge de liquidité. Je commence avec un levier prudent de 0.9x en raison de la configuration.\n\nJe vais prendre mes profits par paliers en chemin, en surveillant des niveaux clés comme l'ouverture hebdomadaire et les anciens mèches.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>48 087.3</b> <i>(chart)</i>\nStop : <b>~47 650</b> <i>(est. 0,9 %)</i>\n\nJe prends un nouveau long ici et maintenant pour tenter ma cinquième victoire consécutive sans aucune perte.\n\nLe prix a atteint ma POI locale et mon GP, validant ma zone d'entrée après la purge de liquidité. Je commence avec un levier prudent de 0.9x en raison de la configuration.\n\nJe vais prendre mes profits par paliers en chemin, en surveillant des niveaux clés comme l'ouverture hebdomadaire et les anciens mèches.\n\n<a href=\"https://x.com/astronomer_zero/status/2137528483106705410\">X</a>  ·  <i>28/12/2026 a 13h37</i>",
+        "vu": 1798461962.5811043
       }
     ],
     "analyses": [
@@ -1987,6 +1987,17 @@
         "statut": "analyse",
         "resume": "Je prends le temps d'attendre la bonne configuration pour capturer un vrai gros mouvement, plutot que de courir apres chaque variation intermediaire. La patience est la cle de cette approche malgre les impatiences de certains.\n\nJe ne cherche pas a trader tout le temps, mais a respecter mon plan pour aller chercher des performances solides sur le long terme.",
         "vu": 1798453872.5447006
+      },
+      {
+        "tweet_id": "2137529765624184980",
+        "url": "https://x.com/astronomer_zero/status/2137529765624184980",
+        "image": "",
+        "date": "Mon Dec 28 12:43:04 +0000 2026",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je reduis mon exposition et ma taille de position d'environ un tiers en cette fin d'annee, en attendant de me positionner sur le grand mouvement majeur.\n\nJe garde un oeil sur les opportunites intermédiaires tout en preservant mon capital pour la suite du range.",
+        "vu": 1798461971.090496
       }
     ]
   },
