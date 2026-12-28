@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2135465933481345110",
       "tg-10231",
       "tg-10233",
       "2135475166880936190",
@@ -200,10 +199,10 @@
       "tg-10312",
       "2137545119998054907",
       "tg-10313",
-      "tg-10314"
+      "tg-10314",
+      "2137659933483225132"
     ],
     "empreintes": [
-      "img:HaC_uBbaQAEHffN",
       "img:HaDl39CbYAEgF2e",
       "img:HaDrYtVbwAAK1mN",
       "img:HaEBDA9aYAAyjwm",
@@ -402,7 +401,8 @@
       "txt:827ed369fc85a074",
       "txt:13e1e4aa1d24957f",
       "txt:562b64c6482a841c",
-      "txt:d0aa24b32231fea7"
+      "txt:d0aa24b32231fea7",
+      "txt:5fea8fec5bed4913"
     ],
     "trades": [
       {
@@ -2020,6 +2020,17 @@
         "statut": "analyse",
         "resume": "Je prends une partie de mes profits sur le TP1.\n\nJe sécurise une tranche de la position pendant que le mouvement se développe.",
         "vu": 1798465324.441026
+      },
+      {
+        "tweet_id": "2137659933483225132",
+        "url": "https://x.com/astronomer_zero/status/2137659933483225132",
+        "image": "",
+        "date": "Mon Dec 28 21:20:18 +0000 2026",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je fais le bilan des concepts que j'ai partagés publiquement avec vous jusqu'ici. Je suis curieux de savoir quel est votre favori parmi cette liste.\n\nDites-moi ce que vous préférez et pourquoi dans les commentaires.",
+        "vu": 1798493477.9846807
       }
     ]
   },
