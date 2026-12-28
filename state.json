@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2135204001369268656",
-      "tg-10229",
       "2135243766974005495",
       "2135354799147393305",
       "2135465933481345110",
@@ -200,11 +198,11 @@
       "tg-10308",
       "tg-10309",
       "tg-10310",
-      "tg-10311"
+      "tg-10311",
+      "tg-10312",
+      "2137545119998054907"
     ],
     "empreintes": [
-      "txt:cbe3c8e44905e0c1",
-      "img:HaCYzQdaEAAKI3_",
       "img:HaC_uBbaQAEHffN",
       "img:HaDl39CbYAEgF2e",
       "img:HaDrYtVbwAAK1mN",
@@ -402,7 +400,9 @@
       "txt:896ed481960e3211",
       "txt:cd7959e523dfdaf1",
       "txt:827ed369fc85a074",
-      "txt:13e1e4aa1d24957f"
+      "txt:13e1e4aa1d24957f",
+      "txt:562b64c6482a841c",
+      "txt:d0aa24b32231fea7"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2134740824797937821",
-        "url": "https://x.com/astronomer_zero/status/2134740824797937821",
-        "image": "https://pbs.twimg.com/media/HaAeGWybUAAYWzb?format=jpg&name=orig",
-        "date": "Sun Dec 20 20:00:48 +0000 2026",
-        "texte": "$btc btc longs II\n\nStop-hunting 1 done ✅ Missed original TP. But I took first TP here.\n\nAlright, stophunt took place I talked about yesterday.\n\nUnfortunately, the market has slightly front run my stop hunt level and price moved too fast to take advantage and pulled back heavily.\n\nJustifies why I de-risked after that delay we detected yesterday into volatility likely coiling up into thin liquidity.\n\nThat unless is clearly what we have seen now right into our level we wanted to see stop hunted. But it's front run.\n\nSometimes the reality of trading.\n\nDealing with some more unorthodox setups durin",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 46400.9,
-        "zone_entree": null,
-        "stop": 46074.5,
-        "stop_source": "chart",
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "La chasse aux stops annoncée hier s'est produite, bien que le marché ait légèrement devancé mon niveau.\n\nJ'ai pris un premier TP pour sécuriser le trade et éliminer le risque en plaçant le stop sous le range.\n\nJe reste positionné pour viser de nouveaux plus hauts malgré un week-end peu orthodoxe et volatil.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>46 400.9</b> <i>(chart)</i>\nStop : <b>46 074.5</b> <i>(chart)</i>\n\nLa chasse aux stops annoncée hier s'est produite, bien que le marché ait légèrement devancé mon niveau.\n\nJ'ai pris un premier TP pour sécuriser le trade et éliminer le risque en plaçant le stop sous le range.\n\nJe reste positionné pour viser de nouveaux plus hauts malgré un week-end peu orthodoxe et volatil.\n\n<a href=\"https://x.com/astronomer_zero/status/2134740824797937821\">X</a>  ·  <i>20/12/2026 a 21h00</i>",
-        "vu": 1797796884.0144112
-      },
       {
         "tweet_id": "2134781065734873417",
         "url": "https://x.com/astronomer_zero/status/2134781065734873417",
@@ -1600,6 +1580,26 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>49 000</b>\n\nJe prends mes profits sur mes longs ouverts plus bas. Le premier objectif est atteint et je sécurise le trade sans risque.\n\nLe deuxième TP valide de beaux gains, et je prépare la suite pour aller chercher le gros objectif.\n\n<a href=\"https://t.me/AstronomerZero/10306\">X</a>  ·  <i>28/12/2026 a 14h40</i>",
         "vu": 1798465303.217673
+      },
+      {
+        "tweet_id": "tg-10312",
+        "url": "https://t.me/AstronomerZero/10312",
+        "image": "",
+        "date": "2026-12-28T13:45:02+00:00",
+        "texte": "TP on weekend longs was after 0.9%, now it's only after 1.6%",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je laisse courir mes longs pris ce week-end un peu plus longtemps que prevu.\n\nJe relevais mon TP a 0.9%, mais je prefere finalement viser 1.6% de gain sur cette position.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe laisse courir mes longs pris ce week-end un peu plus longtemps que prevu.\n\nJe relevais mon TP a 0.9%, mais je prefere finalement viser 1.6% de gain sur cette position.\n\n<a href=\"https://t.me/AstronomerZero/10312\">X</a>  ·  <i>28/12/2026 a 14h45</i>",
+        "vu": 1798465569.8167768
       }
     ],
     "analyses": [
