@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2134917932560134491",
       "2134960089387991051",
       "2134965065904488854",
       "2134989762243232132",
@@ -200,10 +199,10 @@
       "2137282574087282969",
       "2137347686416499198",
       "2137454633161224433",
-      "2137459284665663962"
+      "2137459284665663962",
+      "2137495558520750263"
     ],
     "empreintes": [
-      "txt:674987896921e3cd",
       "txt:17dee6a87074cf30",
       "txt:91a15ac15946ea46",
       "img:HaA7WJGagAAbRWl",
@@ -402,7 +401,8 @@
       "txt:97ed2846dff4115b",
       "txt:bf8e38a0ef302a68",
       "img:HanDjYlbAAAJOBj",
-      "img:HanF6NiaEAEp4ei"
+      "img:HanF6NiaEAEp4ei",
+      "txt:d3b62943fcbec5f1"
     ],
     "trades": [
       {
@@ -1976,6 +1976,17 @@
         "statut": "analyse",
         "resume": "Je fais le point sur mon plan macro en timeframe journalier. Mes trades intraday sont terminés, et je n'ai toujours pas pris position pour le fameux 'big move 4'.\n\nLa baisse actuelle ne correspond pas au grand mouvement que j'attends. Je patiente pour le grand mouvement de plus de 20%, qui prendra le temps de se construire avant une véritable opportunité d'entrée.",
         "vu": 1798445017.4664373
+      },
+      {
+        "tweet_id": "2137495558520750263",
+        "url": "https://x.com/astronomer_zero/status/2137495558520750263",
+        "image": "",
+        "date": "Mon Dec 28 10:27:08 +0000 2026",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prends le temps d'attendre la bonne configuration pour capturer un vrai gros mouvement, plutot que de courir apres chaque variation intermediaire. La patience est la cle de cette approche malgre les impatiences de certains.\n\nJe ne cherche pas a trader tout le temps, mais a respecter mon plan pour aller chercher des performances solides sur le long terme.",
+        "vu": 1798453872.5447006
       }
     ]
   },
