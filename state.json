@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10246",
       "2135503316511756663",
       "tg-10247",
       "tg-10248",
@@ -200,10 +199,10 @@
       "tg-10326",
       "tg-10327",
       "tg-10328",
-      "tg-10329"
+      "tg-10329",
+      "2137739091102085533"
     ],
     "empreintes": [
-      "img:HaKx6lVbgAAnOG5",
       "txt:ef9b229357438ecf",
       "txt:3a2a50b0bdab36ac",
       "img:HaK5X-pbUAAVbEb",
@@ -402,7 +401,8 @@
       "txt:48edce64f888dfd6",
       "txt:f57f03f0c04064d9",
       "txt:a58c6d866832d614",
-      "txt:3be54649da355acb"
+      "txt:3be54649da355acb",
+      "img:HarFuruaYAAqF3J"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2134917932560134491",
-        "url": "https://x.com/astronomer_zero/status/2134917932560134491",
-        "image": "https://pbs.twimg.com/media/HaC_uBbaQAEHffN?format=jpg&name=orig",
-        "date": "Mon Dec 21 07:44:34 +0000 2026",
-        "texte": "$btc btc longs \n\nTrade up again, but I am not TP'ing here. This trade is to plan for the bigger move. + some more journaling thoughts.\n\n📫TLDR:\n\nTrade is up again now approaching local liquidity but I am not TP'ing this time with my thoughts journaled below.\n\n📜Post\n\nQuick notes here, where I just want to go a bit deeper here and highlight how I am not TP'ing into local liquidity here despite the level working again.\n\nI could here, and if you follow the outlines and my system, you could have.\n\nBut, I remember how this is aimed to go for a bigger move again compared to the weekend intraday trades",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Mon long est a nouveau dans le vert et approche de la liquidite locale, mais je refuse de prendre mes TP ici. Contrairement aux trades intraday du week-end, je me positionne pour attraper un mouvement bien plus large.\n\nJe choisis de garder une approche patiente et de conserver toute ma position. Volontairement, je ne TP pas sur ce niveau pour maximiser le gain sur la grande vague a venir.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nMon long est a nouveau dans le vert et approche de la liquidite locale, mais je refuse de prendre mes TP ici. Contrairement aux trades intraday du week-end, je me positionne pour attraper un mouvement bien plus large.\n\nJe choisis de garder une approche patiente et de conserver toute ma position. Volontairement, je ne TP pas sur ce niveau pour maximiser le gain sur la grande vague a venir.\n\n<a href=\"https://x.com/astronomer_zero/status/2134917932560134491\">X</a>  ·  <i>21/12/2026 a 08h44</i>",
-        "vu": 1797839270.5335777
-      },
       {
         "tweet_id": "2134960089387991051",
         "url": "https://x.com/astronomer_zero/status/2134960089387991051",
@@ -1597,6 +1577,26 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>48 100</b>\n\nLe TP1 est atteint, ce qui me permet de sécuriser le trade sans risque. Je laisse tourner la position pour aller chercher les prochains objectifs.\n\nLa suite du plan se met en place tranquillement.\n\n<a href=\"https://t.me/AstronomerZero/10318\">X</a>  ·  <i>29/12/2026 a 02h20</i>",
         "vu": 1798507294.4951584
+      },
+      {
+        "tweet_id": "2137739091102085533",
+        "url": "https://x.com/astronomer_zero/status/2137739091102085533",
+        "image": "https://pbs.twimg.com/media/HarFuruaYAAqF3J.jpg?name=orig",
+        "date": "2026-12-29T02:39:20+00:00",
+        "texte": "I removed the tweet with the all caps. I turned very excited with another win and account is very green.  But felt a bit cringe and I'm trying to spread a calm image. Just staying in touch with myself and keeping it level\n\n$btc longs \n\n2 targets hit now ✅, 2 TP's taken so far.\n\n1.1 RR locked in, fifth win without any losses is locked in.\n\nI have 40% still running.\n\nLooking forward to the next move.\n\nReminding you on 90% longs, the gameplan, the fact these are intraday / medium size moves. \n\nThis is not \"the big move\" yet, I will announce when.\n\nBut going into the big move with a bigger account",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je reste en position sur mes longs, avec 40% de la taille initiale toujours active. J'ai deja encaisse deux TP et verrouille un ratio de 1.1 RR sur ce trade.\n\nIl s'agit de mouvements intraday ou de taille moyenne. Je ne suis pas encore sur le gros mouvement que j'attends, mais je continue de construire mon capital pour etre pret le moment venu.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe reste en position sur mes longs, avec 40% de la taille initiale toujours active. J'ai deja encaisse deux TP et verrouille un ratio de 1.1 RR sur ce trade.\n\nIl s'agit de mouvements intraday ou de taille moyenne. Je ne suis pas encore sur le gros mouvement que j'attends, mais je continue de construire mon capital pour etre pret le moment venu.\n\n<a href=\"https://x.com/astronomer_zero/status/2137739091102085533\">X</a>  ·  <i>29/12/2026 a 03h39</i>",
+        "vu": 1798511977.0684075
       }
     ],
     "analyses": [
