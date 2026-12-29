@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10238",
-      "tg-10239",
-      "tg-10240",
       "2135487207251268093",
       "tg-10242",
       "tg-10243",
@@ -200,12 +197,12 @@
       "2137719865482084632",
       "tg-10318",
       "tg-10319",
-      "tg-10320"
+      "tg-10320",
+      "tg-10323",
+      "tg-10324",
+      "tg-10325"
     ],
     "empreintes": [
-      "txt:b826d5f7993146ea",
-      "txt:4c1a9e9a89174728",
-      "txt:343de0fbea5b3a25",
       "img:HaHEuB3aUAAwady",
       "txt:10485ba45adec435",
       "img:HaHo2DXbUAA99TK",
@@ -402,7 +399,10 @@
       "img:HaqqRFrbcAAa2sx",
       "img:Haq0kpMaMAADyfX",
       "txt:2b0c179624236161",
-      "txt:0f7263275912a589"
+      "txt:0f7263275912a589",
+      "txt:82d15111b9b8dc64",
+      "txt:7f2d20f2becde90b",
+      "txt:0882ef84b29db674"
     ],
     "trades": [
       {
@@ -1601,28 +1601,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10261",
-        "url": "https://t.me/AstronomerZero/10261",
-        "image": "",
-        "date": "2026-12-24T09:24:32+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Le mouvement attendu n'a pas eu lieu, je suis donc sorti de ma position au point mort.\n\nJe reste en retrait pour le moment, en attendant une meilleure opportunite.",
-        "vu": 1798104323.1475558
-      },
-      {
-        "tweet_id": "tg-10263",
-        "url": "https://t.me/AstronomerZero/10263",
-        "image": "",
-        "date": "2026-12-24T09:25:35+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je souligne la performance d'un mouvement de plus de 20 % annonce a l'avance.\n\nJe partage souvent mes analyses avant que le marche ne bouge.",
-        "vu": 1798104360.1951702
-      },
-      {
         "tweet_id": "tg-10268",
         "url": "https://t.me/AstronomerZero/10268",
         "image": "",
@@ -2039,6 +2017,28 @@
         "statut": "analyse",
         "resume": "Je supprime mon tweet précédent écrit en majuscules. Je me suis emballé après un nouveau win et mon compte est bien vert, mais je préfère garder une image calme et rester mesuré.",
         "vu": 1798507482.1131003
+      },
+      {
+        "tweet_id": "tg-10324",
+        "url": "https://t.me/AstronomerZero/10324",
+        "image": "",
+        "date": "2026-12-29T01:25:28+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prends le temps de partager ces trades avec vous.\n\nC'est un plaisir de pouvoir échanger sur mes positions du moment.",
+        "vu": 1798507609.0243082
+      },
+      {
+        "tweet_id": "tg-10325",
+        "url": "https://t.me/AstronomerZero/10325",
+        "image": "",
+        "date": "2026-12-29T01:26:06+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "La vie est belle et je profite de cette liberte loin du systeme traditionnel du neuf a cinq. C'est un parcours long mais qui en vaut la peine.",
+        "vu": 1798507617.245941
       }
     ]
   },
