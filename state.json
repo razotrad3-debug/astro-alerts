@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10247",
       "tg-10248",
       "tg-10249",
       "2135527349953442195",
@@ -200,10 +199,10 @@
       "tg-10328",
       "tg-10329",
       "2137739091102085533",
-      "tg-10331"
+      "tg-10331",
+      "2137780179921756663"
     ],
     "empreintes": [
-      "txt:3a2a50b0bdab36ac",
       "img:HaK5X-pbUAAVbEb",
       "txt:092a27465b8178e4",
       "txt:fe8ada67b28d083d",
@@ -402,7 +401,8 @@
       "txt:a58c6d866832d614",
       "txt:3be54649da355acb",
       "img:HarFuruaYAAqF3J",
-      "txt:ab7cbb22f5d17309"
+      "txt:ab7cbb22f5d17309",
+      "txt:a76ee6f741b59ded"
     ],
     "trades": [
       {
@@ -1601,17 +1601,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2136029280207532362",
-        "url": "https://x.com/astronomer_zero/status/2136029280207532362",
-        "image": "https://pbs.twimg.com/media/HaSyibnasAAAwwb.jpg?name=orig",
-        "date": "2026-12-24T09:27:22+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prépare mon prochain gros trade, visant un mouvement de plus de 20% sur le BTC. Je patiente pour que les conditions de marché, notamment le sentiment et la liquidité institutionnelle, s'alignent parfaitement.\n\nJe continue de gérer mes positions précédentes qui sont en cours, mais mon attention se porte désormais sur cette opportunité majeure que je partagerai en direct le moment venu.",
-        "vu": 1798104558.848663
-      },
-      {
         "tweet_id": "2136224075651690952",
         "url": "https://x.com/astronomer_zero/status/2136224075651690952",
         "image": "https://pbs.twimg.com/media/HaVkT6ja8AA6JkT?format=jpg&name=orig",
@@ -2039,6 +2028,17 @@
         "statut": "analyse",
         "resume": "C'est l'heure de célébrer l'atteinte de mon deuxième objectif.\n\nLe trade se déroule comme prévu, je prends de nouveaux profits sur cette jambe de baisse.",
         "vu": 1798512070.8249595
+      },
+      {
+        "tweet_id": "2137780179921756663",
+        "url": "https://x.com/astronomer_zero/status/2137780179921756663",
+        "image": "",
+        "date": "Tue Dec 29 05:18:07 +0000 2026",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je publie mes trades en direct pour rendre obsolètes les groupes de signaux payants.\n\nJe préfère me concentrer sur une seule opportunité à la fois.",
+        "vu": 1798521521.3075075
       }
     ]
   },
