@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10251",
       "tg-10252",
       "tg-10253",
       "tg-10254",
@@ -200,10 +199,10 @@
       "2137813805967331519",
       "2137862662294007865",
       "2138011964043628637",
-      "2138021608401043482"
+      "2138021608401043482",
+      "2138027036941926621"
     ],
     "empreintes": [
-      "txt:306fd4d138c96e08",
       "img:HaLAj4Na0AEq0La",
       "txt:d9811d9b2f7c8839",
       "txt:e9c1777e16b3a5b3",
@@ -402,7 +401,8 @@
       "img:HasKUVvasAAsl1E",
       "txt:895d15e942dddcff",
       "img:Hau9gXVakAAF_iD",
-      "txt:e798f63148343547"
+      "txt:e798f63148343547",
+      "txt:fbaa5241bca49f03"
     ],
     "trades": [
       {
@@ -1601,17 +1601,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10284",
-        "url": "https://t.me/AstronomerZero/10284",
-        "image": "",
-        "date": "2026-12-25T04:15:48+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prépare le terrain pour un prochain mouvement majeur de plus de 20%, sans donner plus de détails pour l'instant.\n\nRestez attentifs, la volatilité arrive.",
-        "vu": 1798172234.7100034
-      },
-      {
         "tweet_id": "2136322505023664190",
         "url": "https://x.com/astronomer_zero/status/2136322505023664190",
         "image": "",
@@ -2039,6 +2028,17 @@
         "statut": "analyse",
         "resume": "Je trouve hilarantes les rumeurs qui font de moi un market maker. Mes sondages ne sont pas la pour vous aider a reflechir avant le move, je suis directement apres vos stops.\n\nAucun trade n'est annonce dans ce message.",
         "vu": 1798579062.8187706
+      },
+      {
+        "tweet_id": "2138027036941926621",
+        "url": "https://x.com/astronomer_zero/status/2138027036941926621",
+        "image": "",
+        "date": "Tue Dec 29 21:39:02 +0000 2026",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prépare un nouveau setup et je partagerai bientôt un nouvel indice pour affiner les pistes.\n\nRestez connectés pour la suite.",
+        "vu": 1798580781.213821
       }
     ]
   },
