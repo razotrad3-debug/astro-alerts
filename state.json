@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2135503316511756663",
       "tg-10247",
       "tg-10248",
       "tg-10249",
@@ -200,10 +199,10 @@
       "tg-10327",
       "tg-10328",
       "tg-10329",
-      "2137739091102085533"
+      "2137739091102085533",
+      "tg-10331"
     ],
     "empreintes": [
-      "txt:ef9b229357438ecf",
       "txt:3a2a50b0bdab36ac",
       "img:HaK5X-pbUAAVbEb",
       "txt:092a27465b8178e4",
@@ -402,7 +401,8 @@
       "txt:f57f03f0c04064d9",
       "txt:a58c6d866832d614",
       "txt:3be54649da355acb",
-      "img:HarFuruaYAAqF3J"
+      "img:HarFuruaYAAqF3J",
+      "txt:ab7cbb22f5d17309"
     ],
     "trades": [
       {
@@ -1601,17 +1601,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10272",
-        "url": "https://t.me/AstronomerZero/10272",
-        "image": "",
-        "date": "2026-12-24T09:28:05+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je vous partage une analyse en vous lançant le défi de deviner la suite.\n\nJe ferai de mon mieux pour ne pas trop en révéler, car la configuration n'est pas forcément évidente.",
-        "vu": 1798104546.8707697
-      },
-      {
         "tweet_id": "2136029280207532362",
         "url": "https://x.com/astronomer_zero/status/2136029280207532362",
         "image": "https://pbs.twimg.com/media/HaSyibnasAAAwwb.jpg?name=orig",
@@ -2039,6 +2028,17 @@
         "statut": "analyse",
         "resume": "Je prends un moment pour remercier chaleureusement tous ceux qui m'ont envoye des messages ces derniers temps.\n\nVotre soutien fait vraiment plaisir.",
         "vu": 1798507659.1431837
+      },
+      {
+        "tweet_id": "tg-10331",
+        "url": "https://t.me/AstronomerZero/10331",
+        "image": "",
+        "date": "2026-12-29T02:39:35+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "C'est l'heure de célébrer l'atteinte de mon deuxième objectif.\n\nLe trade se déroule comme prévu, je prends de nouveaux profits sur cette jambe de baisse.",
+        "vu": 1798512070.8249595
       }
     ]
   },
