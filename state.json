@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2135543599744090572",
       "tg-10251",
       "tg-10252",
       "tg-10253",
@@ -200,10 +199,10 @@
       "2137780179921756663",
       "2137813805967331519",
       "2137862662294007865",
-      "2138011964043628637"
+      "2138011964043628637",
+      "2138021608401043482"
     ],
     "empreintes": [
-      "img:HaK8AzKa0AAsccx",
       "txt:306fd4d138c96e08",
       "img:HaLAj4Na0AEq0La",
       "txt:d9811d9b2f7c8839",
@@ -402,7 +401,8 @@
       "txt:a76ee6f741b59ded",
       "img:HasKUVvasAAsl1E",
       "txt:895d15e942dddcff",
-      "img:Hau9gXVakAAF_iD"
+      "img:Hau9gXVakAAF_iD",
+      "txt:e798f63148343547"
     ],
     "trades": [
       {
@@ -1601,17 +1601,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10283",
-        "url": "https://t.me/AstronomerZero/10283",
-        "image": "",
-        "date": "2026-12-25T04:15:39+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je viens de cloturer mes positions principales tout en laissant courir quelques runners pour maximiser les gains de fin de mouvement.\n\nC'est le moment de securiser les profits avant la suite.",
-        "vu": 1798172227.0192087
-      },
-      {
         "tweet_id": "tg-10284",
         "url": "https://t.me/AstronomerZero/10284",
         "image": "",
@@ -2039,6 +2028,17 @@
         "statut": "analyse",
         "resume": "Je prends le temps de discuter de la frustration et de l'inconfort psychologique quand on passe du trading de range à l'attente d'un grand mouvement.\n\nLe marché passe l'essentiel de son temps en range et il faut savoir adapter son approche, accepter de rater certains mouvements intermédiaires et gérer ce changement de mentalité.\n\nJe ne dévoile pas encore mon trade exact pour l'instant, je partagerai le plan en temps voulu quand le sentiment de marché sera mûr.",
         "vu": 1798577168.6810048
+      },
+      {
+        "tweet_id": "2138021608401043482",
+        "url": "https://x.com/astronomer_zero/status/2138021608401043482",
+        "image": "",
+        "date": "Tue Dec 29 21:17:28 +0000 2026",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je trouve hilarantes les rumeurs qui font de moi un market maker. Mes sondages ne sont pas la pour vous aider a reflechir avant le move, je suis directement apres vos stops.\n\nAucun trade n'est annonce dans ce message.",
+        "vu": 1798579062.8187706
       }
     ]
   },
