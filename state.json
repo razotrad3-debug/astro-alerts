@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2135475166880936190",
-      "tg-10234",
-      "tg-10235",
       "2135476161539174421",
       "tg-10237",
       "2135481590834950173",
@@ -200,10 +197,12 @@
       "tg-10314",
       "2137659933483225132",
       "2137696037339058219",
-      "2137716129464463840"
+      "2137716129464463840",
+      "tg-10315",
+      "tg-10317",
+      "2137719865482084632"
     ],
     "empreintes": [
-      "img:HaEBDA9aYAAyjwm",
       "img:HaF0t9zaQAAa1Io",
       "img:HaGGul4a0AASjxI",
       "txt:b826d5f7993146ea",
@@ -402,7 +401,8 @@
       "txt:d0aa24b32231fea7",
       "txt:5fea8fec5bed4913",
       "img:HaqdqTnbUAAKJQu",
-      "img:HaqqRFrbcAAa2sx"
+      "img:HaqqRFrbcAAa2sx",
+      "img:Haq0kpMaMAADyfX"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2134873599949594943",
-        "url": "https://x.com/astronomer_zero/status/2134873599949594943",
-        "image": "https://pbs.twimg.com/media/HaCV3QkaYAAyQGH?format=jpg&name=orig",
-        "date": "Mon Dec 21 04:48:24 +0000 2026",
-        "texte": "$btc btc longs \n\nWeekend intraday late long plays done. ✅ Now, again, time for the bigger move coming ⌛\n\n📫TLDR:\n\nWeekend: performed some precision late-long moves with 1 W secured, and 2 tiny BE scrapes of which one should have been a W but frontrun.\n\nWeek: after smaller moves done now, time to plan for the bigger move. Slowly building into it.\n\nAnd overall plan: still 90% longs.\n\n📜Post:\n\nAlright, all intraday late long levels I wanted to play are done now for this weekend.\n\nDecent weekend, a lot of smaller moves but with decent volatility.\n\nReview I would give an 8/10. Would give it 9/10 if w",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": null,
-        "zone_entree": "45400 - 45750",
-        "stop": 45000,
-        "stop_source": "estime",
-        "take_profits": [],
-        "cloture_pct": 100,
-        "resume": "Je cloture mes moves de ce week-end, plutot satisfaisants malgre quelques petits ratés sur les entrées.\n\nJe commence a me positionner avec une taille normale en vue du prochain gros mouvement, en attendant de rajouter du volume plus bas sur mes zones clefs.\n\nJe reste globalement positionné acheteur pour cette fin de mois.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>45400 - 45750</b>\nStop : <b>~45 000</b> <i>(est. 0,9 %)</i>\n\nJe cloture mes moves de ce week-end, plutot satisfaisants malgre quelques petits ratés sur les entrées.\n\nJe commence a me positionner avec une taille normale en vue du prochain gros mouvement, en attendant de rajouter du volume plus bas sur mes zones clefs.\n\nJe reste globalement positionné acheteur pour cette fin de mois.\n\n<a href=\"https://x.com/astronomer_zero/status/2134873599949594943\">X</a>  ·  <i>21/12/2026 a 05h48</i>",
-        "vu": 1797828522.6581337
-      },
       {
         "tweet_id": "2134874339921342767",
         "url": "https://x.com/astronomer_zero/status/2134874339921342767",
@@ -1600,20 +1580,29 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJ'encaisse un nouveau TP sur mes longs, portant ma serie de trades gagnants a cinq d'affilee sans aucune perte.\n\nLe prix a parfaitement reagi sur ma zone d'interet comme prevu, et je securise une partie de mes gains au contact de l'ouverture hebdomadaire.\n\nJe transforme ce trade en un trade totalement sans risque tout en gardant une partie de la position ouverte pour viser plus haut.\n\n<a href=\"https://x.com/astronomer_zero/status/2137716129464463840\">X</a>  ·  <i>29/12/2026 a 02h03</i>",
         "vu": 1798506279.2924721
+      },
+      {
+        "tweet_id": "2137719865482084632",
+        "url": "https://x.com/astronomer_zero/status/2137719865482084632",
+        "image": "https://pbs.twimg.com/media/Haq0kpMaMAADyfX.jpg?name=orig",
+        "date": "2026-12-29T01:19:23+00:00",
+        "texte": "$btc 48.1k longs (Long five in the streak)\n\nTp'd 60% so far btw as asked in some of the comments from the 48.1k longs.\n\n30% at 1.6RR, and 30% now at 2.13RR.\n\nTotalling 0.3*1.6 + 0.3*2.13 RR = 1.1 RR net full risk gain.\n\nAround that 1 RR mark for medium/small moves, I start calling my trades a win.\n\nAbove 2 RR / 3 RR, a big win.\n\nTarget now also hit btw.\n\nFive wins, no losses lately.\n\nForever grateful, to the trading dream. Not just the money, but the feeling, the competitiveness and the performance aspect of it.\n\nNothing beats the \"in tune\" feeling.",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": 48100,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 60,
+        "resume": "Je suis en train de gerer mes longs ouverts a 48.1k. J'ai deja encaisse 60% de ma position au total, avec une premiere partie a 1.6 RR et une seconde a 2.13 RR.\n\nL'objectif final est atteint. Avec ce trade, je cumule cinq victoires consecutives sans aucune perte, ce qui me permet d'atteindre un gain net de 1.1 RR sur ce mouvement.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>48 100</b>\n\nJe suis en train de gerer mes longs ouverts a 48.1k. J'ai deja encaisse 60% de ma position au total, avec une premiere partie a 1.6 RR et une seconde a 2.13 RR.\n\nL'objectif final est atteint. Avec ce trade, je cumule cinq victoires consecutives sans aucune perte, ce qui me permet d'atteindre un gain net de 1.1 RR sur ce mouvement.\n\n<a href=\"https://x.com/astronomer_zero/status/2137719865482084632\">X</a>  ·  <i>29/12/2026 a 02h19</i>",
+        "vu": 1798507264.3681645
       }
     ],
     "analyses": [
-      {
-        "tweet_id": "2135978439245168986",
-        "url": "https://x.com/astronomer_zero/status/2135978439245168986",
-        "image": "https://pbs.twimg.com/media/HaSEZ0tbAAAeoe3?format=jpg&name=orig",
-        "date": "Thu Dec 24 05:58:39 +0000 2026",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "J'explique les raisons qui m'ont poussé à sortir de mes shorts à 47k suite au squeeze et à la hausse de l'Open Interest.\n\nJe reste prudent et je ne prends pas encore de grosse taille tant que le consensus vendeur n'est pas total.",
-        "vu": 1798092084.9803286
-      },
       {
         "tweet_id": "tg-10257",
         "url": "https://t.me/AstronomerZero/10257",
@@ -2042,12 +2031,23 @@
         "statut": "analyse",
         "resume": "Je fais le bilan de mes derniers trades sur le graphique avec une transparence totale, en montrant tous les mouvements de ces dernieres semaines.\n\nJe suis actuellement positionne sur un nouveau long dans le cadre de ma strategie.\n\nJe prepare de jolis mouvements a venir et je me focalise desormais sur un trade majeur qui depassera tout ce qu'on a vu jusqu'ici.",
         "vu": 1798501560.3311062
+      },
+      {
+        "tweet_id": "tg-10317",
+        "url": "https://t.me/AstronomerZero/10317",
+        "image": "",
+        "date": "2026-12-29T01:19:25+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "J'annonce l'atteinte d'un nouvel objectif sur mon trade en cours.\n\nLe mouvement se deroule comme prevu.",
+        "vu": 1798507253.4579017
       }
     ]
   },
   "_horodatages": {
     "apify": 1797512804.0419562,
-    "x_429": 1798506448.8339517
+    "x_429": 1798507242.3737128
   },
   "_compteurs": {
     "astronomer_zero@fxtwitter": 21991,
