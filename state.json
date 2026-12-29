@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2135487207251268093",
-      "tg-10242",
-      "tg-10243",
       "tg-10244",
       "tg-10246",
       "2135503316511756663",
@@ -200,12 +197,12 @@
       "tg-10320",
       "tg-10323",
       "tg-10324",
-      "tg-10325"
+      "tg-10325",
+      "tg-10326",
+      "tg-10327",
+      "tg-10328"
     ],
     "empreintes": [
-      "img:HaHEuB3aUAAwady",
-      "txt:10485ba45adec435",
-      "img:HaHo2DXbUAA99TK",
       "img:HaJNIKMbcAACxNW",
       "img:HaKx6lVbgAAnOG5",
       "txt:ef9b229357438ecf",
@@ -402,7 +399,10 @@
       "txt:0f7263275912a589",
       "txt:82d15111b9b8dc64",
       "txt:7f2d20f2becde90b",
-      "txt:0882ef84b29db674"
+      "txt:0882ef84b29db674",
+      "txt:48edce64f888dfd6",
+      "txt:f57f03f0c04064d9",
+      "txt:a58c6d866832d614"
     ],
     "trades": [
       {
@@ -1601,17 +1601,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10268",
-        "url": "https://t.me/AstronomerZero/10268",
-        "image": "",
-        "date": "2026-12-24T09:26:47+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prefere garder ce setup discret et sous les radars le plus longtemps possible pour qu'il puisse se developper correctement.\n\nEviter le bruit des foules me donne la meilleure chance de voir le mouvement se derouler comme prevu.",
-        "vu": 1798104494.3921394
-      },
-      {
         "tweet_id": "tg-10272",
         "url": "https://t.me/AstronomerZero/10272",
         "image": "",
@@ -2039,6 +2028,17 @@
         "statut": "analyse",
         "resume": "La vie est belle et je profite de cette liberte loin du systeme traditionnel du neuf a cinq. C'est un parcours long mais qui en vaut la peine.",
         "vu": 1798507617.245941
+      },
+      {
+        "tweet_id": "tg-10326",
+        "url": "https://t.me/AstronomerZero/10326",
+        "image": "",
+        "date": "2026-12-29T01:26:30+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prends un moment pour remercier chaleureusement tous ceux qui m'ont envoye des messages ces derniers temps.\n\nVotre soutien fait vraiment plaisir.",
+        "vu": 1798507659.1431837
       }
     ]
   },
