@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2135481590834950173",
       "tg-10238",
       "tg-10239",
       "tg-10240",
@@ -200,10 +199,10 @@
       "tg-10317",
       "2137719865482084632",
       "tg-10318",
-      "tg-10319"
+      "tg-10319",
+      "tg-10320"
     ],
     "empreintes": [
-      "img:HaGGul4a0AASjxI",
       "txt:b826d5f7993146ea",
       "txt:4c1a9e9a89174728",
       "txt:343de0fbea5b3a25",
@@ -402,7 +401,8 @@
       "img:HaqdqTnbUAAKJQu",
       "img:HaqqRFrbcAAa2sx",
       "img:Haq0kpMaMAADyfX",
-      "txt:2b0c179624236161"
+      "txt:2b0c179624236161",
+      "txt:0f7263275912a589"
     ],
     "trades": [
       {
@@ -1601,17 +1601,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10258",
-        "url": "https://t.me/AstronomerZero/10258",
-        "image": "",
-        "date": "2026-12-24T09:23:25+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je viens de perfectionner ma technique de liquidité en HTF et d'order flow.\n\nC'est un élément clé pour affiner mes futurs trades.",
-        "vu": 1798104287.9532213
-      },
-      {
         "tweet_id": "tg-10261",
         "url": "https://t.me/AstronomerZero/10261",
         "image": "",
@@ -2039,6 +2028,17 @@
         "statut": "analyse",
         "resume": "J'enchaine une cinquieme win d'affilee sur cette serie de trades.\n\nLa dynamique actuelle du marche joue completement en ma faveur.",
         "vu": 1798507302.508373
+      },
+      {
+        "tweet_id": "tg-10320",
+        "url": "https://t.me/AstronomerZero/10320",
+        "image": "",
+        "date": "2026-12-29T01:24:02+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je supprime mon tweet précédent écrit en majuscules. Je me suis emballé après un nouveau win et mon compte est bien vert, mais je préfère garder une image calme et rester mesuré.",
+        "vu": 1798507482.1131003
       }
     ]
   },
