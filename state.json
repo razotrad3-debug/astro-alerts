@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10249",
       "2135527349953442195",
       "2135543599744090572",
       "tg-10251",
@@ -200,10 +199,10 @@
       "2137739091102085533",
       "tg-10331",
       "2137780179921756663",
-      "2137813805967331519"
+      "2137813805967331519",
+      "2137862662294007865"
     ],
     "empreintes": [
-      "txt:092a27465b8178e4",
       "txt:fe8ada67b28d083d",
       "img:HaK8AzKa0AAsccx",
       "txt:306fd4d138c96e08",
@@ -402,7 +401,8 @@
       "img:HarFuruaYAAqF3J",
       "txt:ab7cbb22f5d17309",
       "txt:a76ee6f741b59ded",
-      "img:HasKUVvasAAsl1E"
+      "img:HasKUVvasAAsl1E",
+      "txt:895d15e942dddcff"
     ],
     "trades": [
       {
@@ -1601,17 +1601,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10278",
-        "url": "https://t.me/AstronomerZero/10278",
-        "image": "",
-        "date": "2026-12-25T02:10:25+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je regarde les PnL et les emojis de Noël partagés dans le chat.\n\nC'est l'occasion de voir comment se portent les autres traders en cette fin d'année.",
-        "vu": 1798164678.0443435
-      },
-      {
         "tweet_id": "tg-10282",
         "url": "https://t.me/AstronomerZero/10282",
         "image": "",
@@ -2039,6 +2028,17 @@
         "statut": "analyse",
         "resume": "Je fais le point sur mon trade en cours, montrant que la patience et la sélection des niveaux paient.\n\nIl me reste 40% de ma position ouverte avec un premier ratio déjà sécurisé.",
         "vu": 1798529585.2730892
+      },
+      {
+        "tweet_id": "2137862662294007865",
+        "url": "https://x.com/astronomer_zero/status/2137862662294007865",
+        "image": "",
+        "date": "Tue Dec 29 10:45:52 +0000 2026",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je fais le bilan de mes derniers trades, avec un taux de reussite superieur a 90% sur mes dernieres positions. Je reste concentre sur le prochain mouvement majeur du marche.\n\nMon systeme ne permet qu'un seul scenario parmi ceux que j'ai listes. Je vous laisse deviner lequel je privilegie en fonction de mon analyse de liquidite HTF.",
+        "vu": 1798541165.1206186
       }
     ]
   },
