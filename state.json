@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10248",
       "tg-10249",
       "2135527349953442195",
       "2135543599744090572",
@@ -200,10 +199,10 @@
       "tg-10329",
       "2137739091102085533",
       "tg-10331",
-      "2137780179921756663"
+      "2137780179921756663",
+      "2137813805967331519"
     ],
     "empreintes": [
-      "img:HaK5X-pbUAAVbEb",
       "txt:092a27465b8178e4",
       "txt:fe8ada67b28d083d",
       "img:HaK8AzKa0AAsccx",
@@ -402,7 +401,8 @@
       "txt:3be54649da355acb",
       "img:HarFuruaYAAqF3J",
       "txt:ab7cbb22f5d17309",
-      "txt:a76ee6f741b59ded"
+      "txt:a76ee6f741b59ded",
+      "img:HasKUVvasAAsl1E"
     ],
     "trades": [
       {
@@ -1601,17 +1601,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2136224075651690952",
-        "url": "https://x.com/astronomer_zero/status/2136224075651690952",
-        "image": "https://pbs.twimg.com/media/HaVkT6ja8AA6JkT?format=jpg&name=orig",
-        "date": "Thu Dec 24 22:14:43 +0000 2026",
-        "ticker": "ETH",
-        "sens": "long",
-        "statut": "analyse",
-        "resume": "Je tiens mes longs et je laisse courir jusqu'au target. Le squeeze vers le haut est attendu grace aux late shorts et aux zones de confluence techniques.\n\nLa tendance globale reste haussiere.",
-        "vu": 1798150562.293291
-      },
-      {
         "tweet_id": "tg-10278",
         "url": "https://t.me/AstronomerZero/10278",
         "image": "",
@@ -2039,6 +2028,17 @@
         "statut": "analyse",
         "resume": "Je publie mes trades en direct pour rendre obsolètes les groupes de signaux payants.\n\nJe préfère me concentrer sur une seule opportunité à la fois.",
         "vu": 1798521521.3075075
+      },
+      {
+        "tweet_id": "2137813805967331519",
+        "url": "https://x.com/astronomer_zero/status/2137813805967331519",
+        "image": "https://pbs.twimg.com/media/HasKUVvasAAsl1E?format=jpg&name=orig",
+        "date": "Tue Dec 29 07:31:44 +0000 2026",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "analyse",
+        "resume": "Je fais le point sur mon trade en cours, montrant que la patience et la sélection des niveaux paient.\n\nIl me reste 40% de ma position ouverte avec un premier ratio déjà sécurisé.",
+        "vu": 1798529585.2730892
       }
     ]
   },
