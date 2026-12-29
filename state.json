@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10233",
       "2135475166880936190",
       "tg-10234",
       "tg-10235",
@@ -200,10 +199,10 @@
       "tg-10313",
       "tg-10314",
       "2137659933483225132",
-      "2137696037339058219"
+      "2137696037339058219",
+      "2137716129464463840"
     ],
     "empreintes": [
-      "img:HaDrYtVbwAAK1mN",
       "img:HaEBDA9aYAAyjwm",
       "img:HaF0t9zaQAAa1Io",
       "img:HaGGul4a0AASjxI",
@@ -402,7 +401,8 @@
       "txt:562b64c6482a841c",
       "txt:d0aa24b32231fea7",
       "txt:5fea8fec5bed4913",
-      "img:HaqdqTnbUAAKJQu"
+      "img:HaqdqTnbUAAKJQu",
+      "img:HaqqRFrbcAAa2sx"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2134781065734873417",
-        "url": "https://x.com/astronomer_zero/status/2134781065734873417",
-        "image": "https://pbs.twimg.com/media/HaBCYWaboAAsWs-?format=jpg&name=orig",
-        "date": "Sun Dec 20 22:40:43 +0000 2026",
-        "texte": "$btc btc longs \n\nThere is the sweep imo in the making. Longing again here (90% longs).\n\nAs hinted last post, after using TP liquidity into our midrange level, now simply rotating that liquidity again slowly into another long.\n\nCalling this long II.2 since I didn't TP on last long and only managed to trim risk free. So just keeping it honest. No need to misrepresent my record ever.\n\nYou are here for a real trading experience and that covers everything including front runs.\n\nGood news is, still the same odds that liquidity arrives imo, so I longed again here in my next level and POI.\n\nSeems coun",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Je prends un nouveau long ici sur ce niveau et cette POI, en faisant pivoter la liquidité de mes TP précédents pour construire ma position. Je nomme ce trade Long II.2.\n\nJe construis cette position en vue d'un mouvement plus important qui se prépare pour la semaine prochaine, malgré le sentiment contre-intuitif.\n\nJe joue la transparence totale sur mon bilan, sans chercher à embellir mes trades.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b>\n\nJe prends un nouveau long ici sur ce niveau et cette POI, en faisant pivoter la liquidité de mes TP précédents pour construire ma position. Je nomme ce trade Long II.2.\n\nJe construis cette position en vue d'un mouvement plus important qui se prépare pour la semaine prochaine, malgré le sentiment contre-intuitif.\n\nJe joue la transparence totale sur mon bilan, sans chercher à embellir mes trades.\n\n<a href=\"https://x.com/astronomer_zero/status/2134781065734873417\">X</a>  ·  <i>20/12/2026 a 23h40</i>",
-        "vu": 1797806769.4697134
-      },
       {
         "tweet_id": "2134873599949594943",
         "url": "https://x.com/astronomer_zero/status/2134873599949594943",
@@ -1600,6 +1580,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe laisse courir mes longs pris ce week-end un peu plus longtemps que prevu.\n\nJe relevais mon TP a 0.9%, mais je prefere finalement viser 1.6% de gain sur cette position.\n\n<a href=\"https://t.me/AstronomerZero/10312\">X</a>  ·  <i>28/12/2026 a 14h45</i>",
         "vu": 1798465569.8167768
+      },
+      {
+        "tweet_id": "2137716129464463840",
+        "url": "https://x.com/astronomer_zero/status/2137716129464463840",
+        "image": "https://pbs.twimg.com/media/HaqqRFrbcAAa2sx?format=jpg&name=orig",
+        "date": "Tue Dec 29 01:03:36 +0000 2026",
+        "texte": "$btc longs \n\nUp 2.1 RR now. FIVE WINS IN A ROW. You love to see it\n\nAlright! Meanwhile the bitcoin printer is operating nicely.\n\nLong here announced 11 hours ago, is now up for 2 RR+\n\nAnother elegant push on $btc. We took TP1 a few hours ago, I said price will consolidate after, before pushing higher.\n\nWell, it consolidated, and pushed higher after.\n\nWe are now in weekly open vicinity and old wick vicinity as well. Locking it in slightly below since we touched the 0.5 fib and I don't want to get front run on my second target since I did share it with the world.\n\nGreat times. We're now really s",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "J'encaisse un nouveau TP sur mes longs, portant ma serie de trades gagnants a cinq d'affilee sans aucune perte.\n\nLe prix a parfaitement reagi sur ma zone d'interet comme prevu, et je securise une partie de mes gains au contact de l'ouverture hebdomadaire.\n\nJe transforme ce trade en un trade totalement sans risque tout en gardant une partie de la position ouverte pour viser plus haut.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJ'encaisse un nouveau TP sur mes longs, portant ma serie de trades gagnants a cinq d'affilee sans aucune perte.\n\nLe prix a parfaitement reagi sur ma zone d'interet comme prevu, et je securise une partie de mes gains au contact de l'ouverture hebdomadaire.\n\nJe transforme ce trade en un trade totalement sans risque tout en gardant une partie de la position ouverte pour viser plus haut.\n\n<a href=\"https://x.com/astronomer_zero/status/2137716129464463840\">X</a>  ·  <i>29/12/2026 a 02h03</i>",
+        "vu": 1798506279.2924721
       }
     ],
     "analyses": [
