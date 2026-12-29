@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2135527349953442195",
       "2135543599744090572",
       "tg-10251",
       "tg-10252",
@@ -200,10 +199,10 @@
       "tg-10331",
       "2137780179921756663",
       "2137813805967331519",
-      "2137862662294007865"
+      "2137862662294007865",
+      "2138011964043628637"
     ],
     "empreintes": [
-      "txt:fe8ada67b28d083d",
       "img:HaK8AzKa0AAsccx",
       "txt:306fd4d138c96e08",
       "img:HaLAj4Na0AEq0La",
@@ -402,7 +401,8 @@
       "txt:ab7cbb22f5d17309",
       "txt:a76ee6f741b59ded",
       "img:HasKUVvasAAsl1E",
-      "txt:895d15e942dddcff"
+      "txt:895d15e942dddcff",
+      "img:Hau9gXVakAAF_iD"
     ],
     "trades": [
       {
@@ -1601,17 +1601,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10282",
-        "url": "https://t.me/AstronomerZero/10282",
-        "image": "",
-        "date": "2026-12-25T04:15:32+00:00",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "analyse",
-        "resume": "J'explique que je n'ai pas eu le temps de fermer tous mes longs et que j'ai priorise l'entree haute.\n\nJe tiens toujours une partie de cette position en attendant la suite des mouvements.",
-        "vu": 1798172161.5240479
-      },
-      {
         "tweet_id": "tg-10283",
         "url": "https://t.me/AstronomerZero/10283",
         "image": "",
@@ -2039,6 +2028,17 @@
         "statut": "analyse",
         "resume": "Je fais le bilan de mes derniers trades, avec un taux de reussite superieur a 90% sur mes dernieres positions. Je reste concentre sur le prochain mouvement majeur du marche.\n\nMon systeme ne permet qu'un seul scenario parmi ceux que j'ai listes. Je vous laisse deviner lequel je privilegie en fonction de mon analyse de liquidite HTF.",
         "vu": 1798541165.1206186
+      },
+      {
+        "tweet_id": "2138011964043628637",
+        "url": "https://x.com/astronomer_zero/status/2138011964043628637",
+        "image": "https://pbs.twimg.com/media/Hau9gXVakAAF_iD?format=jpg&name=orig",
+        "date": "Tue Dec 29 20:39:09 +0000 2026",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prends le temps de discuter de la frustration et de l'inconfort psychologique quand on passe du trading de range à l'attente d'un grand mouvement.\n\nLe marché passe l'essentiel de son temps en range et il faut savoir adapter son approche, accepter de rater certains mouvements intermédiaires et gérer ce changement de mentalité.\n\nJe ne dévoile pas encore mon trade exact pour l'instant, je partagerai le plan en temps voulu quand le sentiment de marché sera mûr.",
+        "vu": 1798577168.6810048
       }
     ]
   },
