@@ -1,10 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2135744537482195272",
-      "2135861985241907242",
-      "2135870382859337853",
-      "2135881630606864700",
       "2135905635254595801",
       "2135912296849530967",
       "2135978439245168986",
@@ -200,10 +196,13 @@
       "2138186334347186253",
       "2138187246813819058",
       "2138232545431187577",
-      "2138402463501946986"
+      "2138402463501946986",
+      "tg-10332",
+      "tg-10333",
+      "tg-10335",
+      "tg-10336"
     ],
     "empreintes": [
-      "txt:7d4963fe140750e8",
       "txt:d903e1e76198dd58",
       "txt:dde6ee8e41abc755",
       "img:HaLqrReacAApbk-",
@@ -402,7 +401,8 @@
       "txt:2e78b6b7aa1b8a29",
       "txt:9ef2e9414c01c2b5",
       "txt:50011c3b018c9727",
-      "img:Ha0gj4jbEAAJlF3"
+      "img:Ha0gj4jbEAAJlF3",
+      "txt:ccde6aea58553283"
     ],
     "trades": [
       {
@@ -1603,28 +1603,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2136416426579873867",
-        "url": "https://x.com/astronomer_zero/status/2136416426579873867",
-        "image": "",
-        "date": "Fri Dec 25 10:59:03 +0000 2026",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je tease l'arrivee imminente d'une configuration majeure sur le marche.\n\nJe donnerai bientot tous les details pour capturer ce mouvement important.",
-        "vu": 1798196486.5377145
-      },
-      {
-        "tweet_id": "2136548818380521851",
-        "url": "https://x.com/astronomer_zero/status/2136548818380521851",
-        "image": "",
-        "date": "Fri Dec 25 19:45:08 +0000 2026",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prends du recul sur le sens de mon travail. Le trading m'a apporte de l'argent, mais ce qui compte vraiment a mes yeux, c'est de laisser une trace durable en partageant mon systeme avec vous.",
-        "vu": 1798227965.3027015
-      },
-      {
         "tweet_id": "2136770147386093959",
         "url": "https://x.com/astronomer_zero/status/2136770147386093959",
         "image": "https://pbs.twimg.com/media/HadVHNjakAA_M0Z?format=jpg&name=orig",
@@ -2041,6 +2019,28 @@
         "statut": "analyse",
         "resume": "Je rappelle mon plan de trading sur les timeframes superieurs pour garder le cap.\n\nJe suis long localement et je vise plus haut sur les timeframes inferieurs, malgre la tendance de fond plus large.\n\nNe vous laissez pas effrayer par la lenteur du marche et prenez vos trades independamment.",
         "vu": 1798629360.2617705
+      },
+      {
+        "tweet_id": "tg-10333",
+        "url": "https://t.me/AstronomerZero/10333",
+        "image": "",
+        "date": "2026-12-30T22:32:09+00:00",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "analyse",
+        "resume": "Je continue de capitaliser sur mes positions acheteuses. Le trade se deroule comme prevu et je reste confiant dans la dynamique actuelle.",
+        "vu": 1798670063.0424776
+      },
+      {
+        "tweet_id": "tg-10336",
+        "url": "https://t.me/AstronomerZero/10336",
+        "image": "",
+        "date": "2026-12-30T22:32:35+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je commente un trade précédent où mon stop a été touché à un cheveu près.\n\nJe partage mes réflexions sur l'évolution de mes positions passées sans annoncer de nouvelle entrée.",
+        "vu": 1798670076.913066
       }
     ]
   },
