@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2135675500077133999",
       "2135742562308624561",
       "2135744537482195272",
       "2135861985241907242",
@@ -200,10 +199,10 @@
       "2138155651021095190",
       "2138167220484313406",
       "2138186334347186253",
-      "2138187246813819058"
+      "2138187246813819058",
+      "2138232545431187577"
     ],
     "empreintes": [
-      "txt:d399ed277d820f49",
       "img:HaLUcdJawAANwRz",
       "txt:7d4963fe140750e8",
       "txt:d903e1e76198dd58",
@@ -402,7 +401,8 @@
       "img:HaxARVMasAENqNE",
       "img:HaxLD0ibEAAGdio",
       "txt:2e78b6b7aa1b8a29",
-      "txt:9ef2e9414c01c2b5"
+      "txt:9ef2e9414c01c2b5",
+      "txt:50011c3b018c9727"
     ],
     "trades": [
       {
@@ -1603,17 +1603,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10291",
-        "url": "https://t.me/AstronomerZero/10291",
-        "image": "",
-        "date": "2026-12-25T10:27:54+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je commente un trade qui vient de se terminer et qui a bien fonctionné.\n\nC'est l'heure de faire le bilan de cette belle opération sur le marché.",
-        "vu": 1798194549.465268
-      },
-      {
         "tweet_id": "2136416426579873867",
         "url": "https://x.com/astronomer_zero/status/2136416426579873867",
         "image": "",
@@ -2041,6 +2030,17 @@
         "statut": "analyse",
         "resume": "J'explique pourquoi je n'utilise pas de stop loss rigide au debut de mes trades pour eviter d'exposer mes niveaux aux market makers.\n\nJe prefere une approche basee sur une invalidation douce au depart, quitte a placer un stop dur une fois que le prix s'est eloigne ou pour parer aux imprevus.",
         "vu": 1798618577.7128873
+      },
+      {
+        "tweet_id": "2138232545431187577",
+        "url": "https://x.com/astronomer_zero/status/2138232545431187577",
+        "image": "",
+        "date": "Wed Dec 30 11:15:39 +0000 2026",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "analyse",
+        "resume": "Je rappelle mon plan de trading sur les timeframes superieurs pour garder le cap.\n\nJe suis long localement et je vise plus haut sur les timeframes inferieurs, malgre la tendance de fond plus large.\n\nNe vous laissez pas effrayer par la lenteur du marche et prenez vos trades independamment.",
+        "vu": 1798629360.2617705
       }
     ]
   },
