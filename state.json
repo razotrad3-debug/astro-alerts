@@ -1,12 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10259",
-      "tg-10260",
-      "tg-10261",
-      "tg-10262",
-      "tg-10263",
-      "tg-10264",
       "tg-10265",
       "tg-10266",
       "tg-10267",
@@ -200,14 +194,15 @@
       "tg-10338",
       "tg-10339",
       "tg-10340",
-      "tg-10341"
+      "tg-10341",
+      "tg-10342",
+      "tg-10343",
+      "tg-10344",
+      "tg-10345",
+      "tg-10346",
+      "tg-10347"
     ],
     "empreintes": [
-      "txt:a4799be28cd17fa8",
-      "txt:ec1cb675d8affd07",
-      "txt:2b0d7acba39ccfc3",
-      "txt:b931d2d66fe3a709",
-      "img:HaMfOTkawAATLhn",
       "img:HaMgiIebkAAYDVz",
       "img:HaNwJADb0AARbp2",
       "img:HaOr4QXaAAAnczJ",
@@ -402,7 +397,12 @@
       "txt:067722b12fe1f65d",
       "txt:6ec8fa6d6be66bc7",
       "txt:0925120b9881a5ab",
-      "txt:723d1437e658a5c0"
+      "txt:723d1437e658a5c0",
+      "txt:497845bd0acb1aa7",
+      "txt:c6d3e40433aa3087",
+      "txt:6d22342934334f88",
+      "txt:b49c4ae9bf0bee4f",
+      "txt:01e1612b253b2e34"
     ],
     "trades": [
       {
@@ -1603,61 +1603,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10296",
-        "url": "https://t.me/AstronomerZero/10296",
-        "image": "",
-        "date": "2026-12-27T08:45:58+00:00",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "analyse",
-        "resume": "J'observe les tentatives de short des autres traders pendant que je réussis à attraper le point bas.\n\nJe reste positionné sur mon trade en profit.",
-        "vu": 1798361220.2377462
-      },
-      {
-        "tweet_id": "2137156500300918942",
-        "url": "https://x.com/astronomer_zero/status/2137156500300918942",
-        "image": "https://pbs.twimg.com/media/Hai0gHNaMAALKsm?format=jpg&name=orig",
-        "date": "Sun Dec 27 11:59:50 +0000 2026",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je partage une fable sur le marché, montrant comment beaucoup ont cherché à short trop tôt alors que la liquidité et le véritable objectif se situaient plus haut au-dessus des résistances.\n\nLe graphique en 2h illustre bien cette idée avec des niveaux clés comme le 42.7k long et les zones de \"cheese\" plus haut.",
-        "vu": 1798372897.2769005
-      },
-      {
-        "tweet_id": "tg-10299",
-        "url": "https://t.me/AstronomerZero/10299",
-        "image": "",
-        "date": "2026-12-27T20:03:26+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je fais tourner ma série avec quatre wins au compteur. Je laisse mon plan se dérouler tranquillement sans forcer.\n\nLe trade suit son cours comme prévu, il n'y a plus qu'à laisser faire le marché.",
-        "vu": 1798401827.7043316
-      },
-      {
-        "tweet_id": "2137278026413129748",
-        "url": "https://x.com/astronomer_zero/status/2137278026413129748",
-        "image": "",
-        "date": "Sun Dec 27 20:02:44 +0000 2026",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je fais le point sur ma série en cours avec quatre wins consécutifs, dont mon long d'hier pris à 49k et poussé jusqu'au TP2 à 50k. Je rappelle l'importance de garder la tête froide malgré les séries gagnantes pour éviter le piège de l'arrogance.\n\nJe patiente avant de repartir à l'attaque. Le prochain trade viert en temps voulu, sans précipitation ni excès de confiance.",
-        "vu": 1798401840.2886033
-      },
-      {
-        "tweet_id": "tg-10300",
-        "url": "https://t.me/AstronomerZero/10300",
-        "image": "",
-        "date": "2026-12-27T20:03:53+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je tiens a vous rappeler quelques elements de prudence face a l'euphorie ambiante, car la tentation d'augmenter la taille des positions est forte dans ces moments-la.\n\nRestez lucides sur le marche et ne vous laissez pas emporter par l'excitation.",
-        "vu": 1798401953.4681692
-      },
-      {
         "tweet_id": "tg-10301",
         "url": "https://t.me/AstronomerZero/10301",
         "image": "",
@@ -2041,6 +1986,61 @@
         "statut": "analyse",
         "resume": "Le long pris sur le dernier support se developpe bien apres la forte bougie haussiere.\n\nJ'ai securise le trade en mettant mon stop a break-even et j'ai commence a prendre des benefices sur les objectifs intermediaires.",
         "vu": 1798670340.3889227
+      },
+      {
+        "tweet_id": "tg-10342",
+        "url": "https://t.me/AstronomerZero/10342",
+        "image": "",
+        "date": "2026-12-30T22:37:50+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je signale que j'ai entoure l'entree sur le graphique, mais aucun element visuel n'est disponible pour verifier les niveaux de prix.\n\nRestez a l'ecoute pour de prochaines mises a jour sur mes graphiques.",
+        "vu": 1798670390.6632738
+      },
+      {
+        "tweet_id": "tg-10343",
+        "url": "https://t.me/AstronomerZero/10343",
+        "image": "",
+        "date": "2026-12-30T22:38:05+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je n'etais pas devant mes ecrans pendant le mouvement car je dormais. Ceux qui connaissent mon systeme savent comment j'aurais pu reagir.",
+        "vu": 1798670398.8501031
+      },
+      {
+        "tweet_id": "tg-10344",
+        "url": "https://t.me/AstronomerZero/10344",
+        "image": "",
+        "date": "2026-12-30T22:38:19+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Si le trade te met mal a l'aise, abandonne l'execution et contente-toi d'apprendre.\n\nLa gestion du stress prime toujours sur l'envie de forcer une position.",
+        "vu": 1798670406.5382109
+      },
+      {
+        "tweet_id": "tg-10346",
+        "url": "https://t.me/AstronomerZero/10346",
+        "image": "",
+        "date": "2026-12-30T22:38:32+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je partage une reflexion personnelle sur ma presence ici, sans aucun lien avec le marche ou le trading.",
+        "vu": 1798670420.9806082
+      },
+      {
+        "tweet_id": "tg-10347",
+        "url": "https://t.me/AstronomerZero/10347",
+        "image": "",
+        "date": "2026-12-30T22:38:44+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je célèbre ma série de six wins d'affilée, partagées en direct.\n\nLe trading se déroule bien en ce moment.",
+        "vu": 1798670428.3038235
       }
     ]
   },
