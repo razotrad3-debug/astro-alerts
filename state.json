@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10254",
       "tg-10255",
       "2135585524425617850",
       "2135586798097338562",
@@ -200,10 +199,10 @@
       "2138021608401043482",
       "2138027036941926621",
       "2138110876947566704",
-      "2138141957365051827"
+      "2138141957365051827",
+      "2138155651021095190"
     ],
     "empreintes": [
-      "txt:e9c1777e16b3a5b3",
       "txt:bcbbaf4a3332ce00",
       "img:HaLGN-kbkAE8l2g",
       "txt:8406155d5b4b5124",
@@ -402,7 +401,8 @@
       "txt:e798f63148343547",
       "txt:fbaa5241bca49f03",
       "img:HawYEPaasAAN3eI",
-      "img:HawxUEKa0AAYq7h"
+      "img:HawxUEKa0AAYq7h",
+      "img:HaxARVMasAENqNE"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2135204001369268656",
-        "url": "https://x.com/astronomer_zero/status/2135204001369268656",
-        "image": "https://pbs.twimg.com/media/HaHEuB3aUAAwady.jpg?name=orig",
-        "date": "2026-12-22T02:41:35+00:00",
-        "texte": "?a=uUVBBhpS6T_rh6XNdPg&s=19\n\n$btc long compounds\n\nAnd, the push 😉 Up 1000 points. TP1 here.✅️\n\nAlright! Beautiful push here. And so the 44.6k long compounds, positioned for the bigger move are indeed doing bigger move things.\n\nI said at 45k that if you want to play intraday, it's good to TP. We then pulled back locally from liquidity, but then coiled up for another move higher.\n\nAs promised, I said I wouldn't TP 45k and instead hold for a bigger move since we are outside of the weekend.\n\nAnd so where a 500 point move didn't, this 1000 point move brings us elegantly into TP1 territory for  the ",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Je prends mes profits sur le TP1 de mon long, suite au mouvement haussier de 1000 points. J'ai egalement cloture mon premier compound a breakeven.\n\nJe prefere conserver mon compound inferieur, qui est plus important en taille, pour viser le mouvement de fond. Je continue de gerer mes positions en temps reel.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe prends mes profits sur le TP1 de mon long, suite au mouvement haussier de 1000 points. J'ai egalement cloture mon premier compound a breakeven.\n\nJe prefere conserver mon compound inferieur, qui est plus important en taille, pour viser le mouvement de fond. Je continue de gerer mes positions en temps reel.\n\n<a href=\"https://x.com/astronomer_zero/status/2135204001369268656\">X</a>  ·  <i>22/12/2026 a 03h41</i>",
-        "vu": 1797907369.1292713
-      },
       {
         "tweet_id": "2135243766974005495",
         "url": "https://x.com/astronomer_zero/status/2135243766974005495",
@@ -1597,6 +1577,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>47 953.7</b> <i>(chart)</i>\nStop : <b>~47 500</b> <i>(est. 0,9 %)</i>\n\nMon stop a été touché après une petite mèche, clôturant le trade précédent sur un gain modeste de 0.78 RR. C'est le lot du trading en période de fêtes, mais cela reste correct.\n\nComme le setup tient toujours et que j'ai encore des attentes haussières, je me suis repositionné à l'entrée avec une taille réduite en réinvestissant une partie des gains précédents.\n\nJe garde les mêmes cibles qu'avant. Si vous ratez cette entrée locale, pas de panique, profitez des fêtes car ce n'est pas encore le mouvement majeur.\n\n<a href=\"https://x.com/astronomer_zero/status/2138141957365051827\">X</a>  ·  <i>30/12/2026 a 06h15</i>",
         "vu": 1798607767.8145483
+      },
+      {
+        "tweet_id": "2138155651021095190",
+        "url": "https://x.com/astronomer_zero/status/2138155651021095190",
+        "image": "https://pbs.twimg.com/media/HaxARVMasAENqNE?format=jpg&name=orig",
+        "date": "Wed Dec 30 06:10:06 +0000 2026",
+        "texte": "$btc longs \n\nFirst target hit here, took my TP 1 here.\n\nSame liquidity - old (wick) target I shared before, using same exact targets as mentioned.\n\nI also added on the charts if you caught it late or in general catch an entry late, on what to do for educational reasons.\n\nSay your entry was late, I would de-risk 50/60% here. That lowers your cost basis significantly, and then I would set SL around your cost basis.\n\nThat way, your trade is close to risk free and you manage from target-to-target from there.\n\nMuch better than doing nothing.\n\nAlways prioritizing risk management.\n\nEnjoy.",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Mon premier TP est atteint sur mes longs, je prends mes profits comme prevu sur les niveaux partages precedemment. \n\nJe partage un conseil de gestion du risque pour ceux qui seraient entres en retard : je recommande de de-risquer de 50 a 60% ici pour baisser son prix de revient et de placer son stop sur le cost basis.\n\nLa gestion du risque reste la priorite absolue pour securiser la position et gerer la suite sereinement.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nMon premier TP est atteint sur mes longs, je prends mes profits comme prevu sur les niveaux partages precedemment.\n\nJe partage un conseil de gestion du risque pour ceux qui seraient entres en retard : je recommande de de-risquer de 50 a 60% ici pour baisser son prix de revient et de placer son stop sur le cost basis.\n\nLa gestion du risque reste la priorite absolue pour securiser la position et gerer la suite sereinement.\n\n<a href=\"https://x.com/astronomer_zero/status/2138155651021095190\">X</a>  ·  <i>30/12/2026 a 07h10</i>",
+        "vu": 1798611359.9003136
       }
     ],
     "analyses": [
