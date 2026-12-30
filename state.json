@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10257",
-      "tg-10258",
       "tg-10259",
       "tg-10260",
       "tg-10261",
@@ -200,10 +198,11 @@
       "tg-10336",
       "tg-10337",
       "tg-10338",
-      "tg-10339"
+      "tg-10339",
+      "tg-10340",
+      "tg-10341"
     ],
     "empreintes": [
-      "img:HaL5VAVaAAA6r9g",
       "txt:a4799be28cd17fa8",
       "txt:ec1cb675d8affd07",
       "txt:2b0d7acba39ccfc3",
@@ -402,7 +401,8 @@
       "txt:ccde6aea58553283",
       "txt:067722b12fe1f65d",
       "txt:6ec8fa6d6be66bc7",
-      "txt:0925120b9881a5ab"
+      "txt:0925120b9881a5ab",
+      "txt:723d1437e658a5c0"
     ],
     "trades": [
       {
@@ -1603,28 +1603,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10293",
-        "url": "https://t.me/AstronomerZero/10293",
-        "image": "",
-        "date": "2026-12-27T08:45:38+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Le TP2 est touché et le trade progresse bien de 1.6%. \n\nJe continue de gérer ma position en cours sans ouvrir de nouveau trade pour l'instant.",
-        "vu": 1798361199.5467875
-      },
-      {
-        "tweet_id": "tg-10295",
-        "url": "https://t.me/AstronomerZero/10295",
-        "image": "",
-        "date": "2026-12-27T08:45:51+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "J'enchaîne une série de quatre trades gagnants d'affilée.\n\nLe momentum est bon et la dynamique actuelle se maintient bien.",
-        "vu": 1798361212.9789798
-      },
-      {
         "tweet_id": "tg-10296",
         "url": "https://t.me/AstronomerZero/10296",
         "image": "",
@@ -2041,6 +2019,28 @@
         "statut": "analyse",
         "resume": "Je donne des explications sur la gestion d'un trade pour ceux qui sont entres plus tard dans le mouvement.\n\nAucune nouvelle position n'est ouverte ici.",
         "vu": 1798670282.6721022
+      },
+      {
+        "tweet_id": "tg-10340",
+        "url": "https://t.me/AstronomerZero/10340",
+        "image": "",
+        "date": "2026-12-30T22:37:24+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je rappelle simplement mon analyse precedente concernant un possible pullback sur signal d'absorption. \n\nAucun trade n'est pris ou annonce dans ce message.",
+        "vu": 1798670331.0497463
+      },
+      {
+        "tweet_id": "tg-10341",
+        "url": "https://t.me/AstronomerZero/10341",
+        "image": "https://cdn4.telesco.pe/file/iLatpdDb-nm5HcMzhVdn1fxxNMK5zMavgkbqJ7nSAMVEgtULtcNQZ2z7arm7f1_fRm67QpXMcw0wZkFVyi3kEm_SY-Sv9OXQpdXP3spwurgtAhBXK0Dgwctd35Bph5n2PkEljtysUOaXSJ8Sa_dx9tz-kUgMfIBpD-3Bl6eHVW5xxnKUm6Pq4MMevuwIw9v7sApc66uJKk0p8gLqU_-wafcMneiAUG1DmBaUkeYmAMc2P6IzOomth854TqCzWG5AivxtIRUb-lK6-32Kqr-tVKHfHHVHpOUsU-ylctCXMe55NgEe2zk5f6UU7IZMfDJTJSLdh-LEA1AUg4-W6XeDGQ.jpg",
+        "date": "2026-12-30T22:37:41+00:00",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "analyse",
+        "resume": "Le long pris sur le dernier support se developpe bien apres la forte bougie haussiere.\n\nJ'ai securise le trade en mettant mon stop a break-even et j'ai commence a prendre des benefices sur les objectifs intermediaires.",
+        "vu": 1798670340.3889227
       }
     ]
   },
