@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10265",
-      "tg-10266",
       "tg-10267",
       "tg-10268",
       "tg-10269",
@@ -200,11 +198,11 @@
       "tg-10344",
       "tg-10345",
       "tg-10346",
-      "tg-10347"
+      "tg-10347",
+      "tg-10348",
+      "tg-10349"
     ],
     "empreintes": [
-      "img:HaMgiIebkAAYDVz",
-      "img:HaNwJADb0AARbp2",
       "img:HaOr4QXaAAAnczJ",
       "img:HaOv0jjbMAIleVe",
       "img:HaQbJAMbAAAiT08",
@@ -402,7 +400,9 @@
       "txt:c6d3e40433aa3087",
       "txt:6d22342934334f88",
       "txt:b49c4ae9bf0bee4f",
-      "txt:01e1612b253b2e34"
+      "txt:01e1612b253b2e34",
+      "txt:4e95703f9aa349a7",
+      "txt:97c35e46df9e810f"
     ],
     "trades": [
       {
@@ -1603,17 +1603,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10301",
-        "url": "https://t.me/AstronomerZero/10301",
-        "image": "",
-        "date": "2026-12-27T20:04:17+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "La psychologie derrière mes trades compte autant que l'exécution, et les deux se complètent. Beaucoup d'entre vous le savent.\n\nJe partage cette réflexion sur l'état d'esprit nécessaire pour trader.",
-        "vu": 1798401962.154119
-      },
-      {
         "tweet_id": "tg-10302",
         "url": "https://t.me/AstronomerZero/10302",
         "image": "",
@@ -2041,12 +2030,23 @@
         "statut": "analyse",
         "resume": "Je célèbre ma série de six wins d'affilée, partagées en direct.\n\nLe trading se déroule bien en ce moment.",
         "vu": 1798670428.3038235
+      },
+      {
+        "tweet_id": "tg-10349",
+        "url": "https://t.me/AstronomerZero/10349",
+        "image": "",
+        "date": "2026-12-30T22:39:39+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "J'ai du aller a l'encontre des idees de plusieurs amis proches sur ce trade, car ils utilisent des systemes de trading plus anciens.\n\nC'est parfois necessaire de s'isoler et de faire confiance a sa propre lecture du marche.",
+        "vu": 1798670514.0805795
       }
     ]
   },
   "_horodatages": {
     "apify": 1797512804.0419562,
-    "x_429": 1798669784.195773
+    "x_429": 1798670504.1585107
   },
   "_compteurs": {
     "astronomer_zero@fxtwitter": 21991,
