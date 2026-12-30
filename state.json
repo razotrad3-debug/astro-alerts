@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2135905635254595801",
-      "2135912296849530967",
-      "2135978439245168986",
       "tg-10257",
       "tg-10258",
       "tg-10259",
@@ -200,12 +197,12 @@
       "tg-10332",
       "tg-10333",
       "tg-10335",
-      "tg-10336"
+      "tg-10336",
+      "tg-10337",
+      "tg-10338",
+      "tg-10339"
     ],
     "empreintes": [
-      "txt:d903e1e76198dd58",
-      "txt:dde6ee8e41abc755",
-      "img:HaLqrReacAApbk-",
       "img:HaL5VAVaAAA6r9g",
       "txt:a4799be28cd17fa8",
       "txt:ec1cb675d8affd07",
@@ -402,7 +399,10 @@
       "txt:9ef2e9414c01c2b5",
       "txt:50011c3b018c9727",
       "img:Ha0gj4jbEAAJlF3",
-      "txt:ccde6aea58553283"
+      "txt:ccde6aea58553283",
+      "txt:067722b12fe1f65d",
+      "txt:6ec8fa6d6be66bc7",
+      "txt:0925120b9881a5ab"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2135475166880936190",
-        "url": "https://x.com/astronomer_zero/status/2135475166880936190",
-        "image": "https://pbs.twimg.com/media/HaK5X-pbUAAVbEb.jpg?name=orig",
-        "date": "2026-12-22T20:40:15+00:00",
-        "texte": "$btc long compounds (the hunt for cheese)\n\n28 minutes later, trade up 4.5 RR. ✅ Next TP locked in here.\n\nAlright, 28 minutes ago I told you higher is loader, since people were absolutely shorting the living mice out of it.\n\nImo the cheese is earnt higher imo.\n\nNot many expected this upside move, most posted some random triangle idea and how lower is coming.\n\nNot the way it was meant to be, the cheese was located higher instead...\n\nNow 3/4th on the way to the cheese.\n\nA great spot for a next TP. Taking off the next TP here.\n\nThis trade is now a proper W, because no trade up 4.5 RR should ever e",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Mes longs progressent bien et le trade affiche déjà un bel avantage avec un TP pris sur ce niveau.\n\nJe sécurise la suite car un trade à ce stade ne doit jamais se terminer en perte ou même à break-even.\n\nIl me reste environ un tiers de la position pour viser plus haut et aller chercher les derniers objectifs.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nMes longs progressent bien et le trade affiche déjà un bel avantage avec un TP pris sur ce niveau.\n\nJe sécurise la suite car un trade à ce stade ne doit jamais se terminer en perte ou même à break-even.\n\nIl me reste environ un tiers de la position pour viser plus haut et aller chercher les derniers objectifs.\n\n<a href=\"https://x.com/astronomer_zero/status/2135475166880936190\">X</a>  ·  <i>22/12/2026 a 21h40</i>",
-        "vu": 1797972123.706356
-      },
       {
         "tweet_id": "tg-10235",
         "url": "https://t.me/AstronomerZero/10235",
@@ -1599,31 +1579,29 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe cloture 40% de ma position actuelle, ce qui constitue la majorite de mon trade. C'est ma sixieme victoire consecutive, realisee en suivant mon plan de priviliegier les longs sur cette fin de mois.\n\nBien que la liquidite soit toujours presente au-dessus, nous sommes en periode de transition annuelle et de vacances. Je reste discipline et prudent avec mon risk management.\n\nJe profite de ce succes pour clore ce chapitre et me preparer pour le prochain trade.\n\n<a href=\"https://x.com/astronomer_zero/status/2138402463501946986\">X</a>  ·  <i>30/12/2026 a 23h30</i>",
         "vu": 1798669886.0249572
+      },
+      {
+        "tweet_id": "tg-10338",
+        "url": "https://t.me/AstronomerZero/10338",
+        "image": "",
+        "date": "2026-12-30T22:36:32+00:00",
+        "texte": "Had to relong, price even ran away 300 or something dollars before I could share the post. That's a frustrating feeling since I share all my trades",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "J'ai dû me replacer à l'achat dans la précipitation, le prix s'étant envolé de quelques centaines de dollars avant que je puisse poster.\n\nC'est toujours frustrant de voir le marché partir sans nous quand on essaie de partager chaque mouvement en temps réel.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b>\n\nJ'ai dû me replacer à l'achat dans la précipitation, le prix s'étant envolé de quelques centaines de dollars avant que je puisse poster.\n\nC'est toujours frustrant de voir le marché partir sans nous quand on essaie de partager chaque mouvement en temps réel.\n\n<a href=\"https://t.me/AstronomerZero/10338\">X</a>  ·  <i>30/12/2026 a 23h36</i>",
+        "vu": 1798670274.802534
       }
     ],
     "analyses": [
-      {
-        "tweet_id": "2136770147386093959",
-        "url": "https://x.com/astronomer_zero/status/2136770147386093959",
-        "image": "https://pbs.twimg.com/media/HadVHNjakAA_M0Z?format=jpg&name=orig",
-        "date": "Sat Dec 26 10:24:37 +0000 2026",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "J'analyse la structure actuelle du marché en comparant la configuration présente avec le mouvement précédent.\n\nJe préviens qu'il ne faut pas shorter sous la zone clé, qualifiée de 'cheese', même si le prix descend chercher de la liquidité ce week-end.\n\nJ'attends le contexte de la semaine prochaine avant de chercher de nouvelles opportunités.",
-        "vu": 1798281978.249124
-      },
-      {
-        "tweet_id": "2136830376521679010",
-        "url": "https://x.com/astronomer_zero/status/2136830376521679010",
-        "image": "",
-        "date": "Sat Dec 26 14:23:56 +0000 2026",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je partage une réflexion sur les contradictions que je vois souvent chez certains investisseurs. Ils prônent le DCA comme stratégie fiable tout en étant baissiers sur le marché, ce qui est incohérent.\n\nIl est inutile de donner des conseils financiers que l'on ne suit pas soi-même. Si l'on ne croit pas assez en ses propres prédictions pour agir, il ne faut pas s'attendre à ce que les autres le fassent.",
-        "vu": 1798295479.3031669
-      },
       {
         "tweet_id": "tg-10293",
         "url": "https://t.me/AstronomerZero/10293",
@@ -2041,6 +2019,28 @@
         "statut": "analyse",
         "resume": "Je commente un trade précédent où mon stop a été touché à un cheveu près.\n\nJe partage mes réflexions sur l'évolution de mes positions passées sans annoncer de nouvelle entrée.",
         "vu": 1798670076.913066
+      },
+      {
+        "tweet_id": "tg-10337",
+        "url": "https://t.me/AstronomerZero/10337",
+        "image": "",
+        "date": "2026-12-30T22:36:04+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je fais le bilan de mon dernier trade qui n'a pas atteint le ratio risque-rendement espere.\n\nLa dynamique initiale visait plus haut mais le mouvement s'est essouffle.",
+        "vu": 1798670264.79114
+      },
+      {
+        "tweet_id": "tg-10339",
+        "url": "https://t.me/AstronomerZero/10339",
+        "image": "",
+        "date": "2026-12-30T22:36:50+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je donne des explications sur la gestion d'un trade pour ceux qui sont entres plus tard dans le mouvement.\n\nAucune nouvelle position n'est ouverte ici.",
+        "vu": 1798670282.6721022
       }
     ]
   },
