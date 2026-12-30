@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10253",
       "tg-10254",
       "tg-10255",
       "2135585524425617850",
@@ -200,10 +199,10 @@
       "2138011964043628637",
       "2138021608401043482",
       "2138027036941926621",
-      "2138110876947566704"
+      "2138110876947566704",
+      "2138141957365051827"
     ],
     "empreintes": [
-      "txt:d9811d9b2f7c8839",
       "txt:e9c1777e16b3a5b3",
       "txt:bcbbaf4a3332ce00",
       "img:HaLGN-kbkAE8l2g",
@@ -402,18 +401,10 @@
       "img:Hau9gXVakAAF_iD",
       "txt:e798f63148343547",
       "txt:fbaa5241bca49f03",
-      "img:HawYEPaasAAN3eI"
+      "img:HawYEPaasAAN3eI",
+      "img:HawxUEKa0AAYq7h"
     ],
     "trades": [
-      {
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "ouverture",
-        "entree": 80186.0,
-        "instant": 1793826224.0,
-        "message_id": 399,
-        "tweet_id": "2118086818331799868"
-      },
       {
         "ticker": "BTC",
         "sens": "long",
@@ -764,30 +755,19 @@
         "instant": 1798461478.0,
         "message_id": 825,
         "tweet_id": "2137528483106705410"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": 47953.7,
+        "instant": 1798607742.0,
+        "message_id": 852,
+        "tweet_id": "2138141957365051827"
       }
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2135136286226911570",
-        "url": "https://x.com/astronomer_zero/status/2135136286226911570",
-        "image": "https://pbs.twimg.com/media/HaGGul4a0AASjxI?format=jpg&name=orig",
-        "date": "Mon Dec 21 22:12:14 +0000 2026",
-        "texte": "$btc \n\nSo again note the reaction. If you want to use my entries as intraday, you can form a more aggressive TP plan with in-and-outs.\n\nBut I am staying in for the bigger move, compounding my longs from 42.7k, so an earlier TP doesn't make sense for me personally.\n\nSo intraday trades as I have shown during the weekend versus a bigger move now, are two completely different strategies, yet the technical entries still overlap, depending on your approach.",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 42700,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Je garde mes longs ouverts depuis 42.7k pour viser un mouvement plus large, contrairement aux stratégies intraday plus courtes.\n\nLes entrées techniques se ressemblent, mais la gestion dépend de votre approche et de votre plan de TP.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 700</b>\n\nJe garde mes longs ouverts depuis 42.7k pour viser un mouvement plus large, contrairement aux stratégies intraday plus courtes.\n\nLes entrées techniques se ressemblent, mais la gestion dépend de votre approche et de votre plan de TP.\n\n<a href=\"https://x.com/astronomer_zero/status/2135136286226911570\">X</a>  ·  <i>21/12/2026 a 23h12</i>",
-        "vu": 1797891374.112242
-      },
       {
         "tweet_id": "2135204001369268656",
         "url": "https://x.com/astronomer_zero/status/2135204001369268656",
@@ -1597,6 +1577,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nStop : <b>47 644.6</b> <i>(chart)</i>\n\nJe fais le point sur mon long en cours et j'en profite pour remonter mon stop de maniere strategique. Cela me permet de securiser davantage mes gains alors que mes premiers TP ont deja ete atteints.\n\nIl ne s'agit pas de la grande tendance que j'attends pour bientot, mais d'un trade intraday pour garder le rythme et faire grandir ma serie de trades gagnants.\n\nJe continue de gerer mes positions restantes avec precision en attendant le vrai gros mouvement.\n\n<a href=\"https://x.com/astronomer_zero/status/2138110876947566704\">X</a>  ·  <i>30/12/2026 a 04h12</i>",
         "vu": 1798600570.94307
+      },
+      {
+        "tweet_id": "2138141957365051827",
+        "url": "https://x.com/astronomer_zero/status/2138141957365051827",
+        "image": "https://pbs.twimg.com/media/HawxUEKa0AAYq7h?format=jpg&name=orig",
+        "date": "Wed Dec 30 05:15:42 +0000 2026",
+        "texte": "$btc longs \n\nLast longs ended at +0.78 RR. Took the next long here (idea still valid)\n\nSigh, stop loss has been run an hour after I shared my change.\n\nClassic holiday period experience.\n\nAll good but it does finish the trade in 0.78RR instead of 1.1RR, bitter sweet.\n\n0.78 RR is nothing bad for holiday period, but nothing excellent either.\n\nRecord of the current streak thus far therefore is:\n\n➡️Sat 19 Dec weekend longs: +0.67 RR\n➡️Mon 21 Dec Big move longs: +4.05 RR\n➡️ETH Christmas longs: + 2.12 RR\n➡️Saturday 26 Dec weekend longs: + 0.88 RR\n➡️Mon 28 Dec longs: +0.78 RR\n\n90% longs and being offe",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "ouverture",
+        "entree": 47953.7,
+        "zone_entree": null,
+        "stop": 47500,
+        "stop_source": "estime",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Mon stop a été touché après une petite mèche, clôturant le trade précédent sur un gain modeste de 0.78 RR. C'est le lot du trading en période de fêtes, mais cela reste correct.\n\nComme le setup tient toujours et que j'ai encore des attentes haussières, je me suis repositionné à l'entrée avec une taille réduite en réinvestissant une partie des gains précédents.\n\nJe garde les mêmes cibles qu'avant. Si vous ratez cette entrée locale, pas de panique, profitez des fêtes car ce n'est pas encore le mouvement majeur.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>47 953.7</b> <i>(chart)</i>\nStop : <b>~47 500</b> <i>(est. 0,9 %)</i>\n\nMon stop a été touché après une petite mèche, clôturant le trade précédent sur un gain modeste de 0.78 RR. C'est le lot du trading en période de fêtes, mais cela reste correct.\n\nComme le setup tient toujours et que j'ai encore des attentes haussières, je me suis repositionné à l'entrée avec une taille réduite en réinvestissant une partie des gains précédents.\n\nJe garde les mêmes cibles qu'avant. Si vous ratez cette entrée locale, pas de panique, profitez des fêtes car ce n'est pas encore le mouvement majeur.\n\n<a href=\"https://x.com/astronomer_zero/status/2138141957365051827\">X</a>  ·  <i>30/12/2026 a 06h15</i>",
+        "vu": 1798607767.8145483
       }
     ],
     "analyses": [
