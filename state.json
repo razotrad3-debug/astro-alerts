@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10252",
       "tg-10253",
       "tg-10254",
       "tg-10255",
@@ -200,10 +199,10 @@
       "2137862662294007865",
       "2138011964043628637",
       "2138021608401043482",
-      "2138027036941926621"
+      "2138027036941926621",
+      "2138110876947566704"
     ],
     "empreintes": [
-      "img:HaLAj4Na0AEq0La",
       "txt:d9811d9b2f7c8839",
       "txt:e9c1777e16b3a5b3",
       "txt:bcbbaf4a3332ce00",
@@ -402,7 +401,8 @@
       "txt:895d15e942dddcff",
       "img:Hau9gXVakAAF_iD",
       "txt:e798f63148343547",
-      "txt:fbaa5241bca49f03"
+      "txt:fbaa5241bca49f03",
+      "img:HawYEPaasAAN3eI"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2134960089387991051",
-        "url": "https://x.com/astronomer_zero/status/2134960089387991051",
-        "image": "https://pbs.twimg.com/media/HaDl39CbYAEgF2e?format=jpg&name=orig",
-        "date": "Mon Dec 21 10:32:05 +0000 2026",
-        "texte": "$btc btc longs\n\nNotice local liquidity rejection again (at 46k) for the precision in-and-out play.\n\nWhich is good to see work out. But again not what I am doing here with this compound. I am holding it to bring the bigger swing home which is I am planning here.\n\nStill not added in the other 2 opportunistic limits pending.\n\nThey are only for if the longs TP2 and TP1 levels (where I took profits on the long) are comparable to how the first compound is on done below TP3 (sell high buy low principle).",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Je garde mes longs ouverts pour aller chercher le grand swing prevu plus bas. Le rejet de la liquidite locale a 46k fonctionne bien, mais ce n'est pas le cœur de ma strategie actuelle avec ce compound.\n\nJe n'ai pas encore ajoute mes deux limites opportunistes en attente. Elles ne serviront que si les niveaux de TP1 et TP2 reagissent correctement par rapport au premier compound.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe garde mes longs ouverts pour aller chercher le grand swing prevu plus bas. Le rejet de la liquidite locale a 46k fonctionne bien, mais ce n'est pas le cœur de ma strategie actuelle avec ce compound.\n\nJe n'ai pas encore ajoute mes deux limites opportunistes en attente. Elles ne serviront que si les niveaux de TP1 et TP2 reagissent correctement par rapport au premier compound.\n\n<a href=\"https://x.com/astronomer_zero/status/2134960089387991051\">X</a>  ·  <i>21/12/2026 a 11h32</i>",
-        "vu": 1797849164.0531833
-      },
       {
         "tweet_id": "2135136286226911570",
         "url": "https://x.com/astronomer_zero/status/2135136286226911570",
@@ -1597,6 +1577,26 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe reste en position sur mes longs, avec 40% de la taille initiale toujours active. J'ai deja encaisse deux TP et verrouille un ratio de 1.1 RR sur ce trade.\n\nIl s'agit de mouvements intraday ou de taille moyenne. Je ne suis pas encore sur le gros mouvement que j'attends, mais je continue de construire mon capital pour etre pret le moment venu.\n\n<a href=\"https://x.com/astronomer_zero/status/2137739091102085533\">X</a>  ·  <i>29/12/2026 a 03h39</i>",
         "vu": 1798511977.0684075
+      },
+      {
+        "tweet_id": "2138110876947566704",
+        "url": "https://x.com/astronomer_zero/status/2138110876947566704",
+        "image": "https://pbs.twimg.com/media/HawYEPaasAAN3eI?format=jpg&name=orig",
+        "date": "Wed Dec 30 03:12:11 +0000 2026",
+        "texte": "$btc longs V\n\nTrailed my stop higher here on remainders.\n\nAlright now with all the talk on the next big move aside, back to business on the hourly timeframes, keeping the streak going.\n\nQuite an honour to but that \"V\" again at the top, hitting five in the streak up and rolling.\n\nLong hit 2 targets so far and 1.1 RR is locked in.\n\nNow that we finally planted a higher low, I also moved my stop higher here now.\n\nAt first, it seems like a small move but this effectively reduces the risk of the remainder from 40% (0.4 RR) to 32% (0.32 RR), safeguarding the trade from 0.7 RR up to 0.78RR baseline no",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": 47644.6,
+        "stop_source": "chart",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Je fais le point sur mon long en cours et j'en profite pour remonter mon stop de maniere strategique. Cela me permet de securiser davantage mes gains alors que mes premiers TP ont deja ete atteints.\n\nIl ne s'agit pas de la grande tendance que j'attends pour bientot, mais d'un trade intraday pour garder le rythme et faire grandir ma serie de trades gagnants.\n\nJe continue de gerer mes positions restantes avec precision en attendant le vrai gros mouvement.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nStop : <b>47 644.6</b> <i>(chart)</i>\n\nJe fais le point sur mon long en cours et j'en profite pour remonter mon stop de maniere strategique. Cela me permet de securiser davantage mes gains alors que mes premiers TP ont deja ete atteints.\n\nIl ne s'agit pas de la grande tendance que j'attends pour bientot, mais d'un trade intraday pour garder le rythme et faire grandir ma serie de trades gagnants.\n\nJe continue de gerer mes positions restantes avec precision en attendant le vrai gros mouvement.\n\n<a href=\"https://x.com/astronomer_zero/status/2138110876947566704\">X</a>  ·  <i>30/12/2026 a 04h12</i>",
+        "vu": 1798600570.94307
       }
     ],
     "analyses": [
