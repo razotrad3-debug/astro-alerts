@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2135742562308624561",
       "2135744537482195272",
       "2135861985241907242",
       "2135870382859337853",
@@ -200,10 +199,10 @@
       "2138167220484313406",
       "2138186334347186253",
       "2138187246813819058",
-      "2138232545431187577"
+      "2138232545431187577",
+      "2138402463501946986"
     ],
     "empreintes": [
-      "img:HaLUcdJawAANwRz",
       "txt:7d4963fe140750e8",
       "txt:d903e1e76198dd58",
       "txt:dde6ee8e41abc755",
@@ -402,7 +401,8 @@
       "img:HaxLD0ibEAAGdio",
       "txt:2e78b6b7aa1b8a29",
       "txt:9ef2e9414c01c2b5",
-      "txt:50011c3b018c9727"
+      "txt:50011c3b018c9727",
+      "img:Ha0gj4jbEAAJlF3"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2135354799147393305",
-        "url": "https://x.com/astronomer_zero/status/2135354799147393305",
-        "image": "https://pbs.twimg.com/media/HaJNIKMbcAACxNW?format=jpg&name=orig",
-        "date": "Tue Dec 22 12:40:31 +0000 2026",
-        "texte": "$btc long compounds\n\nAnother 9 hours in. Went ahead and locked in the win with a time based TP2. Higher is still coming, but might take more patience.\n\nAlright, slight unorthodox TP here on my end, TP'ing twice at the same level. Where we are seeing the market prepare for NYO.\n\nStill confident we reach upside. But given NYO nearing and it still being Tuesday/the weekly opening context still shaping its tail, I still want to act cautiously and respect both time and price.\n\nSo with this TP, I am performing a time based take profit 2 of the trade, where last TP was 9 hours ago by now.\n\nFully clos",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": 70,
-        "resume": "Je prends mes profits sur une partie importante de mes longs avec un TP temporel basé sur l'approche de l'ouverture de New York, verrouillant ainsi un gain moyen de 1.8 RR.\n\nJe garde une forte conviction haussière pour la suite et je continue de tenir le reste de mes positions, notamment mes swings initiés plus bas sur les 42.7k.\n\nLa patience reste de mise face à une price action parfois décevante, mais la structure globale n'a pas changé et je vise toujours plus haut.",
-        "confiance": null,
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe prends mes profits sur une partie importante de mes longs avec un TP temporel basé sur l'approche de l'ouverture de New York, verrouillant ainsi un gain moyen de 1.8 RR.\n\nJe garde une forte conviction haussière pour la suite et je continue de tenir le reste de mes positions, notamment mes swings initiés plus bas sur les 42.7k.\n\nLa patience reste de mise face à une price action parfois décevante, mais la structure globale n'a pas changé et je vise toujours plus haut.\n\n<a href=\"https://x.com/astronomer_zero/status/2135354799147393305\">X</a>  ·  <i>22/12/2026 a 13h40</i>",
-        "vu": 1797943558.4240255
-      },
       {
         "tweet_id": "2135475166880936190",
         "url": "https://x.com/astronomer_zero/status/2135475166880936190",
@@ -1599,6 +1579,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nTP : 48 807.1 <i>(chart)</i>\n\nJ'observe la reaction exacte sur mon niveau de TP.\n\nLa liquidation des positions a tres fort levier provoque ces reactions locales sur le marche.\n\nJe surveille la dissipation de cette liquidite grace a l'open interest et au volume pour chercher la suite du mouvement.\n\n<a href=\"https://x.com/astronomer_zero/status/2138167220484313406\">X</a>  ·  <i>30/12/2026 a 07h56</i>",
         "vu": 1798614097.9193664
+      },
+      {
+        "tweet_id": "2138402463501946986",
+        "url": "https://x.com/astronomer_zero/status/2138402463501946986",
+        "image": "https://pbs.twimg.com/media/Ha0gj4jbEAAJlF3?format=jpg&name=orig",
+        "date": "Wed Dec 30 22:30:51 +0000 2026",
+        "texte": "$btc longs \n\nAnd the push, another long, another W✅. SIX WINS IN A ROW💰 With all executions shared here.\n\nAll presented on my timeline...\n\nAlright! We are receiving another touchdown. \n\nTrade is up 4%. Well beyond my second target, and so this is where I take my TP 2.\n\nIt also locks in the sixth win in a row.\n\nAll those wins, consistent of longs and longs only, on the backbone of my plan to go 90% longs only the second half of December, my ancient plan.\n\nWe are the 31st of Dec and so we indeed longed again.\n\nNot just a normal long either, it was one where I changed my SL by half a %, that very",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 40,
+        "resume": "Je cloture 40% de ma position actuelle, ce qui constitue la majorite de mon trade. C'est ma sixieme victoire consecutive, realisee en suivant mon plan de priviliegier les longs sur cette fin de mois.\n\nBien que la liquidite soit toujours presente au-dessus, nous sommes en periode de transition annuelle et de vacances. Je reste discipline et prudent avec mon risk management.\n\nJe profite de ce succes pour clore ce chapitre et me preparer pour le prochain trade.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nJe cloture 40% de ma position actuelle, ce qui constitue la majorite de mon trade. C'est ma sixieme victoire consecutive, realisee en suivant mon plan de priviliegier les longs sur cette fin de mois.\n\nBien que la liquidite soit toujours presente au-dessus, nous sommes en periode de transition annuelle et de vacances. Je reste discipline et prudent avec mon risk management.\n\nJe profite de ce succes pour clore ce chapitre et me preparer pour le prochain trade.\n\n<a href=\"https://x.com/astronomer_zero/status/2138402463501946986\">X</a>  ·  <i>30/12/2026 a 23h30</i>",
+        "vu": 1798669886.0249572
       }
     ],
     "analyses": [
