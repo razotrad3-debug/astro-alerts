@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10255",
       "2135585524425617850",
       "2135586798097338562",
       "2135675500077133999",
@@ -200,10 +199,10 @@
       "2138027036941926621",
       "2138110876947566704",
       "2138141957365051827",
-      "2138155651021095190"
+      "2138155651021095190",
+      "2138167220484313406"
     ],
     "empreintes": [
-      "txt:bcbbaf4a3332ce00",
       "img:HaLGN-kbkAE8l2g",
       "txt:8406155d5b4b5124",
       "txt:d399ed277d820f49",
@@ -402,7 +401,8 @@
       "txt:fbaa5241bca49f03",
       "img:HawYEPaasAAN3eI",
       "img:HawxUEKa0AAYq7h",
-      "img:HaxARVMasAENqNE"
+      "img:HaxARVMasAENqNE",
+      "img:HaxLD0ibEAAGdio"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2135243766974005495",
-        "url": "https://x.com/astronomer_zero/status/2135243766974005495",
-        "image": "https://pbs.twimg.com/media/HaHo2DXbUAA99TK?format=jpg&name=orig",
-        "date": "Tue Dec 22 05:19:19 +0000 2026",
-        "texte": "$btc big swing longs (number 3)\n\nApparently, my reasoning for every trade I take is sometimes too long.\n\nSo here is a short version.\n\nA group of mice are on the hunt for cheese.\n\nIf they look for lower, they will starve, if they look for 90% longs, they will feast. https://t.co/6Fd2hqlmtt",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Je prends un gros swing long sur le BTC, le troisième de la série.\n\nJe garde mes explications simples cette fois : les acheteurs cherchent le fromage plus haut, viser majoritairement le côté acheteur va payer.\n\nLe graphique montre une structure qui repart vers le haut après ce test.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b>\n\nJe prends un gros swing long sur le BTC, le troisième de la série.\n\nJe garde mes explications simples cette fois : les acheteurs cherchent le fromage plus haut, viser majoritairement le côté acheteur va payer.\n\nLe graphique montre une structure qui repart vers le haut après ce test.\n\n<a href=\"https://x.com/astronomer_zero/status/2135243766974005495\">X</a>  ·  <i>22/12/2026 a 06h19</i>",
-        "vu": 1797917479.740517
-      },
       {
         "tweet_id": "2135354799147393305",
         "url": "https://x.com/astronomer_zero/status/2135354799147393305",
@@ -1597,6 +1577,28 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\n\nMon premier TP est atteint sur mes longs, je prends mes profits comme prevu sur les niveaux partages precedemment.\n\nJe partage un conseil de gestion du risque pour ceux qui seraient entres en retard : je recommande de de-risquer de 50 a 60% ici pour baisser son prix de revient et de placer son stop sur le cost basis.\n\nLa gestion du risque reste la priorite absolue pour securiser la position et gerer la suite sereinement.\n\n<a href=\"https://x.com/astronomer_zero/status/2138155651021095190\">X</a>  ·  <i>30/12/2026 a 07h10</i>",
         "vu": 1798611359.9003136
+      },
+      {
+        "tweet_id": "2138167220484313406",
+        "url": "https://x.com/astronomer_zero/status/2138167220484313406",
+        "image": "https://pbs.twimg.com/media/HaxLD0ibEAAGdio?format=jpg&name=orig",
+        "date": "Wed Dec 30 06:56:05 +0000 2026",
+        "texte": "$btc longs \n\nNote the reaction at my TP level.\n\nGood levels align with high amounts of high leveraged liquidity therefore give local reactions, to punish that very local liquidity.\n\nAt its first degree we saw what: 0.6% and then it locally retracts already.\n\nWhy 0.6% exactly?\n\nBecause that's the exact point 150x is liquidated (stage 1 of high lev liquidations)\n\nIf you monitor, you simply look for that liquidity to dissipate which is when you expect higher.\n\nThe simplest way of confirming liquidity was there and is dissipating is to monitor OI drops, price drops, pair volume and delta with it a",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [
+          48807.1
+        ],
+        "cloture_pct": null,
+        "resume": "J'observe la reaction exacte sur mon niveau de TP.\n\nLa liquidation des positions a tres fort levier provoque ces reactions locales sur le marche.\n\nJe surveille la dissipation de cette liquidite grace a l'open interest et au volume pour chercher la suite du mouvement.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nTP : 48 807.1 <i>(chart)</i>\n\nJ'observe la reaction exacte sur mon niveau de TP.\n\nLa liquidation des positions a tres fort levier provoque ces reactions locales sur le marche.\n\nJe surveille la dissipation de cette liquidite grace a l'open interest et au volume pour chercher la suite du mouvement.\n\n<a href=\"https://x.com/astronomer_zero/status/2138167220484313406\">X</a>  ·  <i>30/12/2026 a 07h56</i>",
+        "vu": 1798614097.9193664
       }
     ],
     "analyses": [
