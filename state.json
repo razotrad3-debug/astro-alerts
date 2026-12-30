@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2135585524425617850",
-      "2135586798097338562",
       "2135675500077133999",
       "2135742562308624561",
       "2135744537482195272",
@@ -200,11 +198,11 @@
       "2138110876947566704",
       "2138141957365051827",
       "2138155651021095190",
-      "2138167220484313406"
+      "2138167220484313406",
+      "2138186334347186253",
+      "2138187246813819058"
     ],
     "empreintes": [
-      "img:HaLGN-kbkAE8l2g",
-      "txt:8406155d5b4b5124",
       "txt:d399ed277d820f49",
       "img:HaLUcdJawAANwRz",
       "txt:7d4963fe140750e8",
@@ -402,7 +400,9 @@
       "img:HawYEPaasAAN3eI",
       "img:HawxUEKa0AAYq7h",
       "img:HaxARVMasAENqNE",
-      "img:HaxLD0ibEAAGdio"
+      "img:HaxLD0ibEAAGdio",
+      "txt:2e78b6b7aa1b8a29",
+      "txt:9ef2e9414c01c2b5"
     ],
     "trades": [
       {
@@ -1603,28 +1603,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2136322505023664190",
-        "url": "https://x.com/astronomer_zero/status/2136322505023664190",
-        "image": "",
-        "date": "Fri Dec 25 04:45:50 +0000 2026",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je ne prends plus aucun trade aujourd'hui. J'ai partage un winner et boucle une vieille position, mais l'heure est au repos.\n\nHistoriquement, le Bitcoin ne forme jamais de pivot majeur le jour de Noel, se contentant d'une range a double sens ou de la poursuite de la tendance. Profitez de vos fetes.",
-        "vu": 1798173958.6256247
-      },
-      {
-        "tweet_id": "tg-10288",
-        "url": "https://t.me/AstronomerZero/10288",
-        "image": "",
-        "date": "2026-12-25T10:27:41+00:00",
-        "ticker": "ETH",
-        "sens": "long",
-        "statut": "analyse",
-        "resume": "Mes longs se developpent bien et s'approchent deja de mon prochain objectif. Je laisse courir la position en attendant d'atteindre les niveaux de prises de benefice prevus.",
-        "vu": 1798194535.5872808
-      },
-      {
         "tweet_id": "tg-10291",
         "url": "https://t.me/AstronomerZero/10291",
         "image": "",
@@ -2041,6 +2019,28 @@
         "statut": "analyse",
         "resume": "Je prépare un nouveau setup et je partagerai bientôt un nouvel indice pour affiner les pistes.\n\nRestez connectés pour la suite.",
         "vu": 1798580781.213821
+      },
+      {
+        "tweet_id": "2138186334347186253",
+        "url": "https://x.com/astronomer_zero/status/2138186334347186253",
+        "image": "",
+        "date": "Wed Dec 30 08:12:02 +0000 2026",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "J'explique pourquoi je n'utilise pas toujours de stop loss rigide dès l'ouverture d'un trade, pour éviter de donner mes niveaux aux market makers.\n\nJe préfère une approche basée sur une invalidation douce au début, puis je place un vrai stop une fois que le prix s'est déplacé en ma faveur.",
+        "vu": 1798618556.5411007
+      },
+      {
+        "tweet_id": "2138187246813819058",
+        "url": "https://x.com/astronomer_zero/status/2138187246813819058",
+        "image": "",
+        "date": "Wed Dec 30 08:15:39 +0000 2026",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "J'explique pourquoi je n'utilise pas de stop loss rigide au debut de mes trades pour eviter d'exposer mes niveaux aux market makers.\n\nJe prefere une approche basee sur une invalidation douce au depart, quitte a placer un stop dur une fois que le prix s'est eloigne ou pour parer aux imprevus.",
+        "vu": 1798618577.7128873
       }
     ]
   },
