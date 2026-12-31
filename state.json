@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1935150100088766935",
-      "1943447683483816025",
       "1945600334812111107",
       "1947540261271420998",
       "1948397797633564896",
@@ -200,11 +198,11 @@
       "tg-10367",
       "tg-10368",
       "tg-10369",
-      "tg-10370"
+      "tg-10370",
+      "tg-10372",
+      "tg-10373"
     ],
     "empreintes": [
-      "txt:5ed93e79000b1257",
-      "txt:924e5a99cb668866",
       "txt:ccd435f3d6986e53",
       "txt:f7287b946abda87e",
       "txt:09774c0e294e8624",
@@ -402,7 +400,9 @@
       "txt:e7e0d2c168549470",
       "txt:522e7fd6642fc253",
       "txt:8395b73170caa03e",
-      "txt:ab4335bcd40dffcb"
+      "txt:ab4335bcd40dffcb",
+      "txt:ce3ce21c7223c3d8",
+      "txt:b4a5432af1059096"
     ],
     "trades": [
       {
@@ -1599,17 +1599,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2137696037339058219",
-        "url": "https://x.com/astronomer_zero/status/2137696037339058219",
-        "image": "https://pbs.twimg.com/media/HaqdqTnbUAAKJQu?format=jpg&name=orig",
-        "date": "Mon Dec 28 23:43:46 +0000 2026",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "analyse",
-        "resume": "Je fais le bilan de mes derniers trades sur le graphique avec une transparence totale, en montrant tous les mouvements de ces dernieres semaines.\n\nJe suis actuellement positionne sur un nouveau long dans le cadre de ma strategie.\n\nJe prepare de jolis mouvements a venir et je me focalise desormais sur un trade majeur qui depassera tout ce qu'on a vu jusqu'ici.",
-        "vu": 1798501560.3311062
-      },
-      {
         "tweet_id": "tg-10317",
         "url": "https://t.me/AstronomerZero/10317",
         "image": "",
@@ -2037,6 +2026,17 @@
         "statut": "analyse",
         "resume": "Je commente la dynamique en cours et ma serie de trades victorieux qui se poursuit.\n\nLa strategie appliquee continue de payer sur les dernieres configurations de marche.",
         "vu": 1798678486.8106976
+      },
+      {
+        "tweet_id": "tg-10372",
+        "url": "https://t.me/AstronomerZero/10372",
+        "image": "https://cdn4.telesco.pe/file/SauYlzgjWTIi3G6uHawdK22AMhzZplS5F3J1f4sixq-E-cEUYP8vHmFDQF6VgnQoV8NSQMAkUFU800_aDTfWx6jwXLAU8UzOoET6o_mthWORFKE6DiKi1wPesny9SzgNCGquHsn8lthrfV2i5WGbS5j1Z0LyktAwJEOqHJajbxO4Es3mISqCmw9zkQ3A4a7sqtQ5KyqLe4u6mb9hxUOR_5hV-6LpN5HlfoMs1KcUDQ_wtjsMaLujApzthpZ3h8OeR6F9k5F9BXnDqlE_V9ihRZC9kY_cp0s5BBQBeZVn77B603L2RbiLnljKJZ5zRH_dT7XFqmRbst90oO4Rg-04kQ.jpg",
+        "date": "2026-12-31T01:13:47+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je demande de la participation et de l'engagement sur le post pour fêter notre parcours.\n\nPas de trade en cours ni d'analyse technique aujourd'hui.",
+        "vu": 1798679706.2660565
       }
     ]
   },
