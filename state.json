@@ -1,10 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1917160471230321012",
-      "1933000437374071290",
-      "1933136701565919601",
-      "1933667783700836610",
       "1934229106440458509",
       "1935150100088766935",
       "1943447683483816025",
@@ -200,13 +196,13 @@
       "tg-10362",
       "tg-10363",
       "tg-10364",
-      "tg-10365"
+      "tg-10365",
+      "tg-10366",
+      "tg-10367",
+      "tg-10368",
+      "tg-10369"
     ],
     "empreintes": [
-      "txt:20bb3b3139bf01e0",
-      "txt:6ac94d46ad111889",
-      "txt:5f6da7a74331366b",
-      "txt:0f3f0f66e67ac5c6",
       "txt:150c398e0c12a185",
       "txt:5ed93e79000b1257",
       "txt:924e5a99cb668866",
@@ -402,7 +398,11 @@
       "txt:ad80822212032a0f",
       "txt:e6cd78d78248f555",
       "txt:3fb6121439536e4a",
-      "txt:c641d2da744c9c1d"
+      "txt:c641d2da744c9c1d",
+      "txt:3eae1e5de3c2a91f",
+      "txt:e7e0d2c168549470",
+      "txt:522e7fd6642fc253",
+      "txt:8395b73170caa03e"
     ],
     "trades": [
       {
@@ -1599,28 +1599,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10308",
-        "url": "https://t.me/AstronomerZero/10308",
-        "image": "",
-        "date": "2026-12-28T13:41:19+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prépare mon cinquième trade de la série.\n\nJe reste à l'affût des prochaines opportunités sur le marché.",
-        "vu": 1798465310.9141073
-      },
-      {
-        "tweet_id": "tg-10310",
-        "url": "https://t.me/AstronomerZero/10310",
-        "image": "",
-        "date": "2026-12-28T13:41:32+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prends une partie de mes profits sur le TP1.\n\nJe sécurise une tranche de la position pendant que le mouvement se développe.",
-        "vu": 1798465324.441026
-      },
-      {
         "tweet_id": "2137659933483225132",
         "url": "https://x.com/astronomer_zero/status/2137659933483225132",
         "image": "",
@@ -2037,6 +2015,28 @@
         "statut": "analyse",
         "resume": "Je reviens sur le travail de fond et la patience necessaires pour tenir des positions acheteuses sur la duree.\n\nIl faut savoir capitaliser sur les mouvements haussiers sans precipiter ses sorties.",
         "vu": 1798678308.0576372
+      },
+      {
+        "tweet_id": "tg-10366",
+        "url": "https://t.me/AstronomerZero/10366",
+        "image": "",
+        "date": "2026-12-31T00:51:41+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je constate la domination des longs sur le marché et je m'attends à ce qu'on touche de gros gains très bientôt.\n\nRestez positionnés pour aller chercher ce mouvement.",
+        "vu": 1798678366.301363
+      },
+      {
+        "tweet_id": "tg-10369",
+        "url": "https://t.me/AstronomerZero/10369",
+        "image": "",
+        "date": "2026-12-31T00:52:36+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je vais partager une analyse importante gratuitement, sans rien demander en retour.",
+        "vu": 1798678386.4356816
       }
     ]
   },
