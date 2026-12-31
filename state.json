@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1952742463069995426",
-      "1953089404488303071",
       "1956380202793398371",
       "1957258025015853306",
       "1957968910873174389",
@@ -200,10 +198,11 @@
       "tg-10378",
       "2138567377906553204",
       "tg-10380",
-      "2138570893203046588"
+      "2138570893203046588",
+      "tg-10382",
+      "2138582391124037810"
     ],
     "empreintes": [
-      "img:GnWWTCnaoAAfb-B",
       "img:Gn0-NhVbYAMJqQ2",
       "img:GoJh2K9aUAAkxqQ",
       "img:Go7zKR-awAADG6O",
@@ -402,18 +401,10 @@
       "txt:14546e672a814358",
       "img:Ha23kL1aUAAfujP",
       "txt:1700be5a969d6de8",
-      "txt:2622f11c3787bd71"
+      "txt:2622f11c3787bd71",
+      "img:Ha3DB5Va0AAjua7"
     ],
     "trades": [
-      {
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": 58700.0,
-        "instant": 1795956535.0,
-        "message_id": 466,
-        "tweet_id": "2127021993211912596"
-      },
       {
         "ticker": "BTC",
         "sens": "long",
@@ -764,33 +755,19 @@
         "instant": 1798709254.0,
         "message_id": 895,
         "tweet_id": "2138567377906553204"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "ouverture",
+        "entree": 51000.0,
+        "instant": 1798712771.0,
+        "message_id": 898,
+        "tweet_id": "2138582391124037810"
       }
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2136283079207772448",
-        "url": "https://x.com/astronomer_zero/status/2136283079207772448",
-        "image": "https://pbs.twimg.com/media/HaWZ_yyagAAaMYp.jpg?name=orig",
-        "date": "2026-12-25T02:10:05+00:00",
-        "texte": "$eth \n\nETH longs \n\nAnd, limits filled! Trade up 2.24%, up 2.56 RR✅, profits taken right here, right now.\n\nAlright! Trade shared 5 hours ago now printing neatly.\n\nI established all the confluences, gave the entry in live time, and gave the targets before they happened.\n\nFirst target was hit, price pulled back as per usual (price always punishes liquidity which is why you always want to TP even if it goes higher).\n\nAnd now, we hit TP2. Closed large majority of the trade by now aside 20% runner exposure, playing the trend.\n\nWhy trade anything but crypto, with everything closed on Christmas?\n\nMerr",
-        "ticker": "ETH",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 1537.78,
-        "zone_entree": null,
-        "stop": 1530.0,
-        "stop_source": "chart",
-        "take_profits": [
-          1563.0,
-          1575.0
-        ],
-        "cloture_pct": 80.0,
-        "resume": "Mes limites sont remplies et le trade imprime parfaitement comme prévu. J'ai partagé toutes les confluences en live, et le premier target a fait son travail avant le pullback classique.\n\nLe TP2 vient d'être atteint. Je ferme la grande majorité du trade et je ne garde que 20% en runner pour jouer la tendance de fond.\n\nJoyeux Noël à tous, profitons de la crypto quand le reste des marchés est fermé.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>ETH : LONG</b> · <i>suivi</i>\nEntry : <b>1 537.78</b> <i>(chart)</i>\nStop : <b>1 530</b> <i>(chart)</i>\nTP : 1 563 · 1 575 <i>(chart)</i>\n\nMes limites sont remplies et le trade imprime parfaitement comme prévu. J'ai partagé toutes les confluences en live, et le premier target a fait son travail avant le pullback classique.\n\nLe TP2 vient d'être atteint. Je ferme la grande majorité du trade et je ne garde que 20% en runner pour jouer la tendance de fond.\n\nJoyeux Noël à tous, profitons de la crypto quand le reste des marchés est fermé.\n\n<a href=\"https://x.com/astronomer_zero/status/2136283079207772448\">X</a>  ·  <i>25/12/2026 a 03h10</i>",
-        "vu": 1798164688.9368167
-      },
       {
         "tweet_id": "tg-10279",
         "url": "https://t.me/AstronomerZero/10279",
@@ -1601,6 +1578,28 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> — <i>a venir</i>\nEntry : <b>51k+</b>\nStop : <b>~50.5</b> <i>(est. 0,9 %)</i>\n\nJ'ai dû retirer mon dernier ordre faute de marge suffisante, je fais un virement pour réalimenter mon compte. Le prix oscille actuellement autour des 50.8k sur mon ancienne zone de sortie.\n\nJe reste à l'écart pour l'instant, mais je prépare mon entrée avec une faible exposition pour mes prochains trades.\n\n<a href=\"https://x.com/astronomer_zero/status/2138570893203046588\">X</a>  ·  <i>31/12/2026 a 10h40</i>",
         "vu": 1798710360.6284914
+      },
+      {
+        "tweet_id": "2138582391124037810",
+        "url": "https://x.com/astronomer_zero/status/2138582391124037810",
+        "image": "https://pbs.twimg.com/media/Ha3DB5Va0AAjua7.jpg?name=orig",
+        "date": "2026-12-31T10:26:11+00:00",
+        "texte": "$btc 50k+ ➡️40k- shorts - the 7th in the win streak\n\nLive price: 51k, filled now.\n\n📝TLDR:\n\nThe short is now live here at 51k I entered take 2. This is the big one, the move to 40k. I shared all my execution notes with reasons and with more to come. But for now I just wanted to set the stage of my dashboard, even if this short will be a ride of all emotions. This is an early entry, but not missing out is prioritized since a few important of my liquidity levels have been taken.\n\nBeyond that, the rest is all hindsight so keep that in mind. We don't act in hindsight, we make money, just like we ha",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "ouverture",
+        "entree": 51000,
+        "zone_entree": null,
+        "stop": 51450,
+        "stop_source": "estime",
+        "take_profits": [
+          40000
+        ],
+        "cloture_pct": null,
+        "resume": "Je tourne la page des longs pour lancer mon short officiel sur le BTC au-dessus des 51k.\n\nC'est le début de la grande descente vers les 40k, un trade de plus long terme qui me servira aussi de couverture pour mes spots.\n\nJ'entre un peu en avance pour ne pas rater le mouvement, avec un levier de 0.7x adapté à cette plus grande unité de temps.",
+        "confiance": "haute",
+        "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>51 000</b>\nStop : <b>~51 450</b> <i>(est. 0,9 %)</i>\nTP : 40 000\n\nJe tourne la page des longs pour lancer mon short officiel sur le BTC au-dessus des 51k.\n\nC'est le début de la grande descente vers les 40k, un trade de plus long terme qui me servira aussi de couverture pour mes spots.\n\nJ'entre un peu en avance pour ne pas rater le mouvement, avec un levier de 0.7x adapté à cette plus grande unité de temps.\n\n<a href=\"https://x.com/astronomer_zero/status/2138582391124037810\">X</a>  ·  <i>31/12/2026 a 11h26</i>",
+        "vu": 1798712845.0736349
       }
     ],
     "analyses": [
