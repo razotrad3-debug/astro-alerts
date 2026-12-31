@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1962766402684887149",
       "1963036082834149430",
       "1963762837811282386",
       "1963951449555280120",
@@ -200,10 +199,10 @@
       "1957968910873174389",
       "1958587110224798120",
       "1958889721180168358",
-      "2138651703499194577"
+      "2138651703499194577",
+      "2138653322919985609"
     ],
     "empreintes": [
-      "txt:996894f8888c5991",
       "txt:f925ceede91f45d1",
       "img:HaXF-slbUAAxDWG",
       "txt:5544ef7d1a42910b",
@@ -402,7 +401,8 @@
       "img:GywZyYSbAAAtj-6",
       "img:Gy5MNUibkAA5PUN",
       "img:Gy9cXhNbIAA7r-5",
-      "img:Ha4EY1KakAAe60Y"
+      "img:Ha4EY1KakAAe60Y",
+      "img:Ha4F3E0bQAEt9Q9"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "tg-10280",
-        "url": "https://t.me/AstronomerZero/10280",
-        "image": "",
-        "date": "2026-12-25T04:15:13+00:00",
-        "texte": "at 49.4k",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "intention",
-        "entree": 49400,
-        "zone_entree": null,
-        "stop": 49850,
-        "stop_source": "estime",
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "J'attends ce niveau précis pour me positionner à la vente.\n\nJe surveille la réaction du prix sur cette zone clé.",
-        "confiance": "moyenne",
-        "alerte": "🔴 <b>BTC : SHORT</b> — <i>a venir</i>\nEntry : <b>49 400</b>\nStop : <b>~49 850</b> <i>(est. 0,9 %)</i>\n\nJ'attends ce niveau précis pour me positionner à la vente.\n\nJe surveille la réaction du prix sur cette zone clé.\n\n<a href=\"https://t.me/AstronomerZero/10280\">X</a>  ·  <i>25/12/2026 a 05h15</i>",
-        "vu": 1798172153.559098
-      },
       {
         "tweet_id": "2136314517151965456",
         "url": "https://x.com/astronomer_zero/status/2136314517151965456",
@@ -1600,6 +1580,28 @@
         "confiance": "moyenne",
         "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>51 000</b>\nStop : <b>~51 450</b> <i>(est. 0,9 %)</i>\n\nJ'ouvre ma position short de base avec une taille de 0.7x suite au test des 51k.\n\nC'est un trade de long terme que je compte tenir sur plusieurs semaines, donc préparez-vous mentalement à traverser la volatilité.\n\nJ'ajouterai à la position et je resserrerons le stop si la confirmation locale se confirme.\n\n<a href=\"https://x.com/astronomer_zero/status/2138593440200020042\">X</a>  ·  <i>31/12/2026 a 12h09</i>",
         "vu": 1798715764.414228
+      },
+      {
+        "tweet_id": "2138653322919985609",
+        "url": "https://x.com/astronomer_zero/status/2138653322919985609",
+        "image": "https://pbs.twimg.com/media/Ha4F3E0bQAEt9Q9?format=jpg&name=orig",
+        "date": "Thu Dec 31 15:07:41 +0000 2026",
+        "texte": "$btc 50k+ ➡️40k- shorts - the 7th in the win streak.\n\nJournal notes #4:\n\nSo heading well into the first NY session with the first local upside classic triangle fake-out i always talk about showing a down move next.\n\nThe first moments after entry are always crucial.\n\nSeeing a 1%+ upside so far into some local liq.\n\nWhile price could still go higher, and while this is essentially meaningless for the 20%+ move, and while this is early, it's always good to see a good reaction off your entry level regardless.\n\nThe ltf trader in me would certainly take action, esp if i kept the 51.3k entry.\n\nBut tha",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "en_cours",
+        "entree": 50000,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [
+          40000
+        ],
+        "cloture_pct": null,
+        "resume": "Je suis mes shorts ouverts depuis la zone des 50k, ce qui constitue ma septième winning streak d'affilée sur ce mouvement.\n\nLe prix a connu un faux breakout classique sur les premières sessions de New York, et je vois une bonne réaction initiale malgré la volatilité locale. Je ne cherche pas à sécuriser un simple TP à 1 % car je vise un objectif beaucoup plus bas vers les 40k.\n\nLa psychologie sur ces positions de plus grande envergure est bien plus difficile à gérer, mais le potentiel de gain à long terme en vaut la peine.",
+        "confiance": "haute",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>50 000</b>\nTP : 40 000\n\nJe suis mes shorts ouverts depuis la zone des 50k, ce qui constitue ma septième winning streak d'affilée sur ce mouvement.\n\nLe prix a connu un faux breakout classique sur les premières sessions de New York, et je vois une bonne réaction initiale malgré la volatilité locale. Je ne cherche pas à sécuriser un simple TP à 1 % car je vise un objectif beaucoup plus bas vers les 40k.\n\nLa psychologie sur ces positions de plus grande envergure est bien plus difficile à gérer, mais le potentiel de gain à long terme en vaut la peine.\n\n<a href=\"https://x.com/astronomer_zero/status/2138653322919985609\">X</a>  ·  <i>31/12/2026 a 16h07</i>",
+        "vu": 1798730181.8707666
       }
     ],
     "analyses": [
