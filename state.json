@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1956380202793398371",
-      "1957258025015853306",
       "1957968910873174389",
       "1958587110224798120",
       "1958889721180168358",
@@ -200,11 +198,11 @@
       "tg-10380",
       "2138570893203046588",
       "tg-10382",
-      "2138582391124037810"
+      "2138582391124037810",
+      "tg-10384",
+      "tg-10386"
     ],
     "empreintes": [
-      "img:Gn0-NhVbYAMJqQ2",
-      "img:GoJh2K9aUAAkxqQ",
       "img:Go7zKR-awAADG6O",
       "img:GpscVQ5aMAAht5n",
       "img:GtNlcaBbMAEJPbR",
@@ -402,7 +400,9 @@
       "img:Ha23kL1aUAAfujP",
       "txt:1700be5a969d6de8",
       "txt:2622f11c3787bd71",
-      "img:Ha3DB5Va0AAjua7"
+      "img:Ha3DB5Va0AAjua7",
+      "txt:9615744143c9ab1c",
+      "txt:0638374f4cda8fb2"
     ],
     "trades": [
       {
@@ -1604,17 +1604,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10320",
-        "url": "https://t.me/AstronomerZero/10320",
-        "image": "",
-        "date": "2026-12-29T01:24:02+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je supprime mon tweet précédent écrit en majuscules. Je me suis emballé après un nouveau win et mon compte est bien vert, mais je préfère garder une image calme et rester mesuré.",
-        "vu": 1798507482.1131003
-      },
-      {
         "tweet_id": "tg-10324",
         "url": "https://t.me/AstronomerZero/10324",
         "image": "",
@@ -2042,6 +2031,17 @@
         "statut": "analyse",
         "resume": "Je partage un résumé pour faciliter la lecture de mon analyse détaillée.",
         "vu": 1798709339.1797452
+      },
+      {
+        "tweet_id": "tg-10386",
+        "url": "https://t.me/AstronomerZero/10386",
+        "image": "",
+        "date": "2026-12-31T10:29:43+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "J'attends une confirmation potentielle avant d'ajouter de la taille a mon trade en cours.\n\nJe surveille l'evolution du prix pour decider du bon moment.",
+        "vu": 1798713078.8611896
       }
     ]
   },
