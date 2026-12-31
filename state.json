@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1966614042497478899",
       "1967025520266408177",
       "1969717906255863910",
       "1972534321664979269",
@@ -200,10 +199,10 @@
       "tg-10390",
       "tg-10391",
       "2138725830549496038",
-      "2138731326069215705"
+      "2138731326069215705",
+      "2138743949695295522"
     ],
     "empreintes": [
-      "img:HaYLmhCagAA5IoX",
       "img:GzIpJOQbQAAR8gf",
       "txt:58f78e6538924ae7",
       "img:GzKQgyWbIAAoSYj",
@@ -402,7 +401,8 @@
       "txt:de6654aaf3787864",
       "txt:c23ecb7ef24049f5",
       "img:Ha5Hib_aMAAPG21",
-      "txt:39354876d17b174e"
+      "txt:39354876d17b174e",
+      "txt:e2e5f74c8871c544"
     ],
     "trades": [
       {
@@ -1609,17 +1609,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2137862662294007865",
-        "url": "https://x.com/astronomer_zero/status/2137862662294007865",
-        "image": "",
-        "date": "Tue Dec 29 10:45:52 +0000 2026",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je fais le bilan de mes derniers trades, avec un taux de reussite superieur a 90% sur mes dernieres positions. Je reste concentre sur le prochain mouvement majeur du marche.\n\nMon systeme ne permet qu'un seul scenario parmi ceux que j'ai listes. Je vous laisse deviner lequel je privilegie en fonction de mon analyse de liquidite HTF.",
-        "vu": 1798541165.1206186
-      },
-      {
         "tweet_id": "2138011964043628637",
         "url": "https://x.com/astronomer_zero/status/2138011964043628637",
         "image": "https://pbs.twimg.com/media/Hau9gXVakAAF_iD?format=jpg&name=orig",
@@ -2047,6 +2036,17 @@
         "statut": "analyse",
         "resume": "Je prends le temps de remercier ma communauté pour son soutien indéfectible dans cette aventure en live. \n\nMon objectif reste d'expliquer comment fonctionne la dynamique des marchés et de partager mes compétences avec vous tous.\n\nMalgré les difficultés personnelles rencontrées en chemin, je ne regrette rien et je continue d'avancer avec vous.",
         "vu": 1798748274.594479
+      },
+      {
+        "tweet_id": "2138743949695295522",
+        "url": "https://x.com/astronomer_zero/status/2138743949695295522",
+        "image": "",
+        "date": "Thu Dec 31 21:07:48 +0000 2026",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "analyse",
+        "resume": "J'ai commence l'annee avec des shorts qui me permettent deja de capturer une belle baisse de 4%.\n\nFélicitations à ceux qui suivent et bonne annee a tous !",
+        "vu": 1798751773.4912086
       }
     ]
   },
