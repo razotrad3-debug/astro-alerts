@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1934229106440458509",
       "1935150100088766935",
       "1943447683483816025",
       "1945600334812111107",
@@ -200,10 +199,10 @@
       "tg-10366",
       "tg-10367",
       "tg-10368",
-      "tg-10369"
+      "tg-10369",
+      "tg-10370"
     ],
     "empreintes": [
-      "txt:150c398e0c12a185",
       "txt:5ed93e79000b1257",
       "txt:924e5a99cb668866",
       "txt:ccd435f3d6986e53",
@@ -402,7 +401,8 @@
       "txt:3eae1e5de3c2a91f",
       "txt:e7e0d2c168549470",
       "txt:522e7fd6642fc253",
-      "txt:8395b73170caa03e"
+      "txt:8395b73170caa03e",
+      "txt:ab4335bcd40dffcb"
     ],
     "trades": [
       {
@@ -1599,17 +1599,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2137659933483225132",
-        "url": "https://x.com/astronomer_zero/status/2137659933483225132",
-        "image": "",
-        "date": "Mon Dec 28 21:20:18 +0000 2026",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je fais le bilan des concepts que j'ai partagés publiquement avec vous jusqu'ici. Je suis curieux de savoir quel est votre favori parmi cette liste.\n\nDites-moi ce que vous préférez et pourquoi dans les commentaires.",
-        "vu": 1798493477.9846807
-      },
-      {
         "tweet_id": "2137696037339058219",
         "url": "https://x.com/astronomer_zero/status/2137696037339058219",
         "image": "https://pbs.twimg.com/media/HaqdqTnbUAAKJQu?format=jpg&name=orig",
@@ -2037,6 +2026,17 @@
         "statut": "analyse",
         "resume": "Je vais partager une analyse importante gratuitement, sans rien demander en retour.",
         "vu": 1798678386.4356816
+      },
+      {
+        "tweet_id": "tg-10370",
+        "url": "https://t.me/AstronomerZero/10370",
+        "image": "",
+        "date": "2026-12-31T00:52:49+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je commente la dynamique en cours et ma serie de trades victorieux qui se poursuit.\n\nLa strategie appliquee continue de payer sur les dernieres configurations de marche.",
+        "vu": 1798678486.8106976
       }
     ]
   },
