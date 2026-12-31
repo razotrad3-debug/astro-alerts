@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1910202783560843602",
-      "1913749381477728764",
       "1917160471230321012",
       "1933000437374071290",
       "1933136701565919601",
@@ -200,11 +198,11 @@
       "tg-10360",
       "tg-10361",
       "tg-10362",
-      "tg-10363"
+      "tg-10363",
+      "tg-10364",
+      "tg-10365"
     ],
     "empreintes": [
-      "txt:b96ee779d0299512",
-      "txt:7bda26323269a7a3",
       "txt:20bb3b3139bf01e0",
       "txt:6ac94d46ad111889",
       "txt:5f6da7a74331366b",
@@ -402,7 +400,9 @@
       "img:Ha08Me_aEAA5Zi_",
       "img:Ha1Aj2gaEAAe-tJ",
       "txt:ad80822212032a0f",
-      "txt:e6cd78d78248f555"
+      "txt:e6cd78d78248f555",
+      "txt:3fb6121439536e4a",
+      "txt:c641d2da744c9c1d"
     ],
     "trades": [
       {
@@ -1599,17 +1599,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2137529765624184980",
-        "url": "https://x.com/astronomer_zero/status/2137529765624184980",
-        "image": "",
-        "date": "Mon Dec 28 12:43:04 +0000 2026",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je reduis mon exposition et ma taille de position d'environ un tiers en cette fin d'annee, en attendant de me positionner sur le grand mouvement majeur.\n\nJe garde un oeil sur les opportunites intermédiaires tout en preservant mon capital pour la suite du range.",
-        "vu": 1798461971.090496
-      },
-      {
         "tweet_id": "tg-10308",
         "url": "https://t.me/AstronomerZero/10308",
         "image": "",
@@ -2037,6 +2026,17 @@
         "statut": "analyse",
         "resume": "La phase haussière sur laquelle nous misions est officiellement arrivée au bout. Je constate que le scénario est bouclé.\n\nIl est temps de tourner la page et de surveiller la suite des mouvements.",
         "vu": 1798678196.172173
+      },
+      {
+        "tweet_id": "tg-10365",
+        "url": "https://t.me/AstronomerZero/10365",
+        "image": "",
+        "date": "2026-12-31T00:51:28+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je reviens sur le travail de fond et la patience necessaires pour tenir des positions acheteuses sur la duree.\n\nIl faut savoir capitaliser sur les mouvements haussiers sans precipiter ses sorties.",
+        "vu": 1798678308.0576372
       }
     ]
   },
