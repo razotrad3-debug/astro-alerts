@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1962491664976777523",
       "1962766402684887149",
       "1963036082834149430",
       "1963762837811282386",
@@ -200,10 +199,10 @@
       "1957258025015853306",
       "1957968910873174389",
       "1958587110224798120",
-      "1958889721180168358"
+      "1958889721180168358",
+      "2138651703499194577"
     ],
     "empreintes": [
-      "txt:d832337fff21a066",
       "txt:996894f8888c5991",
       "txt:f925ceede91f45d1",
       "img:HaXF-slbUAAxDWG",
@@ -402,7 +401,8 @@
       "img:GymTVdDbIAA3ipg",
       "img:GywZyYSbAAAtj-6",
       "img:Gy5MNUibkAA5PUN",
-      "img:Gy9cXhNbIAA7r-5"
+      "img:Gy9cXhNbIAA7r-5",
+      "img:Ha4EY1KakAAe60Y"
     ],
     "trades": [
       {
@@ -1604,17 +1604,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10324",
-        "url": "https://t.me/AstronomerZero/10324",
-        "image": "",
-        "date": "2026-12-29T01:25:28+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prends le temps de partager ces trades avec vous.\n\nC'est un plaisir de pouvoir échanger sur mes positions du moment.",
-        "vu": 1798507609.0243082
-      },
-      {
         "tweet_id": "tg-10325",
         "url": "https://t.me/AstronomerZero/10325",
         "image": "",
@@ -2042,6 +2031,17 @@
         "statut": "analyse",
         "resume": "J'attends une confirmation potentielle avant d'ajouter de la taille a mon trade en cours.\n\nJe surveille l'evolution du prix pour decider du bon moment.",
         "vu": 1798713078.8611896
+      },
+      {
+        "tweet_id": "2138651703499194577",
+        "url": "https://x.com/astronomer_zero/status/2138651703499194577",
+        "image": "https://pbs.twimg.com/media/Ha4EY1KakAAe60Y?format=jpg&name=orig",
+        "date": "Thu Dec 31 15:01:14 +0000 2026",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "analyse",
+        "resume": "Je suis positionné en short depuis la zone des 50k, et c'est ma septième victoire consécutive dans cette série. Le prix fait un faux mouvement haussier classique en début de session de New York avant la baisse attendue.\n\nJe vois déjà une réaction positive de plus de 1% sur mon entrée, mais je ne suis pas là pour célébrer ces petits mouvements. Je vise un objectif beaucoup plus bas vers les 40k pour cette position de plus grande envergure.\n\nLa gestion psychologique est bien plus difficile sur ce type de trade à fort enjeu, mais la récompense à long terme en vaut la peine.",
+        "vu": 1798729288.1193895
       }
     ]
   },
