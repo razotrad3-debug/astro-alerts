@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1951715673694159247",
       "2136201594903675377",
       "2136224075651690952",
       "tg-10275",
@@ -200,10 +199,10 @@
       "tg-10375",
       "2138451945711137007",
       "2138460799329001894",
-      "2138486659159343585"
+      "2138486659159343585",
+      "2138549113461338117"
     ],
     "empreintes": [
-      "img:HaSyibnasAAAwwb",
       "txt:16a8571a7e063bea",
       "img:GNnuoZla0AANHHC",
       "img:GcLRM-ba0AAnvYQ",
@@ -402,7 +401,8 @@
       "txt:b4a5432af1059096",
       "img:Ha1Lx6KbwAAzDVz",
       "txt:37ee876a087f8cd3",
-      "img:Ha1tvU3bUAADuNH"
+      "img:Ha1tvU3bUAADuNH",
+      "img:Ha2nDBmaQAEhtji"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2135870382859337853",
-        "url": "https://x.com/astronomer_zero/status/2135870382859337853",
-        "image": "https://pbs.twimg.com/media/HaQiyaObEAAb1oy?format=jpg&name=orig",
-        "date": "Wed Dec 23 22:49:16 +0000 2026",
-        "texte": "$btc shorts\n\nTook an id short entry here\n\nOkay so eth squeezed now so that's a good start.\n\nStill waiting on btc but it does release pressure.\n\nDon't think a big move is evident from here as it stands. But with clear invalidation of their liqs, I think using that as inval to see if they defend on btc after releasing on eth is a risk worth taking. Playing off the downsloping channel where they potentially defend it.\n\nSo going for smaller move short here initially as it stands, then re-evaluate what they do.\n\nSmaller move short so invalidation is holding above 47.6k ish area to not get caught in",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "ouverture",
-        "entree": null,
-        "zone_entree": "47076",
-        "stop": 47600,
-        "stop_source": "texte",
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "J'entre en short ici sur le BTC alors que l'ETH subit un squeeze, ce qui libère de la pression sur le marché.\n\nJe vise un mouvement baissier de plus petite envergure en me basant sur le canal descendant.\n\nJe coupe rapidement si le prix dépasse la zone des 47.6k pour éviter de me faire piéger par les liquidations.",
-        "confiance": null,
-        "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>47076</b>\nStop : <b>47 600</b>\n\nJ'entre en short ici sur le BTC alors que l'ETH subit un squeeze, ce qui libère de la pression sur le marché.\n\nJe vise un mouvement baissier de plus petite envergure en me basant sur le canal descendant.\n\nJe coupe rapidement si le prix dépasse la zone des 47.6k pour éviter de me faire piéger par les liquidations.\n\n<a href=\"https://x.com/astronomer_zero/status/2135870382859337853\">X</a>  ·  <i>23/12/2026 a 23h49</i>",
-        "vu": 1798066908.0040271
-      },
       {
         "tweet_id": "2135881630606864700",
         "url": "https://x.com/astronomer_zero/status/2135881630606864700",
@@ -1599,6 +1579,28 @@
         "confiance": "haute",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>cloture</i>\n\nJe sors de mon short a l'equilibre suite a l'arrivee trop rapide de shorts massifs sur le marche.\n\nJe prefere rester sur la touche et patienter pour purger cette euphorie prematuree, tout en gardant exactement le meme plan pour un prochain re-entry.\n\n<a href=\"https://x.com/astronomer_zero/status/2138486659159343585\">X</a>  ·  <i>31/12/2026 a 05h05</i>",
         "vu": 1798690586.7906086
+      },
+      {
+        "tweet_id": "2138549113461338117",
+        "url": "https://x.com/astronomer_zero/status/2138549113461338117",
+        "image": "https://pbs.twimg.com/media/Ha2nDBmaQAEhtji?format=jpg&name=orig",
+        "date": "Thu Dec 31 08:13:35 +0000 2026",
+        "texte": "$btc daily view\n\nLow timeframe: upside is done for me. I am entering the big one soon.\n\nAnd so then... comes the big one. This is all coming back down.\n\nAlright, as I have clearly expressed by now, I am done longing upon reaching 51k.\n\nAnd my daily timeframe upside, has been completed at least for the part I am interested in capturing.\n\nI have been hyping up the big one for a while now, and now I can finally share the plan.\n\nIn fact I have revealed my plan so far, I am indeed looking to short the market above 50k and ride it down all the way to 40k.\n\nThis won't be a short journey. This move mi",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "intention",
+        "entree": null,
+        "zone_entree": "50000+",
+        "stop": 50450,
+        "stop_source": "estime",
+        "take_profits": [
+          40000
+        ],
+        "cloture_pct": null,
+        "resume": "La hausse en daily est terminee pour moi apres avoir atteint les 51k, je tourne la page des longs.\n\nJe me prepare a shorter le marche au-dessus de 50k pour viser un mouvement macro vers les 40k.\n\nRestez prets, l'entree officielle arrive bientot.",
+        "confiance": "haute",
+        "alerte": "🔴 <b>BTC : SHORT</b> — <i>a venir</i>\nEntry : <b>50000+</b>\nStop : <b>~50 450</b> <i>(est. 0,9 %)</i>\nTP : 40 000\n\nLa hausse en daily est terminee pour moi apres avoir atteint les 51k, je tourne la page des longs.\n\nJe me prepare a shorter le marche au-dessus de 50k pour viser un mouvement macro vers les 40k.\n\nRestez prets, l'entree officielle arrive bientot.\n\n<a href=\"https://x.com/astronomer_zero/status/2138549113461338117\">X</a>  ·  <i>31/12/2026 a 09h13</i>",
+        "vu": 1798704960.5806777
       }
     ],
     "analyses": [
