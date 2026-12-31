@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1966302080236450203",
       "1966614042497478899",
       "1967025520266408177",
       "1969717906255863910",
@@ -200,10 +199,10 @@
       "tg-10389",
       "tg-10390",
       "tg-10391",
-      "2138725830549496038"
+      "2138725830549496038",
+      "2138731326069215705"
     ],
     "empreintes": [
-      "txt:8fb63d05733bf97d",
       "img:HaYLmhCagAA5IoX",
       "img:GzIpJOQbQAAR8gf",
       "txt:58f78e6538924ae7",
@@ -402,7 +401,8 @@
       "img:Ha4F3E0bQAEt9Q9",
       "txt:de6654aaf3787864",
       "txt:c23ecb7ef24049f5",
-      "img:Ha5Hib_aMAAPG21"
+      "img:Ha5Hib_aMAAPG21",
+      "txt:39354876d17b174e"
     ],
     "trades": [
       {
@@ -1609,17 +1609,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2137813805967331519",
-        "url": "https://x.com/astronomer_zero/status/2137813805967331519",
-        "image": "https://pbs.twimg.com/media/HasKUVvasAAsl1E?format=jpg&name=orig",
-        "date": "Tue Dec 29 07:31:44 +0000 2026",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "analyse",
-        "resume": "Je fais le point sur mon trade en cours, montrant que la patience et la sélection des niveaux paient.\n\nIl me reste 40% de ma position ouverte avec un premier ratio déjà sécurisé.",
-        "vu": 1798529585.2730892
-      },
-      {
         "tweet_id": "2137862662294007865",
         "url": "https://x.com/astronomer_zero/status/2137862662294007865",
         "image": "",
@@ -2047,6 +2036,17 @@
         "statut": "analyse",
         "resume": "Je souligne ma série de six wins d'affilée partagés en direct, pour illustrer la fiabilité de mes analyses.\n\nJe rappelle que mes trades sont pris et annoncés en temps réel.",
         "vu": 1798747217.2433844
+      },
+      {
+        "tweet_id": "2138731326069215705",
+        "url": "https://x.com/astronomer_zero/status/2138731326069215705",
+        "image": "",
+        "date": "Thu Dec 31 20:17:38 +0000 2026",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prends le temps de remercier ma communauté pour son soutien indéfectible dans cette aventure en live. \n\nMon objectif reste d'expliquer comment fonctionne la dynamique des marchés et de partager mes compétences avec vous tous.\n\nMalgré les difficultés personnelles rencontrées en chemin, je ne regrette rien et je continue d'avancer avec vous.",
+        "vu": 1798748274.594479
       }
     ]
   },
