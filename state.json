@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10269",
-      "tg-10270",
       "tg-10272",
       "2136029280207532362",
       "tg-10273",
@@ -200,11 +198,11 @@
       "tg-10348",
       "tg-10349",
       "2138428347155886124",
-      "tg-10351"
+      "tg-10351",
+      "tg-10352",
+      "tg-10353"
     ],
     "empreintes": [
-      "img:HaQbJAMbAAAiT08",
-      "img:HaQiyaObEAAb1oy",
       "img:HaQsNdjacAAz_9q",
       "txt:60c56cda60bd1a8a",
       "img:HaRIGKhbUAIE_LQ",
@@ -402,7 +400,9 @@
       "txt:4e95703f9aa349a7",
       "txt:97c35e46df9e810f",
       "img:Ha04cxzaIAAoDpS",
-      "txt:5f31c6cf01622769"
+      "txt:5f31c6cf01622769",
+      "txt:13352bd434ab31c1",
+      "txt:c72f54b8f8f8ed7f"
     ],
     "trades": [
       {
@@ -1603,28 +1603,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2137282574087282969",
-        "url": "https://x.com/astronomer_zero/status/2137282574087282969",
-        "image": "",
-        "date": "2026-12-27T20:21:18+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je fais le point sur ma série récente de quatre victoires consécutives et sur la psychologie du trader après une belle série.\n\nJe rappelle qu'il ne faut jamais baisser sa garde, sur-le-levier ou oublier le risque juste parce que le winrate est haut. Restez critiques et suivez strictement le plan.\n\nEncore un peu de patience, je partage le prochain trade dès que l'opportunité se présente.",
-        "vu": 1798402964.8499696
-      },
-      {
-        "tweet_id": "2137347686416499198",
-        "url": "https://x.com/astronomer_zero/status/2137347686416499198",
-        "image": "",
-        "date": "Mon Dec 28 00:39:33 +0000 2026",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je partage mes conseils pour rester critique face aux contenus financiers sur les réseaux sociaux. La plupart des preuves de résultats affichées sont manipulées ou sélectives.\n\nLa transparence et un historique complet sont essentiels. Sans détails sur l'exécution réelle, une stratégie claire ou un suivi rigoureux, il faut se méfier des annonces de gains ou des captures d'écran isolées.",
-        "vu": 1798418462.3537004
-      },
-      {
         "tweet_id": "2137454633161224433",
         "url": "https://x.com/astronomer_zero/status/2137454633161224433",
         "image": "https://pbs.twimg.com/media/HanDjYlbAAAJOBj?format=jpg&name=orig",
@@ -2041,6 +2019,28 @@
         "statut": "analyse",
         "resume": "Je continue de gerer mes longs et j'ajoute du contexte sur mon setup en cours.\n\nCette serie de trades se deroule parfaitement et je valide mes gains sur les positions ouvertes.",
         "vu": 1798676255.8199565
+      },
+      {
+        "tweet_id": "tg-10352",
+        "url": "https://t.me/AstronomerZero/10352",
+        "image": "",
+        "date": "2026-12-31T00:17:46+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Il m'est parfois difficile de partager mes trades en temps reel, j'ai deja evoque ce niveau de 48.1k lors de publications precedentes.\n\nJe rappelle que je fais au mieux pour poster en direct, mais le timing ne permet pas toujours de tout montrer instantanement.",
+        "vu": 1798676332.6384404
+      },
+      {
+        "tweet_id": "tg-10353",
+        "url": "https://t.me/AstronomerZero/10353",
+        "image": "",
+        "date": "2026-12-31T00:18:00+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je commente un ancien point d'entrée parfait que j'ai pris à l'époque, en rappelant que j'avais réussi à sniper le prix exact affiché sur Binance alors que les autres exchanges tournaient un peu plus bas.",
+        "vu": 1798676345.0430486
       }
     ]
   },
