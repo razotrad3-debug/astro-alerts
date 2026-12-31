@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10282",
       "2136314517151965456",
       "tg-10283",
       "tg-10284",
@@ -200,10 +199,10 @@
       "1899317290681925730",
       "1906605081711296939",
       "1908757460212736280",
-      "1910202783560843602"
+      "1910202783560843602",
+      "2138593440200020042"
     ],
     "empreintes": [
-      "img:GwAms9obkAgh7d8",
       "img:GwcNiqfbEAEew7H",
       "img:GwoZdUebAAA16aJ",
       "img:GxTSlZoaIAI3JEe",
@@ -402,18 +401,10 @@
       "img:Glu0v0aa0AAvQ4m",
       "img:GnWWTCnaoAAfb-B",
       "img:Gn0-NhVbYAMJqQ2",
-      "img:GoJh2K9aUAAkxqQ"
+      "img:GoJh2K9aUAAkxqQ",
+      "img:Ha3O-sVaIAATHNU"
     ],
     "trades": [
-      {
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": 58934.1,
-        "instant": 1795994859.0,
-        "message_id": 468,
-        "tweet_id": "2127182735651574157"
-      },
       {
         "ticker": "BTC",
         "sens": "long",
@@ -764,30 +755,19 @@
         "instant": 1798712771.0,
         "message_id": 898,
         "tweet_id": "2138582391124037810"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "ouverture",
+        "entree": 51000.0,
+        "instant": 1798715383.0,
+        "message_id": 900,
+        "tweet_id": "2138593440200020042"
       }
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "tg-10279",
-        "url": "https://t.me/AstronomerZero/10279",
-        "image": "",
-        "date": "2026-12-25T04:15:11+00:00",
-        "texte": "With this recent push, I also closed off the 42.7k longs here",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "cloture",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": 100,
-        "resume": "Je prends mes profits et je ferme l'integralite de mes longs suite a cette poussee recente.\n\nLe mouvement a atteint la cible esperee, il est temps d'encaisser.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\n\nJe prends mes profits et je ferme l'integralite de mes longs suite a cette poussee recente.\n\nLe mouvement a atteint la cible esperee, il est temps d'encaisser.\n\n<a href=\"https://t.me/AstronomerZero/10279\">X</a>  ·  <i>25/12/2026 a 05h15</i>",
-        "vu": 1798172145.2747812
-      },
       {
         "tweet_id": "tg-10280",
         "url": "https://t.me/AstronomerZero/10280",
@@ -1600,6 +1580,26 @@
         "confiance": "haute",
         "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>51 000</b>\nStop : <b>~51 450</b> <i>(est. 0,9 %)</i>\nTP : 40 000\n\nJe tourne la page des longs pour lancer mon short officiel sur le BTC au-dessus des 51k.\n\nC'est le début de la grande descente vers les 40k, un trade de plus long terme qui me servira aussi de couverture pour mes spots.\n\nJ'entre un peu en avance pour ne pas rater le mouvement, avec un levier de 0.7x adapté à cette plus grande unité de temps.\n\n<a href=\"https://x.com/astronomer_zero/status/2138582391124037810\">X</a>  ·  <i>31/12/2026 a 11h26</i>",
         "vu": 1798712845.0736349
+      },
+      {
+        "tweet_id": "2138593440200020042",
+        "url": "https://x.com/astronomer_zero/status/2138593440200020042",
+        "image": "https://pbs.twimg.com/media/Ha3O-sVaIAATHNU?format=jpg&name=orig",
+        "date": "Thu Dec 31 11:09:43 +0000 2026",
+        "texte": "$btc 50k+ ➡️40k- shorts - the 7th in the win streak\n\nJournal notes #3:\n\nSo with 51k hit again, we are now officially part of the short side.\n\nReminding you this is the base initial position of 0.7x for me. This is the size I position to cover the opportunity cost to miss the trade, based on the overall plan we have been waiting for for a long time upon clearing upside liquidity, now in progress.\n\nIf local confirmation is offered and confidence increases on a high, I will add + tighten invalidation.\n\nOther than that, a long term hold trade, will be a long journey, be prepared.\n\nBefore entering:",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "ouverture",
+        "entree": 51000,
+        "zone_entree": null,
+        "stop": 51450,
+        "stop_source": "estime",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "J'ouvre ma position short de base avec une taille de 0.7x suite au test des 51k.\n\nC'est un trade de long terme que je compte tenir sur plusieurs semaines, donc préparez-vous mentalement à traverser la volatilité.\n\nJ'ajouterai à la position et je resserrerons le stop si la confirmation locale se confirme.",
+        "confiance": "moyenne",
+        "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>51 000</b>\nStop : <b>~51 450</b> <i>(est. 0,9 %)</i>\n\nJ'ouvre ma position short de base avec une taille de 0.7x suite au test des 51k.\n\nC'est un trade de long terme que je compte tenir sur plusieurs semaines, donc préparez-vous mentalement à traverser la volatilité.\n\nJ'ajouterai à la position et je resserrerons le stop si la confirmation locale se confirme.\n\n<a href=\"https://x.com/astronomer_zero/status/2138593440200020042\">X</a>  ·  <i>31/12/2026 a 12h09</i>",
+        "vu": 1798715764.414228
       }
     ],
     "analyses": [
