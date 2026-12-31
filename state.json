@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1945600334812111107",
-      "1947540261271420998",
       "1948397797633564896",
       "1951417950113767840",
       "1951715673694159247",
@@ -200,10 +198,11 @@
       "tg-10369",
       "tg-10370",
       "tg-10372",
-      "tg-10373"
+      "tg-10373",
+      "tg-10375",
+      "2138451945711137007"
     ],
     "empreintes": [
-      "txt:ccd435f3d6986e53",
       "txt:f7287b946abda87e",
       "txt:09774c0e294e8624",
       "img:HaSyibnasAAAwwb",
@@ -402,18 +401,10 @@
       "txt:8395b73170caa03e",
       "txt:ab4335bcd40dffcb",
       "txt:ce3ce21c7223c3d8",
-      "txt:b4a5432af1059096"
+      "txt:b4a5432af1059096",
+      "img:Ha1Lx6KbwAAzDVz"
     ],
     "trades": [
-      {
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "intention",
-        "entree": 60009.8,
-        "instant": 1795414212.0,
-        "message_id": 454,
-        "tweet_id": "2124747321879806404"
-      },
       {
         "ticker": "XAU",
         "sens": "long",
@@ -764,30 +755,19 @@
         "instant": 1798607742.0,
         "message_id": 852,
         "tweet_id": "2138141957365051827"
+      },
+      {
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "ouverture",
+        "entree": 51292.2,
+        "instant": 1798681733.0,
+        "message_id": 888,
+        "tweet_id": "2138451945711137007"
       }
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2135742562308624561",
-        "url": "https://x.com/astronomer_zero/status/2135742562308624561",
-        "image": "https://pbs.twimg.com/media/HaOr4QXaAAAnczJ?format=jpg&name=orig",
-        "date": "Wed Dec 23 14:21:21 +0000 2026",
-        "texte": "$btc btc shorts (big move 4 plan + execution)\n\nMy journey begins at 47k\n\nNYO is approaching. Time for action again.\n\nFlipping long gains into a short next (big move 4).\n\nTLDR:\n\nLong post below because this is me pivoting from long to short again which reflects a series of post coming. TLDR is: starter short is entered here at 47k. Leaving precision aside since this is aimed for a bigger move.\n\nReason for precision sacrifice is because there is a chance the market makes it hard to capture this short with a violent wick, followed by a low retest as an alternative scenario, so a less efficient ap",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "ouverture",
-        "entree": 47000,
-        "zone_entree": null,
-        "stop": 47400,
-        "stop_source": "estime",
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Je pivote de ma position long vers un short pour capturer un mouvement baissier majeur. Je sacrifie la précision de l'entrée pour privilégier la gestion de ce trade, car le marché pourrait être volatil.\n\nJ'utilise un levier faible pour garder une marge de manœuvre confortable. Mon objectif est de viser les 40k, tout en restant conscient que je suis toujours haussier sur le long terme.",
-        "confiance": "haute",
-        "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>47 000</b>\nStop : <b>~47 400</b> <i>(est. 0,9 %)</i>\n\nJe pivote de ma position long vers un short pour capturer un mouvement baissier majeur. Je sacrifie la précision de l'entrée pour privilégier la gestion de ce trade, car le marché pourrait être volatil.\n\nJ'utilise un levier faible pour garder une marge de manœuvre confortable. Mon objectif est de viser les 40k, tout en restant conscient que je suis toujours haussier sur le long terme.\n\n<a href=\"https://x.com/astronomer_zero/status/2135742562308624561\">X</a>  ·  <i>23/12/2026 a 15h21</i>",
-        "vu": 1798036283.5857987
-      },
       {
         "tweet_id": "2135744537482195272",
         "url": "https://x.com/astronomer_zero/status/2135744537482195272",
@@ -1595,6 +1575,28 @@
         "confiance": "haute",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\n\nJe cloture mes longs sur ce niveau.\n\nJe sors de mes positions acheteuses.\n\n<a href=\"https://t.me/AstronomerZero/10362\">X</a>  ·  <i>31/12/2026 a 01h48</i>",
         "vu": 1798678166.579229
+      },
+      {
+        "tweet_id": "2138451945711137007",
+        "url": "https://x.com/astronomer_zero/status/2138451945711137007",
+        "image": "https://pbs.twimg.com/media/Ha1Lx6KbwAAzDVz.jpg?name=orig",
+        "date": "2026-12-31T01:48:53+00:00",
+        "texte": "$btc \n\nThe big one, revealed\n\nOur 90% shorts is done, our 90% longs is done. Now, the big one.\n\nAlright, here it is, we have reached my target, POI and local confirmation.\n\nOn top, I have been analysing the markets deeply, liquidity structures and pair that up with what would wreck that liquidity the most.\n\nThat is what resulted in this bigger move trade.\n\nSo I have started entering it here.\n\nFurther confluences are the H12 POI, the 40k target I talked about, the range play, and the importance of our purged liquidity levels and also more to come.\n\nI am also giving an invalidation in advance, s",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "ouverture",
+        "entree": 51292.2,
+        "zone_entree": null,
+        "stop": 51750,
+        "stop_source": "estime",
+        "take_profits": [
+          40665.7
+        ],
+        "cloture_pct": null,
+        "resume": "Je lance enfin ce trade majeur que j'attendais depuis longtemps. J'ai termine mes precedents shorts et longs, et je me positionne maintenant sur ce mouvement de fond en utilisant un levier de 1x, ce qui correspond a une exposition totale en short.\n\nJe vise une baisse significative d'au moins 20%. Le taux de financement etant negatif, cette position me rapporte des interets en attendant que le marche atteigne mes objectifs.\n\nJe prevois de prendre mes TP sur des mouvements de plusieurs milliers de dollars. Je reste ouvert a renforcer ma position si de nouvelles opportunites se presentent.",
+        "confiance": "moyenne",
+        "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>51 292.2</b> <i>(chart)</i>\nStop : <b>~51 750</b> <i>(est. 0,9 %)</i>\nTP : 40 665.7\n\nJe lance enfin ce trade majeur que j'attendais depuis longtemps. J'ai termine mes precedents shorts et longs, et je me positionne maintenant sur ce mouvement de fond en utilisant un levier de 1x, ce qui correspond a une exposition totale en short.\n\nJe vise une baisse significative d'au moins 20%. Le taux de financement etant negatif, cette position me rapporte des interets en attendant que le marche atteigne mes objectifs.\n\nJe prevois de prendre mes TP sur des mouvements de plusieurs milliers de dollars. Je reste ouvert a renforcer ma position si de nouvelles opportunites se presentent.\n\n<a href=\"https://x.com/astronomer_zero/status/2138451945711137007\">X</a>  ·  <i>31/12/2026 a 02h48</i>",
+        "vu": 1798681873.5072188
       }
     ],
     "analyses": [
