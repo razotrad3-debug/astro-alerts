@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10268",
       "tg-10269",
       "tg-10270",
       "tg-10272",
@@ -200,10 +199,10 @@
       "tg-10347",
       "tg-10348",
       "tg-10349",
-      "2138428347155886124"
+      "2138428347155886124",
+      "tg-10351"
     ],
     "empreintes": [
-      "img:HaOv0jjbMAIleVe",
       "img:HaQbJAMbAAAiT08",
       "img:HaQiyaObEAAb1oy",
       "img:HaQsNdjacAAz_9q",
@@ -402,7 +401,8 @@
       "txt:01e1612b253b2e34",
       "txt:4e95703f9aa349a7",
       "txt:97c35e46df9e810f",
-      "img:Ha04cxzaIAAoDpS"
+      "img:Ha04cxzaIAAoDpS",
+      "txt:5f31c6cf01622769"
     ],
     "trades": [
       {
@@ -1603,17 +1603,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10303",
-        "url": "https://t.me/AstronomerZero/10303",
-        "image": "",
-        "date": "2026-12-27T20:05:28+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je rappelle qu'il est important de garder la tête froide, surtout lorsqu'on enchaîne les wins. \n\nLa gestion de soi après une série gagnante demande autant de discipline qu'après une série de pertes.",
-        "vu": 1798401982.3327513
-      },
-      {
         "tweet_id": "2137282574087282969",
         "url": "https://x.com/astronomer_zero/status/2137282574087282969",
         "image": "",
@@ -2041,6 +2030,17 @@
         "statut": "analyse",
         "resume": "Je revient sur mon long pris sur le niveau des 48.1k, qui profite de la hausse actuelle vers les 50k.\n\nJe m'appuie sur le contexte macro de la Value Area et la rotation vers la VAH pour la fin d'année.\n\nJ'ai déjà pris de gros profits en arrivant sur la résistance, mais je laisse courir quelques runners.",
         "vu": 1798676183.8467343
+      },
+      {
+        "tweet_id": "tg-10351",
+        "url": "https://t.me/AstronomerZero/10351",
+        "image": "",
+        "date": "2026-12-31T00:16:49+00:00",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "analyse",
+        "resume": "Je continue de gerer mes longs et j'ajoute du contexte sur mon setup en cours.\n\nCette serie de trades se deroule parfaitement et je valide mes gains sur les positions ouvertes.",
+        "vu": 1798676255.8199565
       }
     ]
   },
