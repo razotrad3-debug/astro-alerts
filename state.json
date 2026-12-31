@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10272",
-      "2136029280207532362",
-      "tg-10273",
       "1790757634133667981",
       "1856280432620515734",
       "1891084337778745686",
@@ -200,12 +197,12 @@
       "2138428347155886124",
       "tg-10351",
       "tg-10352",
-      "tg-10353"
+      "tg-10353",
+      "tg-10355",
+      "tg-10356",
+      "2138432031537369172"
     ],
     "empreintes": [
-      "img:HaQsNdjacAAz_9q",
-      "txt:60c56cda60bd1a8a",
-      "img:HaRIGKhbUAIE_LQ",
       "img:HaSEZ0tbAAAeoe3",
       "txt:af4ce1f435c43f77",
       "txt:6c8ebf6c656ceb74",
@@ -402,7 +399,10 @@
       "img:Ha04cxzaIAAoDpS",
       "txt:5f31c6cf01622769",
       "txt:13352bd434ab31c1",
-      "txt:c72f54b8f8f8ed7f"
+      "txt:c72f54b8f8f8ed7f",
+      "txt:896ed24ba098cb02",
+      "txt:e9c1777e16b3a5b3",
+      "img:Ha08Me_aEAA5Zi_"
     ],
     "trades": [
       {
@@ -768,28 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "tg-10235",
-        "url": "https://t.me/AstronomerZero/10235",
-        "image": "",
-        "date": "2026-12-22T20:45:24+00:00",
-        "texte": "Entry: 86.4 ✅ TP1: 85.6✅ TP2: loading TP3: loading  Feel free to thank me in the comments so far.  No PnL or celebrations yet.",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "en_cours",
-        "entree": 86400,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [
-          85600
-        ],
-        "cloture_pct": null,
-        "resume": "Mon trade se déroule bien et le premier TP est déjà atteint.\n\nJe laisse courir la position en attendant que les objectifs suivants se déclenchent.",
-        "confiance": "haute",
-        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>86 400</b>\nTP : 85 600\n\nMon trade se déroule bien et le premier TP est déjà atteint.\n\nJe laisse courir la position en attendant que les objectifs suivants se déclenchent.\n\n<a href=\"https://t.me/AstronomerZero/10235\">X</a>  ·  <i>22/12/2026 a 21h45</i>",
-        "vu": 1797972377.565173
-      },
       {
         "tweet_id": "tg-10244",
         "url": "https://t.me/AstronomerZero/10244",
@@ -1599,6 +1577,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b>\n\nJ'ai dû me replacer à l'achat dans la précipitation, le prix s'étant envolé de quelques centaines de dollars avant que je puisse poster.\n\nC'est toujours frustrant de voir le marché partir sans nous quand on essaie de partager chaque mouvement en temps réel.\n\n<a href=\"https://t.me/AstronomerZero/10338\">X</a>  ·  <i>30/12/2026 a 23h36</i>",
         "vu": 1798670274.802534
+      },
+      {
+        "tweet_id": "2138432031537369172",
+        "url": "https://x.com/astronomer_zero/status/2138432031537369172",
+        "image": "https://pbs.twimg.com/media/Ha08Me_aEAA5Zi_.jpg?name=orig",
+        "date": "2026-12-31T00:28:32+00:00",
+        "texte": "$btc \n\nCheese secured ✅\n\nAh yes and with this long, apparently, there was some cheese involved too.\n\nAs mentioned in the post below, price might go down a bit more towards my POC first, it did, it went from 49k to 48k.\n\nAnd then, the cheese came.\n\nCheese secured, mice happy.\n\n6 wins in a row for us, 2 wins in a row for the mice.",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "cloture",
+        "entree": 49000,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 100,
+        "resume": "J'ai sécurisé mes gains sur ce long après une petite incursion vers mon POC à 48k comme prévu.\n\nC'est une belle série qui continue, avec six wins consécutifs pour nous.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\nEntry : <b>49 000</b>\n\nJ'ai sécurisé mes gains sur ce long après une petite incursion vers mon POC à 48k comme prévu.\n\nC'est une belle série qui continue, avec six wins consécutifs pour nous.\n\n<a href=\"https://x.com/astronomer_zero/status/2138432031537369172\">X</a>  ·  <i>31/12/2026 a 01h28</i>",
+        "vu": 1798676991.438509
       }
     ],
     "analyses": [
