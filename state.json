@@ -1,11 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1963036082834149430",
-      "1963762837811282386",
-      "1963951449555280120",
-      "1964808462208205043",
-      "1965359645369008452",
       "1966302080236450203",
       "1966614042497478899",
       "1967025520266408177",
@@ -200,12 +195,14 @@
       "1958587110224798120",
       "1958889721180168358",
       "2138651703499194577",
-      "2138653322919985609"
+      "2138653322919985609",
+      "tg-10388",
+      "tg-10389",
+      "tg-10390",
+      "tg-10391",
+      "2138725830549496038"
     ],
     "empreintes": [
-      "txt:f925ceede91f45d1",
-      "img:HaXF-slbUAAxDWG",
-      "txt:5544ef7d1a42910b",
       "txt:8fb63d05733bf97d",
       "img:HaYLmhCagAA5IoX",
       "img:GzIpJOQbQAAR8gf",
@@ -402,7 +399,10 @@
       "img:Gy5MNUibkAA5PUN",
       "img:Gy9cXhNbIAA7r-5",
       "img:Ha4EY1KakAAe60Y",
-      "img:Ha4F3E0bQAEt9Q9"
+      "img:Ha4F3E0bQAEt9Q9",
+      "txt:de6654aaf3787864",
+      "txt:c23ecb7ef24049f5",
+      "img:Ha5Hib_aMAAPG21"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2136314517151965456",
-        "url": "https://x.com/astronomer_zero/status/2136314517151965456",
-        "image": "https://pbs.twimg.com/media/HaW2YrOaIAAdfNQ.jpg?name=orig",
-        "date": "2026-12-25T04:15:14+00:00",
-        "texte": "$btc BTC 42.7k big move longs 2\n\n49.4k (retest) finally, now, I also closed my big longs 2 (aside runners).\n\nAlright, finally, 49.4k is here again. This was the level I closed my big move longs we took at 44.6k, aside from runners, but didn't find a chance to do anything else.\n\nThose longs were compounds on top of the 42.7k longs, and on top of the overall plan of going 90% longs.\n\nThe main message to make this come true, has helped a lot:\n\nGoing 90% long was the path to victory and I am quite happy with my execution.\n\nIt helped being cautious on a first attempt of catching a first 7-12% move ",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "cloture",
-        "entree": 42700,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": 70,
-        "resume": "Je prends mes profits sur mes gros longs pris plus bas à 42.7k et 44.6k, en ne gardant que quelques runners.\n\nLa stratégie de longue date a payé avec une exécution propre, entre patience et gestion des mouvements de marché.\n\nJe prépare désormais la suite avec un objectif de plus de 20% de hausse pour le prochain grand mouvement.",
-        "confiance": null,
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\nEntry : <b>42 700</b>\n\nJe prends mes profits sur mes gros longs pris plus bas à 42.7k et 44.6k, en ne gardant que quelques runners.\n\nLa stratégie de longue date a payé avec une exécution propre, entre patience et gestion des mouvements de marché.\n\nJe prépare désormais la suite avec un objectif de plus de 20% de hausse pour le prochain grand mouvement.\n\n<a href=\"https://x.com/astronomer_zero/status/2136314517151965456\">X</a>  ·  <i>25/12/2026 a 05h15</i>",
-        "vu": 1798172170.5837514
-      },
       {
         "tweet_id": "2136331440384258210",
         "url": "https://x.com/astronomer_zero/status/2136331440384258210",
@@ -1602,53 +1582,32 @@
         "confiance": "haute",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>50 000</b>\nTP : 40 000\n\nJe suis mes shorts ouverts depuis la zone des 50k, ce qui constitue ma septième winning streak d'affilée sur ce mouvement.\n\nLe prix a connu un faux breakout classique sur les premières sessions de New York, et je vois une bonne réaction initiale malgré la volatilité locale. Je ne cherche pas à sécuriser un simple TP à 1 % car je vise un objectif beaucoup plus bas vers les 40k.\n\nLa psychologie sur ces positions de plus grande envergure est bien plus difficile à gérer, mais le potentiel de gain à long terme en vaut la peine.\n\n<a href=\"https://x.com/astronomer_zero/status/2138653322919985609\">X</a>  ·  <i>31/12/2026 a 16h07</i>",
         "vu": 1798730181.8707666
+      },
+      {
+        "tweet_id": "2138725830549496038",
+        "url": "https://x.com/astronomer_zero/status/2138725830549496038",
+        "image": "https://pbs.twimg.com/media/Ha5Hib_aMAAPG21.jpg?name=orig",
+        "date": "2026-12-31T19:57:55+00:00",
+        "texte": "$btc 50k+ ➡️40k- shorts - the 7th in the win streak\n\nAnd... the first larger drop. Up 2000 points in 8 hours ✅\n\nTrade is risk free for me here.\n\nManagement options shared below.\n\nLive price: 49.2k (you love to see it)\n\nAlright, in this trade for 8 hours now and we are already seeing the first major reaction of 4% down after shorting for the big one.\n\nEssentially 1/5th of the way to target in price dimension.\n\nStill not enough for me to perform a first TP, but it is enough to infer management options such as trimming to risk free if you wish do so.\n\nOverall, this drop almost certainly solidifie",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "en_cours",
+        "entree": 51000,
+        "zone_entree": null,
+        "stop": 52081,
+        "stop_source": "texte",
+        "take_profits": [
+          46500,
+          40000
+        ],
+        "cloture_pct": null,
+        "resume": "Je commente mon short ouvert sur les 51k, qui affiche deja 2000 points de gain apres une belle baisse de 4%.\n\nLe trade atteint un premier support local et la zone de trim, me permettant de securiser la position tout en visant les prochains TP vers 46-47k puis 40k.\n\nJe garde mon biais baissier intact malgre la secousse et je continue de surfer cette belle tendance.",
+        "confiance": "moyenne",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>51 000</b> <i>(chart)</i>\nStop : <b>52 081</b>\nTP : 46 500 · 40 000\n\nJe commente mon short ouvert sur les 51k, qui affiche deja 2000 points de gain apres une belle baisse de 4%.\n\nLe trade atteint un premier support local et la zone de trim, me permettant de securiser la position tout en visant les prochains TP vers 46-47k puis 40k.\n\nJe garde mon biais baissier intact malgre la secousse et je continue de surfer cette belle tendance.\n\n<a href=\"https://x.com/astronomer_zero/status/2138725830549496038\">X</a>  ·  <i>31/12/2026 a 20h57</i>",
+        "vu": 1798747228.0390608
       }
     ],
     "analyses": [
-      {
-        "tweet_id": "tg-10325",
-        "url": "https://t.me/AstronomerZero/10325",
-        "image": "",
-        "date": "2026-12-29T01:26:06+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "La vie est belle et je profite de cette liberte loin du systeme traditionnel du neuf a cinq. C'est un parcours long mais qui en vaut la peine.",
-        "vu": 1798507617.245941
-      },
-      {
-        "tweet_id": "tg-10326",
-        "url": "https://t.me/AstronomerZero/10326",
-        "image": "",
-        "date": "2026-12-29T01:26:30+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prends un moment pour remercier chaleureusement tous ceux qui m'ont envoye des messages ces derniers temps.\n\nVotre soutien fait vraiment plaisir.",
-        "vu": 1798507659.1431837
-      },
-      {
-        "tweet_id": "tg-10331",
-        "url": "https://t.me/AstronomerZero/10331",
-        "image": "",
-        "date": "2026-12-29T02:39:35+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "C'est l'heure de célébrer l'atteinte de mon deuxième objectif.\n\nLe trade se déroule comme prévu, je prends de nouveaux profits sur cette jambe de baisse.",
-        "vu": 1798512070.8249595
-      },
-      {
-        "tweet_id": "2137780179921756663",
-        "url": "https://x.com/astronomer_zero/status/2137780179921756663",
-        "image": "",
-        "date": "Tue Dec 29 05:18:07 +0000 2026",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je publie mes trades en direct pour rendre obsolètes les groupes de signaux payants.\n\nJe préfère me concentrer sur une seule opportunité à la fois.",
-        "vu": 1798521521.3075075
-      },
       {
         "tweet_id": "2137813805967331519",
         "url": "https://x.com/astronomer_zero/status/2137813805967331519",
@@ -2044,6 +2003,50 @@
         "statut": "analyse",
         "resume": "Je suis positionné en short depuis la zone des 50k, et c'est ma septième victoire consécutive dans cette série. Le prix fait un faux mouvement haussier classique en début de session de New York avant la baisse attendue.\n\nJe vois déjà une réaction positive de plus de 1% sur mon entrée, mais je ne suis pas là pour célébrer ces petits mouvements. Je vise un objectif beaucoup plus bas vers les 40k pour cette position de plus grande envergure.\n\nLa gestion psychologique est bien plus difficile sur ce type de trade à fort enjeu, mais la récompense à long terme en vaut la peine.",
         "vu": 1798729288.1193895
+      },
+      {
+        "tweet_id": "tg-10388",
+        "url": "https://t.me/AstronomerZero/10388",
+        "image": "",
+        "date": "2026-12-31T19:58:02+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je constate le mouvement baissier matinal avec cette baisse rapide sur le marché.\n\nOn observe comment les prix réagissent après ce mouvement.",
+        "vu": 1798747187.193681
+      },
+      {
+        "tweet_id": "tg-10389",
+        "url": "https://t.me/AstronomerZero/10389",
+        "image": "",
+        "date": "2026-12-31T19:58:12+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je commente le bon déroulement de mon trade en cours et la souplesse que cela m'offre pour la suite de la gestion.\n\nAucune nouvelle position n'est ouverte ici.",
+        "vu": 1798747197.109983
+      },
+      {
+        "tweet_id": "tg-10390",
+        "url": "https://t.me/AstronomerZero/10390",
+        "image": "",
+        "date": "2026-12-31T19:58:18+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "J'enchaine une septimaine série de trades gagnants d'affilée.\n\nLa dynamique du marché reste excellente pour mes positions.",
+        "vu": 1798747206.947563
+      },
+      {
+        "tweet_id": "tg-10391",
+        "url": "https://t.me/AstronomerZero/10391",
+        "image": "",
+        "date": "2026-12-31T19:58:40+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je souligne ma série de six wins d'affilée partagés en direct, pour illustrer la fiabilité de mes analyses.\n\nJe rappelle que mes trades sont pris et annoncés en temps réel.",
+        "vu": 1798747217.2433844
       }
     ]
   },
