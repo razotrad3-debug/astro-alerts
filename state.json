@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1951996881279815895",
       "1952316884344304005",
       "1952742463069995426",
       "1953089404488303071",
@@ -200,10 +199,10 @@
       "tg-10376",
       "tg-10377",
       "tg-10378",
-      "2138567377906553204"
+      "2138567377906553204",
+      "tg-10380"
     ],
     "empreintes": [
-      "img:GkBp0yeaAAI5xyb",
       "img:Glu0v0aa0AAvQ4m",
       "img:GnWWTCnaoAAfb-B",
       "img:Gn0-NhVbYAMJqQ2",
@@ -402,7 +401,8 @@
       "txt:dbe0a68ee4603a17",
       "txt:6dcbd65ee7771ec9",
       "txt:14546e672a814358",
-      "img:Ha23kL1aUAAfujP"
+      "img:Ha23kL1aUAAfujP",
+      "txt:1700be5a969d6de8"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2136201594903675377",
-        "url": "https://x.com/astronomer_zero/status/2136201594903675377",
-        "image": "https://pbs.twimg.com/media/HaVOKxzbkAEyQ_w?format=jpg&name=orig",
-        "date": "Thu Dec 24 20:45:23 +0000 2026",
-        "texte": "$eth \n\nTook long.\n\nSo while we wait on $btc for the big 4, shifting interest to $eth to practise patience and leaving $btc untouched at least for one trade.\n\n$eth generally moves almost exactly the same as $btc but with typically more sustained trends, tighter ranges and where $btc has clean and flat ranges, eth tends to follow sloping channel.\n\nIt's what creates the mmd and to make it seem their correlation is lost locally all the time through manipulation, while it isn't.\n\nJust touched a POI with good reaction, also inside larger trade and with $btc still in possession of late shorts being s",
-        "ticker": "ETH",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": null,
-        "zone_entree": "1515 - 1530",
-        "stop": 1500,
-        "stop_source": "estime",
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Je prends un long sur ETH en laissant le BTC de côté pour l'instant.\n\nJe profite d'un rebond sur une zone clé pour jouer un mouvement intraday vers le void, avec un levier modéré de 1.8x.\n\nJe cherche à travailler ma patience sur cet actif qui offre souvent de belles tendances.",
-        "confiance": null,
-        "alerte": "🟢 <b>ETH : LONG</b>\nEntry : <b>1515 - 1530</b>\nStop : <b>~1 500</b> <i>(est. 0,9 %)</i>\n\nJe prends un long sur ETH en laissant le BTC de côté pour l'instant.\n\nJe profite d'un rebond sur une zone clé pour jouer un mouvement intraday vers le void, avec un levier modéré de 1.8x.\n\nJe cherche à travailler ma patience sur cet actif qui offre souvent de belles tendances.\n\n<a href=\"https://x.com/astronomer_zero/status/2136201594903675377\">X</a>  ·  <i>24/12/2026 a 21h45</i>",
-        "vu": 1798145159.4451587
-      },
       {
         "tweet_id": "2136226298121118113",
         "url": "https://x.com/astronomer_zero/status/2136226298121118113",
@@ -1601,6 +1581,26 @@
         "confiance": "haute",
         "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>50 800</b>\nStop : <b>~51 250</b> <i>(est. 0,9 %)</i>\nTP : 40 000\n\nJe termine mes longs pour initier ce short de plus grande envergure au-dessus des 51k, avec une entrée effective vers 50.8k. C'est le mouvement majeur que j'attends pour viser les 40k, en acceptant une position plus hâtive pour ne pas rater le coche.\n\nJ'utilise un levier de 0.7x adapté à cette unité de temps plus large, qui fait office de couverture idéale pour mes sacs en spot. Le risque est contrôlé avec une invalidation dynamique qui pourra se resserrer au fil de la baisse.\n\nCe trade va s'inscrire dans la durée et structurer mes interventions à venir, alors que le marché s'apprête à retourner vers des valorisations que plus personne ne voudra acheter.\n\n<a href=\"https://x.com/astronomer_zero/status/2138567377906553204\">X</a>  ·  <i>31/12/2026 a 10h27</i>",
         "vu": 1798709350.976411
+      },
+      {
+        "tweet_id": "tg-10380",
+        "url": "https://t.me/AstronomerZero/10380",
+        "image": "",
+        "date": "2026-12-31T09:42:22+00:00",
+        "texte": "Now in yet, I removed the post while price was 50.8k. I didn't get filled fully due to insuficient margin and got some calculations wrong since the SL is wide.\n\nTransferring more now and looking to enter anywhere above 51k.\n\nApologies.",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "intention",
+        "entree": null,
+        "zone_entree": "51000+",
+        "stop": 50550,
+        "stop_source": "estime",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "J'ai eu des soucis de marge et de calculs avec mon stop un peu large, ce qui fait que je n'ai pas ete rempli completement plus bas.\n\nJe rajoute des fonds pour me positionner proprement au-dessus du niveau actuel.\n\nJe compte bien entrer sur ce mouvement des que le transfert sera valide.",
+        "confiance": "moyenne",
+        "alerte": "🟢 <b>BTC : LONG</b> — <i>a venir</i>\nEntry : <b>51000+</b>\nStop : <b>~50 550</b> <i>(est. 0,9 %)</i>\n\nJ'ai eu des soucis de marge et de calculs avec mon stop un peu large, ce qui fait que je n'ai pas ete rempli completement plus bas.\n\nJe rajoute des fonds pour me positionner proprement au-dessus du niveau actuel.\n\nJe compte bien entrer sur ce mouvement des que le transfert sera valide.\n\n<a href=\"https://t.me/AstronomerZero/10380\">X</a>  ·  <i>31/12/2026 a 10h42</i>",
+        "vu": 1798710160.2571735
       }
     ],
     "analyses": [
