@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1951417950113767840",
       "1951715673694159247",
       "2136201594903675377",
       "2136224075651690952",
@@ -200,10 +199,10 @@
       "tg-10373",
       "tg-10375",
       "2138451945711137007",
-      "2138460799329001894"
+      "2138460799329001894",
+      "2138486659159343585"
     ],
     "empreintes": [
-      "txt:09774c0e294e8624",
       "img:HaSyibnasAAAwwb",
       "txt:16a8571a7e063bea",
       "img:GNnuoZla0AANHHC",
@@ -402,7 +401,8 @@
       "txt:ce3ce21c7223c3d8",
       "txt:b4a5432af1059096",
       "img:Ha1Lx6KbwAAzDVz",
-      "txt:37ee876a087f8cd3"
+      "txt:37ee876a087f8cd3",
+      "img:Ha1tvU3bUAADuNH"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2135861985241907242",
-        "url": "https://x.com/astronomer_zero/status/2135861985241907242",
-        "image": "https://pbs.twimg.com/media/HaQbJAMbAAAiT08?format=jpg&name=orig",
-        "date": "Wed Dec 23 22:15:54 +0000 2026",
-        "texte": "$btc shorts to capture big move 4\n\nExited BE here at 47k\n\nSo we had a nice 1k drop yesterday off 47k.\n\nBut since, we had a lot of shorts entering into the lows with large size.\n\nCould still drop from here, but to me it makes me less comfortable to hold now despite still being confident in it going down.\n\nTheir liquidation is most likely right above 47.4 k so price could rally there which I don't want to be in even if my size is small\n\nSo the same way we dealt with late longs at 44k, we are now dealing with late shorts. Simply seeing OI spike and get punished on small green candles gives it awa",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "cloture",
-        "entree": 47000,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": 100,
-        "resume": "Je viens de couper mes shorts à l'équilibre sur les 47k après un premier mouvement baissier.\n\nJe constate beaucoup trop de shorts en retard qui s'entassent sur les bas avec une grosse taille, ce qui me rend inconfortable pour maintenir ma position malgré mes convictions baissières.\n\nJe préfère sortir maintenant, laisser purger cette liquidité et attendre qu'ils se fassent squeeze avant de chercher à me repositionner plus haut.",
-        "confiance": "haute",
-        "alerte": "🔴 <b>BTC : SHORT</b> · <i>cloture</i>\nEntry : <b>47 000</b>\n\nJe viens de couper mes shorts à l'équilibre sur les 47k après un premier mouvement baissier.\n\nJe constate beaucoup trop de shorts en retard qui s'entassent sur les bas avec une grosse taille, ce qui me rend inconfortable pour maintenir ma position malgré mes convictions baissières.\n\nJe préfère sortir maintenant, laisser purger cette liquidité et attendre qu'ils se fassent squeeze avant de chercher à me repositionner plus haut.\n\n<a href=\"https://x.com/astronomer_zero/status/2135861985241907242\">X</a>  ·  <i>23/12/2026 a 23h15</i>",
-        "vu": 1798064169.9948268
-      },
       {
         "tweet_id": "2135870382859337853",
         "url": "https://x.com/astronomer_zero/status/2135870382859337853",
@@ -1599,6 +1579,26 @@
         "confiance": "haute",
         "alerte": "🔴 <b>BTC : SHORT</b>\nEntry : <b>50 900</b>\nStop : <b>~51 350</b> <i>(est. 0,9 %)</i>\nTP : 40 000\n\nJ'ouvre mon short sur le BTC après une longue attente, en prenant de l'avance sur ce mouvement de fond.\n\nJe ne cherche pas à chasser le point haut exact, mais je préfère être positionné tôt quitte à voir des retests.\n\nMon objectif de long terme vise la zone des 40k pour ce trade d'envergure.\n\n<a href=\"https://x.com/astronomer_zero/status/2138460799329001894\">X</a>  ·  <i>31/12/2026 a 03h22</i>",
         "vu": 1798684283.4724333
+      },
+      {
+        "tweet_id": "2138486659159343585",
+        "url": "https://x.com/astronomer_zero/status/2138486659159343585",
+        "image": "https://pbs.twimg.com/media/Ha1tvU3bUAADuNH?format=jpg&name=orig",
+        "date": "Thu Dec 31 04:05:25 +0000 2026",
+        "texte": "$btc 50k+ ➡️ 40k- shorts - the 7th in the win streak\n\nJournal notes 2: (live price: still 51.2k) Exited ~BE, ready to enter short again with plan remaining and while awaiting local developments.\n\nInteresting update 1: 10's of millions of short into this first local low.\n\nAlright, so some first interesting data coming in upon monitoring further here.\n\nI am seeing a surprisingly high amount of shorts come. In the 10's of millions upon the first drop.\n\nThat's nothing catastrophic for high timeframe, a few hundreds of thousands is fine. A few mill is also still fine. A few tens of mills for the hi",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "cloture",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 100,
+        "resume": "Je sors de mon short a l'equilibre suite a l'arrivee trop rapide de shorts massifs sur le marche.\n\nJe prefere rester sur la touche et patienter pour purger cette euphorie prematuree, tout en gardant exactement le meme plan pour un prochain re-entry.",
+        "confiance": "haute",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>cloture</i>\n\nJe sors de mon short a l'equilibre suite a l'arrivee trop rapide de shorts massifs sur le marche.\n\nJe prefere rester sur la touche et patienter pour purger cette euphorie prematuree, tout en gardant exactement le meme plan pour un prochain re-entry.\n\n<a href=\"https://x.com/astronomer_zero/status/2138486659159343585\">X</a>  ·  <i>31/12/2026 a 05h05</i>",
+        "vu": 1798690586.7906086
       }
     ],
     "analyses": [
