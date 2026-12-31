@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1790757634133667981",
       "1856280432620515734",
       "1891084337778745686",
       "1891652214328082847",
@@ -200,10 +199,10 @@
       "tg-10353",
       "tg-10355",
       "tg-10356",
-      "2138432031537369172"
+      "2138432031537369172",
+      "2138436720077238672"
     ],
     "empreintes": [
-      "img:HaSEZ0tbAAAeoe3",
       "txt:af4ce1f435c43f77",
       "txt:6c8ebf6c656ceb74",
       "txt:b96ee779d0299512",
@@ -402,7 +401,8 @@
       "txt:c72f54b8f8f8ed7f",
       "txt:896ed24ba098cb02",
       "txt:e9c1777e16b3a5b3",
-      "img:Ha08Me_aEAA5Zi_"
+      "img:Ha08Me_aEAA5Zi_",
+      "img:Ha1Aj2gaEAAe-tJ"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "tg-10244",
-        "url": "https://t.me/AstronomerZero/10244",
-        "image": "",
-        "date": "2026-12-22T22:29:32+00:00",
-        "texte": "Let's do this again:  44.6k longs ➡️TP1: you can thank me for the risk free ✅ ➡️TP2: PnL sharing is allowed ✅ ➡️TP3: Big win (loading): load celebrations⏳ ➡️TP4: loading ⏳",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 44600,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Mes longs pris sur les 44.6k progressent bien et le premier TP est atteint, rendant le trade sans risque. Je laisse courir pour viser les objectifs suivants en attendant les gros gains.\n\nLa structure reste solide pour l'instant.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>44 600</b>\n\nMes longs pris sur les 44.6k progressent bien et le premier TP est atteint, rendant le trade sans risque. Je laisse courir pour viser les objectifs suivants en attendant les gros gains.\n\nLa structure reste solide pour l'instant.\n\n<a href=\"https://t.me/AstronomerZero/10244\">X</a>  ·  <i>22/12/2026 a 23h29</i>",
-        "vu": 1797978608.2593603
-      },
       {
         "tweet_id": "2135503316511756663",
         "url": "https://x.com/astronomer_zero/status/2135503316511756663",
@@ -1597,6 +1577,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\nEntry : <b>49 000</b>\n\nJ'ai sécurisé mes gains sur ce long après une petite incursion vers mon POC à 48k comme prévu.\n\nC'est une belle série qui continue, avec six wins consécutifs pour nous.\n\n<a href=\"https://x.com/astronomer_zero/status/2138432031537369172\">X</a>  ·  <i>31/12/2026 a 01h28</i>",
         "vu": 1798676991.438509
+      },
+      {
+        "tweet_id": "2138436720077238672",
+        "url": "https://x.com/astronomer_zero/status/2138436720077238672",
+        "image": "https://pbs.twimg.com/media/Ha1Aj2gaEAAe-tJ?format=jpg&name=orig",
+        "date": "Thu Dec 31 00:46:58 +0000 2026",
+        "texte": "$btc longs VI, 42.7k longs and 44.6k longs\n\n51k. And, we have FULL touchdown.🏈\n\nCheese secured, longs VI closed, also fully closed my 44k longs and my 42.7k longs. FULLY CLOSED ALL LONGS. 3 big moves COMPLETED.\n\nAlright, that's the cheese level hit. The liquidity we talked about, the final level we wanted to see for this long.\n\nFully closed the longs for me here. That's my trade fully closed and 3RR locked in, also locking in my 44k longs and 42.7k longs (quoted below)\n\nA great ride, six wins in a row... everything shared with live executions just here for free on X.\n\n3 big moves, and some sma",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "cloture",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 100,
+        "resume": "Je prends mes profits et je cloture integralement tous mes longs sur ces niveaux.\n\nC'est la fin de cette sequence haussiere avec six wins d'affilee et un beau ratio risk-reward verrouille.\n\nJe me prepare maintenant a enchainer sur le prochain gros mouvement qui se dessine.",
+        "confiance": null,
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\n\nJe prends mes profits et je cloture integralement tous mes longs sur ces niveaux.\n\nC'est la fin de cette sequence haussiere avec six wins d'affilee et un beau ratio risk-reward verrouille.\n\nJe me prepare maintenant a enchainer sur le prochain gros mouvement qui se dessine.\n\n<a href=\"https://x.com/astronomer_zero/status/2138436720077238672\">X</a>  ·  <i>31/12/2026 a 01h46</i>",
+        "vu": 1798678073.888938
       }
     ],
     "analyses": [
