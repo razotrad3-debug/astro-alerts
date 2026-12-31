@@ -1,11 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1856280432620515734",
-      "1891084337778745686",
-      "1891652214328082847",
-      "1899317290681925730",
-      "1906605081711296939",
       "1908757460212736280",
       "1910202783560843602",
       "1913749381477728764",
@@ -200,10 +195,14 @@
       "tg-10355",
       "tg-10356",
       "2138432031537369172",
-      "2138436720077238672"
+      "2138436720077238672",
+      "tg-10358",
+      "tg-10359",
+      "tg-10360",
+      "tg-10361",
+      "tg-10362"
     ],
     "empreintes": [
-      "txt:af4ce1f435c43f77",
       "txt:6c8ebf6c656ceb74",
       "txt:b96ee779d0299512",
       "txt:7bda26323269a7a3",
@@ -402,7 +401,8 @@
       "txt:896ed24ba098cb02",
       "txt:e9c1777e16b3a5b3",
       "img:Ha08Me_aEAA5Zi_",
-      "img:Ha1Aj2gaEAAe-tJ"
+      "img:Ha1Aj2gaEAAe-tJ",
+      "txt:ad80822212032a0f"
     ],
     "trades": [
       {
@@ -768,48 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2135503316511756663",
-        "url": "https://x.com/astronomer_zero/status/2135503316511756663",
-        "image": "https://pbs.twimg.com/media/HaLUcdJawAANwRz?format=jpg&name=orig",
-        "date": "Tue Dec 22 22:30:41 +0000 2026",
-        "texte": "$btc btc longs and compounds (big move 3)\n\n49.2k reached. ✅Up 4500 points (10.5% move caught). Big move, big W. 💰\n\nOnce upon a time, I said big swing 3 was coming.\n\nAnd once upon another time, I said 90% longs only.\n\nAnd once upon yet another time, I said 40k is coming but we will bounce hard off 44k region first.\n\nSay no more, say no more young sailor. We are bringing the ship home with two bigger size longs, announce and flagged as bigger size during the time I entered.\n\nStops taken out and also first untapped liquidity I talked about earlier evaporated.\n\nSafe to say with 9%, a big W is secu",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "cloture",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": 90,
-        "resume": "Le gros mouvement que j'annonçais depuis un moment vient d'atteindre ses objectifs aux alentours des 49.2k, validant une belle hausse de plus de 4500 points.\n\nJe prends mes profits sur la majeure partie de mes longs composés et j'encaisse cette victoire après une longue planification et une forte conviction haussière.\n\nJe laisse courir une petite partie en runners pour voir jusqu'où le prix peut pousser, mais l'essentiel du trade est sécurisé.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\n\nLe gros mouvement que j'annonçais depuis un moment vient d'atteindre ses objectifs aux alentours des 49.2k, validant une belle hausse de plus de 4500 points.\n\nJe prends mes profits sur la majeure partie de mes longs composés et j'encaisse cette victoire après une longue planification et une forte conviction haussière.\n\nJe laisse courir une petite partie en runners pour voir jusqu'où le prix peut pousser, mais l'essentiel du trade est sécurisé.\n\n<a href=\"https://x.com/astronomer_zero/status/2135503316511756663\">X</a>  ·  <i>22/12/2026 a 23h30</i>",
-        "vu": 1797978684.702362
-      },
-      {
-        "tweet_id": "2135543599744090572",
-        "url": "https://x.com/astronomer_zero/status/2135543599744090572",
-        "image": "https://pbs.twimg.com/media/HaL5VAVaAAA6r9g?format=jpg&name=orig",
-        "date": "Wed Dec 23 01:10:45 +0000 2026",
-        "texte": "$btc \n\nHow I TP'd the 49k top\n\nAlright some quick real-time education here on my liquidity levels and why I TP'd 48.8k (49.2k precision level) as we hit it 2 hrs ago (post below).\n\nI flagged the 48.8k level a while ago and how there is a large amount of liquidity untapped there and since, it hasn't left my chart as you could see in every post recently.\n\nHow I knew a lot of liquidity is sat, I can't talk about right here right now, perhaps later.\n\nBut it's not important now since I gave you the level in advance.\n\nWhat I can tell you is how to easily confirm it as it plays out in real time so yo",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "cloture",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [
-          48800
-        ],
-        "cloture_pct": 100,
-        "resume": "J'explique comment j'ai pris mes profits sur le sommet à 48.8k - 49k en profitant des liquidations de shorts.\n\nJ'avais signalé ce niveau de liquidité à l'avance sur mes graphiques. La baisse brutale de l'Open Interest et le pic de liquidations m'ont confirmé le signal pour fermer mes longs.\n\nLes stops des shorts ont agi comme de l'achat forcé, ce qui m'a offert une liquidité idéale pour sortir proprement.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\nTP : 48 800\n\nJ'explique comment j'ai pris mes profits sur le sommet à 48.8k - 49k en profitant des liquidations de shorts.\n\nJ'avais signalé ce niveau de liquidité à l'avance sur mes graphiques. La baisse brutale de l'Open Interest et le pic de liquidations m'ont confirmé le signal pour fermer mes longs.\n\nLes stops des shorts ont agi comme de l'achat forcé, ce qui m'a offert une liquidité idéale pour sortir proprement.\n\n<a href=\"https://x.com/astronomer_zero/status/2135543599744090572\">X</a>  ·  <i>23/12/2026 a 02h10</i>",
-        "vu": 1797988560.4882874
-      },
       {
         "tweet_id": "2135742562308624561",
         "url": "https://x.com/astronomer_zero/status/2135742562308624561",
@@ -1597,31 +1555,49 @@
         "confiance": null,
         "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\n\nJe prends mes profits et je cloture integralement tous mes longs sur ces niveaux.\n\nC'est la fin de cette sequence haussiere avec six wins d'affilee et un beau ratio risk-reward verrouille.\n\nJe me prepare maintenant a enchainer sur le prochain gros mouvement qui se dessine.\n\n<a href=\"https://x.com/astronomer_zero/status/2138436720077238672\">X</a>  ·  <i>31/12/2026 a 01h46</i>",
         "vu": 1798678073.888938
+      },
+      {
+        "tweet_id": "tg-10361",
+        "url": "https://t.me/AstronomerZero/10361",
+        "image": "",
+        "date": "2026-12-31T00:48:13+00:00",
+        "texte": "42.7k longs closed",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "cloture",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 100,
+        "resume": "Je viens de cloturer l'integralite de mes positions. La structure actuelle ne m'incite plus a rester acheteur sur ces niveaux.\n\nJe prefere couper et attendre une meilleure opportunite.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\n\nJe viens de cloturer l'integralite de mes positions. La structure actuelle ne m'incite plus a rester acheteur sur ces niveaux.\n\nJe prefere couper et attendre une meilleure opportunite.\n\n<a href=\"https://t.me/AstronomerZero/10361\">X</a>  ·  <i>31/12/2026 a 01h48</i>",
+        "vu": 1798678157.8490968
+      },
+      {
+        "tweet_id": "tg-10362",
+        "url": "https://t.me/AstronomerZero/10362",
+        "image": "",
+        "date": "2026-12-31T00:48:15+00:00",
+        "texte": "44.6k longs closed",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "cloture",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 100,
+        "resume": "Je cloture mes longs sur ce niveau. \n\nJe sors de mes positions acheteuses.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\n\nJe cloture mes longs sur ce niveau.\n\nJe sors de mes positions acheteuses.\n\n<a href=\"https://t.me/AstronomerZero/10362\">X</a>  ·  <i>31/12/2026 a 01h48</i>",
+        "vu": 1798678166.579229
       }
     ],
     "analyses": [
-      {
-        "tweet_id": "2137454633161224433",
-        "url": "https://x.com/astronomer_zero/status/2137454633161224433",
-        "image": "https://pbs.twimg.com/media/HanDjYlbAAAJOBj?format=jpg&name=orig",
-        "date": "Mon Dec 28 07:44:31 +0000 2026",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je fais le point sur mes derniers longs qui ont bien joué leur rôle malgré un TP légèrement anticipé par rapport au target final.\n\nJe garde du cash et je ralentis la fréquence pour me préparer au gros mouvement à venir, dont je ne dévoile pas encore le sens exact.\n\nJe partagerai l'entrée, le stop et les TP en amont dès que mon setup sera prêt, patience.",
-        "vu": 1798443968.4971108
-      },
-      {
-        "tweet_id": "2137459284665663962",
-        "url": "https://x.com/astronomer_zero/status/2137459284665663962",
-        "image": "https://pbs.twimg.com/media/HanF6NiaEAEp4ei?format=jpg&name=orig",
-        "date": "Mon Dec 28 08:03:00 +0000 2026",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je fais le point sur mon plan macro en timeframe journalier. Mes trades intraday sont terminés, et je n'ai toujours pas pris position pour le fameux 'big move 4'.\n\nLa baisse actuelle ne correspond pas au grand mouvement que j'attends. Je patiente pour le grand mouvement de plus de 20%, qui prendra le temps de se construire avant une véritable opportunité d'entrée.",
-        "vu": 1798445017.4664373
-      },
       {
         "tweet_id": "2137495558520750263",
         "url": "https://x.com/astronomer_zero/status/2137495558520750263",
@@ -2039,6 +2015,28 @@
         "statut": "analyse",
         "resume": "Je commente un ancien point d'entrée parfait que j'ai pris à l'époque, en rappelant que j'avais réussi à sniper le prix exact affiché sur Binance alors que les autres exchanges tournaient un peu plus bas.",
         "vu": 1798676345.0430486
+      },
+      {
+        "tweet_id": "tg-10358",
+        "url": "https://t.me/AstronomerZero/10358",
+        "image": "",
+        "date": "2026-12-31T00:47:58+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Le niveau des 51k vient d'etre atteint, ce qui nettoie toute la liquidite presente sur le carnet d'ordres.\n\nJ'observe la reaction du marche sur cette zone pour la suite.",
+        "vu": 1798678134.0360172
+      },
+      {
+        "tweet_id": "tg-10360",
+        "url": "https://t.me/AstronomerZero/10360",
+        "image": "",
+        "date": "2026-12-31T00:48:08+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "J'enchaine une belle serie de trades gagnants en ce moment. La dynamique est bonne sur le compte.",
+        "vu": 1798678147.7171552
       }
     ]
   },
