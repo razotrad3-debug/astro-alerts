@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1952316884344304005",
       "1952742463069995426",
       "1953089404488303071",
       "1956380202793398371",
@@ -200,10 +199,10 @@
       "tg-10377",
       "tg-10378",
       "2138567377906553204",
-      "tg-10380"
+      "tg-10380",
+      "2138570893203046588"
     ],
     "empreintes": [
-      "img:Glu0v0aa0AAvQ4m",
       "img:GnWWTCnaoAAfb-B",
       "img:Gn0-NhVbYAMJqQ2",
       "img:GoJh2K9aUAAkxqQ",
@@ -402,7 +401,8 @@
       "txt:6dcbd65ee7771ec9",
       "txt:14546e672a814358",
       "img:Ha23kL1aUAAfujP",
-      "txt:1700be5a969d6de8"
+      "txt:1700be5a969d6de8",
+      "txt:2622f11c3787bd71"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2136226298121118113",
-        "url": "https://x.com/astronomer_zero/status/2136226298121118113",
-        "image": "https://pbs.twimg.com/media/HaVmZICaAAAIl8e.jpg?name=orig",
-        "date": "2026-12-24T22:24:08+00:00",
-        "texte": "$eth longs \n\nTP hit ✅That was fast. Up 1.6%, with 1.8x account leverage.\n\n= up 2.8% on the account.\n\nEnjoy the Christmas present on this intraday.\n\nTP2 limits (20%) set at my next level, but W should be locked in here. Always reward yourself for a good trade entry.",
-        "ticker": "ETH",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": null,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Le premier TP est atteint rapidement sur mes longs, validant un gain intéressant avec un levier modéré de 1.8x.\n\nJe place mes limites de TP2 à mon prochain niveau tout en sécurisant la majorité de mes profits ici. Il faut toujours savoir se récompenser après une bonne entrée en trade.",
-        "confiance": "haute",
-        "alerte": "🟢 <b>ETH : LONG</b> · <i>suivi</i>\n\nLe premier TP est atteint rapidement sur mes longs, validant un gain intéressant avec un levier modéré de 1.8x.\n\nJe place mes limites de TP2 à mon prochain niveau tout en sécurisant la majorité de mes profits ici. Il faut toujours savoir se récompenser après une bonne entrée en trade.\n\n<a href=\"https://x.com/astronomer_zero/status/2136226298121118113\">X</a>  ·  <i>24/12/2026 a 23h24</i>",
-        "vu": 1798151090.392044
-      },
       {
         "tweet_id": "2136283079207772448",
         "url": "https://x.com/astronomer_zero/status/2136283079207772448",
@@ -1601,6 +1581,26 @@
         "confiance": "moyenne",
         "alerte": "🟢 <b>BTC : LONG</b> — <i>a venir</i>\nEntry : <b>51000+</b>\nStop : <b>~50 550</b> <i>(est. 0,9 %)</i>\n\nJ'ai eu des soucis de marge et de calculs avec mon stop un peu large, ce qui fait que je n'ai pas ete rempli completement plus bas.\n\nJe rajoute des fonds pour me positionner proprement au-dessus du niveau actuel.\n\nJe compte bien entrer sur ce mouvement des que le transfert sera valide.\n\n<a href=\"https://t.me/AstronomerZero/10380\">X</a>  ·  <i>31/12/2026 a 10h42</i>",
         "vu": 1798710160.2571735
+      },
+      {
+        "tweet_id": "2138570893203046588",
+        "url": "https://x.com/astronomer_zero/status/2138570893203046588",
+        "image": "",
+        "date": "Thu Dec 31 09:40:08 +0000 2026",
+        "texte": "$btc \n\nQuick update:\n\nStill not in the big one yet. Removed the last post because I didn't get filled properly due to insufficient margin so transferring more now.\n\nBut essentially price is now at 50.8k which is where my entry and exit was.\n\nStill holding off with entering. But long story short:\n\nI am looking to enter the first position with 0.7 x leverage anywhere above 51k in the sessions to come.",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "intention",
+        "entree": null,
+        "zone_entree": "51k+",
+        "stop": 50.5,
+        "stop_source": "estime",
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "J'ai dû retirer mon dernier ordre faute de marge suffisante, je fais un virement pour réalimenter mon compte. Le prix oscille actuellement autour des 50.8k sur mon ancienne zone de sortie.\n\nJe reste à l'écart pour l'instant, mais je prépare mon entrée avec une faible exposition pour mes prochains trades.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> — <i>a venir</i>\nEntry : <b>51k+</b>\nStop : <b>~50.5</b> <i>(est. 0,9 %)</i>\n\nJ'ai dû retirer mon dernier ordre faute de marge suffisante, je fais un virement pour réalimenter mon compte. Le prix oscille actuellement autour des 50.8k sur mon ancienne zone de sortie.\n\nJe reste à l'écart pour l'instant, mais je prépare mon entrée avec une faible exposition pour mes prochains trades.\n\n<a href=\"https://x.com/astronomer_zero/status/2138570893203046588\">X</a>  ·  <i>31/12/2026 a 10h40</i>",
+        "vu": 1798710360.6284914
       }
     ],
     "analyses": [
