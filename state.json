@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10267",
       "tg-10268",
       "tg-10269",
       "tg-10270",
@@ -200,10 +199,10 @@
       "tg-10346",
       "tg-10347",
       "tg-10348",
-      "tg-10349"
+      "tg-10349",
+      "2138428347155886124"
     ],
     "empreintes": [
-      "img:HaOr4QXaAAAnczJ",
       "img:HaOv0jjbMAIleVe",
       "img:HaQbJAMbAAAiT08",
       "img:HaQiyaObEAAb1oy",
@@ -402,7 +401,8 @@
       "txt:b49c4ae9bf0bee4f",
       "txt:01e1612b253b2e34",
       "txt:4e95703f9aa349a7",
-      "txt:97c35e46df9e810f"
+      "txt:97c35e46df9e810f",
+      "img:Ha04cxzaIAAoDpS"
     ],
     "trades": [
       {
@@ -1603,17 +1603,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10302",
-        "url": "https://t.me/AstronomerZero/10302",
-        "image": "",
-        "date": "2026-12-27T20:04:48+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je commente simplement ma serie de trades recents. Il arrive souvent que ma serie de victoires s'arrete apres quatre trades, ce qui est devenu une sorte de blague entre nous.",
-        "vu": 1798401974.7962987
-      },
-      {
         "tweet_id": "tg-10303",
         "url": "https://t.me/AstronomerZero/10303",
         "image": "",
@@ -2041,6 +2030,17 @@
         "statut": "analyse",
         "resume": "J'ai du aller a l'encontre des idees de plusieurs amis proches sur ce trade, car ils utilisent des systemes de trading plus anciens.\n\nC'est parfois necessaire de s'isoler et de faire confiance a sa propre lecture du marche.",
         "vu": 1798670514.0805795
+      },
+      {
+        "tweet_id": "2138428347155886124",
+        "url": "https://x.com/astronomer_zero/status/2138428347155886124",
+        "image": "https://pbs.twimg.com/media/Ha04cxzaIAAoDpS?format=jpg&name=orig",
+        "date": "Thu Dec 31 00:13:42 +0000 2026",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "analyse",
+        "resume": "Je revient sur mon long pris sur le niveau des 48.1k, qui profite de la hausse actuelle vers les 50k.\n\nJe m'appuie sur le contexte macro de la Value Area et la rotation vers la VAH pour la fin d'année.\n\nJ'ai déjà pris de gros profits en arrivant sur la résistance, mais je laisse courir quelques runners.",
+        "vu": 1798676183.8467343
       }
     ]
   },
