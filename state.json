@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10320",
       "tg-10323",
       "tg-10324",
       "tg-10325",
@@ -200,10 +199,10 @@
       "tg-10422",
       "tg-10423",
       "tg-10424",
-      "2139008390768816198"
+      "2139008390768816198",
+      "2139022824941764883"
     ],
     "empreintes": [
-      "txt:bf8e38a0ef302a68",
       "img:HanDjYlbAAAJOBj",
       "img:HanF6NiaEAEp4ei",
       "txt:d3b62943fcbec5f1",
@@ -402,7 +401,8 @@
       "txt:db44f34424195bf4",
       "txt:20fdc1061cdd3d5c",
       "txt:7aac7f757479b91f",
-      "img:Ha9HUQca0AA5Rhz"
+      "img:Ha9HUQca0AA5Rhz",
+      "img:Ha9VWu6aAAEiu85"
     ],
     "trades": [
       {
@@ -1608,17 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10353",
-        "url": "https://t.me/AstronomerZero/10353",
-        "image": "",
-        "date": "2026-12-31T00:18:00+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je commente un ancien point d'entrée parfait que j'ai pris à l'époque, en rappelant que j'avais réussi à sniper le prix exact affiché sur Binance alors que les autres exchanges tournaient un peu plus bas.",
-        "vu": 1798676345.0430486
-      },
-      {
         "tweet_id": "tg-10358",
         "url": "https://t.me/AstronomerZero/10358",
         "image": "",
@@ -2046,6 +2035,17 @@
         "statut": "analyse",
         "resume": "Je suis en plein milieu de mon 'Big Move 4', le short que j'avais anticipé pour clôturer cette séquence. Le marché réagit exactement comme je l'espérais après le SFP.\n\nJe reste focalisé sur mon objectif final à 40k. Le plan se déroule parfaitement selon ma thèse initiale.",
         "vu": 1798814759.4704258
+      },
+      {
+        "tweet_id": "2139022824941764883",
+        "url": "https://x.com/astronomer_zero/status/2139022824941764883",
+        "image": "https://pbs.twimg.com/media/Ha9VWu6aAAEiu85?format=jpg&name=orig",
+        "date": "Fri Jan 01 15:35:57 +0000 2027",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Le trading n'est ni simpliste ni excessivement compliqué, il y a un juste milieu à trouver. Trop d'outils mènent à la paralysie, il faut se limiter à une poignée d'indicateurs maîtrisés à la perfection.\n\nUn bon plan donne la direction, tandis que les outils annexes affinent l'exécution pour obtenir des entrées chirurgicales.",
+        "vu": 1798817798.0965922
       }
     ]
   },
