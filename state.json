@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2137144265683939677",
       "2137156500300918942",
       "2137250641617784861",
       "tg-10299",
@@ -200,10 +199,10 @@
       "tg-10405",
       "tg-10406",
       "tg-10408",
-      "tg-10409"
+      "tg-10409",
+      "tg-10411"
     ],
     "empreintes": [
-      "img:G3nm9C5XwAAMiz_",
       "txt:09aa65d8bce71b73",
       "img:G30MaYdW4AI2yRj",
       "img:G4AdXoKWYAAeXIx",
@@ -402,7 +401,8 @@
       "txt:8dd64ff260b7e36f",
       "txt:823ddb955f880fa0",
       "txt:f33d19b931795b0b",
-      "txt:d9b7944f4e53c2d6"
+      "txt:d9b7944f4e53c2d6",
+      "txt:bdd90f99bebe55de"
     ],
     "trades": [
       {
@@ -1609,17 +1609,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10342",
-        "url": "https://t.me/AstronomerZero/10342",
-        "image": "",
-        "date": "2026-12-30T22:37:50+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je signale que j'ai entoure l'entree sur le graphique, mais aucun element visuel n'est disponible pour verifier les niveaux de prix.\n\nRestez a l'ecoute pour de prochaines mises a jour sur mes graphiques.",
-        "vu": 1798670390.6632738
-      },
-      {
         "tweet_id": "tg-10343",
         "url": "https://t.me/AstronomerZero/10343",
         "image": "",
@@ -2047,6 +2036,17 @@
         "statut": "analyse",
         "resume": "Je prends l'habitude de relire mes messages avant de les publier pour éviter d'avoir à les modifier ensuite.\n\nC'est plus propre et ça évite les frustrations avec la gestion des éditions sur X.",
         "vu": 1798790913.5486665
+      },
+      {
+        "tweet_id": "tg-10411",
+        "url": "https://t.me/AstronomerZero/10411",
+        "image": "",
+        "date": "2027-01-01T08:14:15+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je partage ma philosophie sur le trading et la nature des marchés. Pour moi, le trading est une opportunité de redistribuer la richesse des acteurs les plus fortunés.",
+        "vu": 1798791358.190949
       }
     ]
   },
