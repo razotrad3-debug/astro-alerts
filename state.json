@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10295",
-      "tg-10296",
       "tg-10297",
       "tg-10298",
       "2137144265683939677",
@@ -200,11 +198,11 @@
       "tg-10401",
       "2138908345058857002",
       "tg-10402",
-      "tg-10404"
+      "tg-10404",
+      "tg-10405",
+      "tg-10406"
     ],
     "empreintes": [
-      "txt:298741895c85a023",
-      "img:G3ZUqAOWIAIZcYn",
       "img:G3clD-NWkAA52w_",
       "img:G3imVOuXoAA-cRc",
       "img:G3nm9C5XwAAMiz_",
@@ -402,7 +400,9 @@
       "img:G20COuVaAAIeqYM",
       "img:Ha7oxMQbkAA0HGu",
       "txt:195dba5673906141",
-      "txt:ab67209d5511f969"
+      "txt:ab67209d5511f969",
+      "txt:8dd64ff260b7e36f",
+      "txt:823ddb955f880fa0"
     ],
     "trades": [
       {
@@ -1609,17 +1609,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10339",
-        "url": "https://t.me/AstronomerZero/10339",
-        "image": "",
-        "date": "2026-12-30T22:36:50+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je donne des explications sur la gestion d'un trade pour ceux qui sont entres plus tard dans le mouvement.\n\nAucune nouvelle position n'est ouverte ici.",
-        "vu": 1798670282.6721022
-      },
-      {
         "tweet_id": "tg-10340",
         "url": "https://t.me/AstronomerZero/10340",
         "image": "",
@@ -2047,6 +2036,17 @@
         "statut": "analyse",
         "resume": "Je m'excuse pour mon retard sur ces commentaires et je constate que le marché a déjà dépassé les 70k sans moi.",
         "vu": 1798790555.173677
+      },
+      {
+        "tweet_id": "tg-10406",
+        "url": "https://t.me/AstronomerZero/10406",
+        "image": "",
+        "date": "2027-01-01T08:03:56+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je remercie ma communaute pour leur soutien.\n\nJe continue l'aventure.",
+        "vu": 1798790683.7820945
       }
     ]
   },
