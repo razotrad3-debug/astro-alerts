@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2138027036941926621",
-      "2138110876947566704",
-      "2138141957365051827",
       "2138155651021095190",
       "2138167220484313406",
       "2138186334347186253",
@@ -200,12 +197,12 @@
       "2139108532628906489",
       "tg-10436",
       "2139114212639281222",
-      "tg-10438"
+      "tg-10438",
+      "tg-10439",
+      "tg-10440",
+      "tg-10441"
     ],
     "empreintes": [
-      "img:HaqdqTnbUAAKJQu",
-      "img:HaqqRFrbcAAa2sx",
-      "img:Haq0kpMaMAADyfX",
       "txt:2b0c179624236161",
       "txt:0f7263275912a589",
       "txt:82d15111b9b8dc64",
@@ -402,7 +399,10 @@
       "img:Ha-j3iIbYAA_JbB",
       "txt:ce4055437cc8e2ee",
       "img:Ha-oNYla8AAqaBm",
-      "txt:7f6f5064c398d273"
+      "txt:7f6f5064c398d273",
+      "txt:540909ef3a46615d",
+      "txt:3d00b7a489d1d518",
+      "txt:58a1b8a61ad13b90"
     ],
     "trades": [
       {
@@ -768,52 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2136562027166585279",
-        "url": "https://x.com/astronomer_zero/status/2136562027166585279",
-        "image": "https://pbs.twimg.com/media/HaaXtrzbwAAMoXo?format=jpg&name=orig",
-        "date": "Fri Dec 25 20:37:37 +0000 2026",
-        "texte": "$eth \n\nLimits hit✅\n\nAnd overall mission of \"still higher\" completed. https://t.co/A7IfFkz3Yv",
-        "ticker": "ETH",
-        "sens": "long",
-        "statut": "cloture",
-        "entree": 1537.78,
-        "zone_entree": null,
-        "stop": 1524.28,
-        "stop_source": "chart",
-        "take_profits": [
-          1604.02
-        ],
-        "cloture_pct": 100,
-        "resume": "Mes limites sont atteintes et l'objectif global est rempli.\n\nJe cloture ce trade avec le mouvement haussier complet.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>ETH : LONG</b> · <i>cloture</i>\nEntry : <b>1 537.78</b> <i>(chart)</i>\nStop : <b>1 524.28</b> <i>(chart)</i>\nTP : 1 604.02 <i>(chart)</i>\n\nMes limites sont atteintes et l'objectif global est rempli.\n\nJe cloture ce trade avec le mouvement haussier complet.\n\n<a href=\"https://x.com/astronomer_zero/status/2136562027166585279\">X</a>  ·  <i>25/12/2026 a 21h37</i>",
-        "vu": 1798231084.9179065
-      },
-      {
-        "tweet_id": "2136689547438445019",
-        "url": "https://x.com/astronomer_zero/status/2136689547438445019",
-        "image": "https://pbs.twimg.com/media/HacJZeebQAA1yYi?format=jpg&name=orig",
-        "date": "Sat Dec 26 05:04:20 +0000 2026",
-        "texte": "$btc \n\nAnd why to watch both ETH and BTC.\n\n\"Can I take bitcoin calls off your ethereum entries?\"\n\nYes you can.\n\nFirstly this post is not to engagement farm or repeat myself of how \"i hit this long lately\".\n\nEveryone knows that I lose sometimes. Just scroll down, it's all on my timeline.\n\nBut this is just to highlight something important since I often get asked to chart eth while I prioritize btc or read expressed worries how I might chart btc less than before given my increased interest in eth now.\n\nNeither of that is true, but indeed with my increased interest in eth here, this perspective wi",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 48434.5,
-        "zone_entree": null,
-        "stop": 48087.3,
-        "stop_source": "chart",
-        "take_profits": [
-          49300.0,
-          49600.0,
-          50224.3
-        ],
-        "cloture_pct": null,
-        "resume": "J'explique comment utiliser la forte correlation entre le BTC et l'ETH pour reperer de bons trades sur l'un en observant l'autre.\n\nJe montre sur ce graphique comment mes TP sur l'ETH ont coincide parfaitement avec les niveaux cles et les liquidites du BTC au meme moment.",
-        "confiance": null,
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>48 434.5</b> <i>(chart)</i>\nStop : <b>48 087.3</b> <i>(chart)</i>\nTP : 49 300 · 49 600 · 50 224.3 <i>(chart)</i>\n\nJ'explique comment utiliser la forte correlation entre le BTC et l'ETH pour reperer de bons trades sur l'un en observant l'autre.\n\nJe montre sur ce graphique comment mes TP sur l'ETH ont coincide parfaitement avec les niveaux cles et les liquidites du BTC au meme moment.\n\n<a href=\"https://x.com/astronomer_zero/status/2136689547438445019\">X</a>  ·  <i>26/12/2026 a 06h04</i>",
-        "vu": 1798261731.5220044
-      },
       {
         "tweet_id": "2136776049170002049",
         "url": "https://x.com/astronomer_zero/status/2136776049170002049",
@@ -1605,20 +1559,49 @@
         "confiance": "haute",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>51 000</b>\nTP : 47 000 · 40 000\n\nJe suis en position depuis les 51k et le trade se déroule comme prévu avec une belle accélération baissière. Je me rapproche de mon premier TP à 47k.\n\nJe vise les 40k pour la suite. Une fois ce niveau atteint, je m'attends à un sentiment de marché exécrable, ce qui sera pour moi le signal idéal pour passer massivement long et chercher le bottom.\n\n<a href=\"https://x.com/astronomer_zero/status/2139114212639281222\">X</a>  ·  <i>01/01/2027 a 22h39</i>",
         "vu": 1798839955.5088735
+      },
+      {
+        "tweet_id": "tg-10439",
+        "url": "https://t.me/AstronomerZero/10439",
+        "image": "",
+        "date": "2027-01-01T22:51:28+00:00",
+        "texte": "We are close to target 1, that's a big moment. It turns the trade into an undisputed W, even if we still go lower",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Nous approchons du premier TP sur cette position, ce qui valide pleinement le trade peu importe la suite.\n\nC'est un moment charnière qui sécurise largement la configuration en cours.",
+        "confiance": "moyenne",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\n\nNous approchons du premier TP sur cette position, ce qui valide pleinement le trade peu importe la suite.\n\nC'est un moment charnière qui sécurise largement la configuration en cours.\n\n<a href=\"https://t.me/AstronomerZero/10439\">X</a>  ·  <i>01/01/2027 a 23h51</i>",
+        "vu": 1798843955.1109793
+      },
+      {
+        "tweet_id": "tg-10441",
+        "url": "https://t.me/AstronomerZero/10441",
+        "image": "",
+        "date": "2027-01-01T22:52:07+00:00",
+        "texte": "Price is down almost 4000 points and we have not even TP 1'd yet",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "en_cours",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": null,
+        "resume": "Le prix chute de près de 4000 points, mais mes shorts encaissent le mouvement sans avoir encore touché le premier TP.\n\nJe laisse courir la position en attendant que les objectifs intermédiaires soient atteints.",
+        "confiance": "moyenne",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\n\nLe prix chute de près de 4000 points, mais mes shorts encaissent le mouvement sans avoir encore touché le premier TP.\n\nJe laisse courir la position en attendant que les objectifs intermédiaires soient atteints.\n\n<a href=\"https://t.me/AstronomerZero/10441\">X</a>  ·  <i>01/01/2027 a 23h52</i>",
+        "vu": 1798843971.4525013
       }
     ],
     "analyses": [
-      {
-        "tweet_id": "tg-10369",
-        "url": "https://t.me/AstronomerZero/10369",
-        "image": "",
-        "date": "2026-12-31T00:52:36+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je vais partager une analyse importante gratuitement, sans rien demander en retour.",
-        "vu": 1798678386.4356816
-      },
       {
         "tweet_id": "tg-10370",
         "url": "https://t.me/AstronomerZero/10370",
@@ -2047,6 +2030,17 @@
         "statut": "analyse",
         "resume": "Je partage les larmes de joie et de rouge avec la communaute pendant que le marche bouge.\n\nOn encaisse les mouvements du moment ensemble.",
         "vu": 1798838424.7300649
+      },
+      {
+        "tweet_id": "tg-10440",
+        "url": "https://t.me/AstronomerZero/10440",
+        "image": "",
+        "date": "2027-01-01T22:51:48+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prends mes TP progressivement pour sécuriser mes gains tout en laissant courir le reste de ma position, même si mon objectif final reste les 40k.\n\nJ'ai déjà commencé à encaisser, mais je le fais de manière plus lente que prévu pour maximiser le rendement.",
+        "vu": 1798843963.8147676
       }
     ]
   },
