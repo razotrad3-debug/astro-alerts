@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2138155651021095190",
-      "2138167220484313406",
       "2138186334347186253",
       "2138187246813819058",
       "2138232545431187577",
@@ -200,11 +198,11 @@
       "tg-10438",
       "tg-10439",
       "tg-10440",
-      "tg-10441"
+      "tg-10441",
+      "tg-10442",
+      "tg-10443"
     ],
     "empreintes": [
-      "txt:2b0c179624236161",
-      "txt:0f7263275912a589",
       "txt:82d15111b9b8dc64",
       "txt:7f2d20f2becde90b",
       "txt:0882ef84b29db674",
@@ -402,7 +400,9 @@
       "txt:7f6f5064c398d273",
       "txt:540909ef3a46615d",
       "txt:3d00b7a489d1d518",
-      "txt:58a1b8a61ad13b90"
+      "txt:58a1b8a61ad13b90",
+      "txt:976356bece450a3c",
+      "txt:09ed5d2cdbac407b"
     ],
     "trades": [
       {
@@ -1603,28 +1603,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10370",
-        "url": "https://t.me/AstronomerZero/10370",
-        "image": "",
-        "date": "2026-12-31T00:52:49+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je commente la dynamique en cours et ma serie de trades victorieux qui se poursuit.\n\nLa strategie appliquee continue de payer sur les dernieres configurations de marche.",
-        "vu": 1798678486.8106976
-      },
-      {
-        "tweet_id": "tg-10372",
-        "url": "https://t.me/AstronomerZero/10372",
-        "image": "https://cdn4.telesco.pe/file/SauYlzgjWTIi3G6uHawdK22AMhzZplS5F3J1f4sixq-E-cEUYP8vHmFDQF6VgnQoV8NSQMAkUFU800_aDTfWx6jwXLAU8UzOoET6o_mthWORFKE6DiKi1wPesny9SzgNCGquHsn8lthrfV2i5WGbS5j1Z0LyktAwJEOqHJajbxO4Es3mISqCmw9zkQ3A4a7sqtQ5KyqLe4u6mb9hxUOR_5hV-6LpN5HlfoMs1KcUDQ_wtjsMaLujApzthpZ3h8OeR6F9k5F9BXnDqlE_V9ihRZC9kY_cp0s5BBQBeZVn77B603L2RbiLnljKJZ5zRH_dT7XFqmRbst90oO4Rg-04kQ.jpg",
-        "date": "2026-12-31T01:13:47+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je demande de la participation et de l'engagement sur le post pour fêter notre parcours.\n\nPas de trade en cours ni d'analyse technique aujourd'hui.",
-        "vu": 1798679706.2660565
-      },
-      {
         "tweet_id": "tg-10377",
         "url": "https://t.me/AstronomerZero/10377",
         "image": "",
@@ -2041,6 +2019,28 @@
         "statut": "analyse",
         "resume": "Je prends mes TP progressivement pour sécuriser mes gains tout en laissant courir le reste de ma position, même si mon objectif final reste les 40k.\n\nJ'ai déjà commencé à encaisser, mais je le fais de manière plus lente que prévu pour maximiser le rendement.",
         "vu": 1798843963.8147676
+      },
+      {
+        "tweet_id": "tg-10442",
+        "url": "https://t.me/AstronomerZero/10442",
+        "image": "",
+        "date": "2027-01-01T22:52:22+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Psychologiquement, c'est dur parce qu'on s'approche tres pres du premier TP. \n\nJe tiens bon sur mes positions en attendant d'atteindre l'objectif.",
+        "vu": 1798844012.0441842
+      },
+      {
+        "tweet_id": "tg-10443",
+        "url": "https://t.me/AstronomerZero/10443",
+        "image": "",
+        "date": "2027-01-01T22:52:54+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Le prix vient de toucher les 47.1k et je vise l'objectif des 47k.\n\nJe suis l'évolution du marché sans mentionner de nouvelle position.",
+        "vu": 1798844019.5324814
       }
     ]
   },
