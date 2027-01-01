@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2137862662294007865",
       "2138011964043628637",
       "2138021608401043482",
       "2138027036941926621",
@@ -200,10 +199,10 @@
       "tg-10432",
       "tg-10433",
       "2139107459327500790",
-      "2139108532628906489"
+      "2139108532628906489",
+      "tg-10436"
     ],
     "empreintes": [
-      "txt:562b64c6482a841c",
       "txt:d0aa24b32231fea7",
       "txt:5fea8fec5bed4913",
       "img:HaqdqTnbUAAKJQu",
@@ -402,7 +401,8 @@
       "txt:f7aa858da7ae33f6",
       "txt:2266d68fc24f50aa",
       "txt:393d6603f5b8fa0b",
-      "img:Ha-j3iIbYAA_JbB"
+      "img:Ha-j3iIbYAA_JbB",
+      "txt:ce4055437cc8e2ee"
     ],
     "trades": [
       {
@@ -1608,17 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10366",
-        "url": "https://t.me/AstronomerZero/10366",
-        "image": "",
-        "date": "2026-12-31T00:51:41+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je constate la domination des longs sur le marché et je m'attends à ce qu'on touche de gros gains très bientôt.\n\nRestez positionnés pour aller chercher ce mouvement.",
-        "vu": 1798678366.301363
-      },
-      {
         "tweet_id": "tg-10369",
         "url": "https://t.me/AstronomerZero/10369",
         "image": "",
@@ -2046,12 +2035,23 @@
         "statut": "analyse",
         "resume": "Je rentre au bureau et je constate que le marché continue de chuter comme prévu.\n\nMes objectifs se rapprochent à grands pas, je laisse courir.",
         "vu": 1798838266.4380527
+      },
+      {
+        "tweet_id": "tg-10436",
+        "url": "https://t.me/AstronomerZero/10436",
+        "image": "",
+        "date": "2027-01-01T21:19:17+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je partage les larmes de joie et de rouge avec la communaute pendant que le marche bouge.\n\nOn encaisse les mouvements du moment ensemble.",
+        "vu": 1798838424.7300649
       }
     ]
   },
   "_horodatages": {
     "apify": 1797512804.0419562,
-    "x_429": 1798837460.2807596
+    "x_429": 1798838419.0751746
   },
   "_compteurs": {
     "astronomer_zero@fxtwitter": 21991,
