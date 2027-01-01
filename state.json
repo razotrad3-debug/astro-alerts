@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2136770147386093959",
       "2136776049170002049",
       "2136783660116595192",
       "1977514997581594891",
@@ -200,10 +199,10 @@
       "tg-10392",
       "tg-10393",
       "tg-10394",
-      "2138845509389299714"
+      "2138845509389299714",
+      "tg-10396"
     ],
     "empreintes": [
-      "img:Gz0YutpbIAA4CiZ",
       "img:Gz4Y4VybsAAzRpE",
       "img:G0CthWxacAA3xqW",
       "img:G0FanUya0AAs-g9",
@@ -402,7 +401,8 @@
       "img:GzXbuB8acAAV3k1",
       "img:GzhmUnzbkAUA2pL",
       "img:GzteZjYa8AA2ifY",
-      "img:Ha6wn27bkAAGxgM"
+      "img:Ha6wn27bkAAGxgM",
+      "txt:04ffb0b7a78b7bec"
     ],
     "trades": [
       {
@@ -1609,17 +1609,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2138186334347186253",
-        "url": "https://x.com/astronomer_zero/status/2138186334347186253",
-        "image": "",
-        "date": "Wed Dec 30 08:12:02 +0000 2026",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "J'explique pourquoi je n'utilise pas toujours de stop loss rigide dès l'ouverture d'un trade, pour éviter de donner mes niveaux aux market makers.\n\nJe préfère une approche basée sur une invalidation douce au début, puis je place un vrai stop une fois que le prix s'est déplacé en ma faveur.",
-        "vu": 1798618556.5411007
-      },
-      {
         "tweet_id": "2138187246813819058",
         "url": "https://x.com/astronomer_zero/status/2138187246813819058",
         "image": "",
@@ -2047,6 +2036,17 @@
         "statut": "analyse",
         "resume": "Mes shorts pris sur les 51k se déroulent bien et affichent une belle avance après 17 heures de patience. J'ai pris un premier allègement sur les niveaux intermédiaires mais je garde le gros de la position.\n\nLe biais macro reste fermement baissier tant que la zone des 40k n'est pas atteinte. La patience prime sur les unités de temps supérieures.\n\nJe continue de tenir mes shorts avec un premier objectif majeur vers 46/47k.",
         "vu": 1798775634.0993176
+      },
+      {
+        "tweet_id": "tg-10396",
+        "url": "https://t.me/AstronomerZero/10396",
+        "image": "",
+        "date": "2027-01-01T03:53:38+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je partage une mise a jour du graphique pour rappeler mes cibles et montrer comment mon canal fetiche a forme le top.\n\nC'est un point technique pour illustrer la structure du marche en cours.",
+        "vu": 1798775660.5179024
       }
     ]
   },
