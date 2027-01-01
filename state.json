@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2138186334347186253",
       "2138187246813819058",
       "2138232545431187577",
       "2138402463501946986",
@@ -200,10 +199,10 @@
       "tg-10440",
       "tg-10441",
       "tg-10442",
-      "tg-10443"
+      "tg-10443",
+      "tg-10444"
     ],
     "empreintes": [
-      "txt:82d15111b9b8dc64",
       "txt:7f2d20f2becde90b",
       "txt:0882ef84b29db674",
       "txt:48edce64f888dfd6",
@@ -402,7 +401,8 @@
       "txt:3d00b7a489d1d518",
       "txt:58a1b8a61ad13b90",
       "txt:976356bece450a3c",
-      "txt:09ed5d2cdbac407b"
+      "txt:09ed5d2cdbac407b",
+      "txt:7e9edc346b18054c"
     ],
     "trades": [
       {
@@ -1603,17 +1603,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10377",
-        "url": "https://t.me/AstronomerZero/10377",
-        "image": "",
-        "date": "2026-12-31T09:27:27+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "J'ai ajuste mon levier et mis a jour mon niveau d'invalidation pour rendre le setup plus clair.\n\nJe continue de suivre mon trade en cours.",
-        "vu": 1798709330.7299945
-      },
-      {
         "tweet_id": "tg-10378",
         "url": "https://t.me/AstronomerZero/10378",
         "image": "",
@@ -2041,6 +2030,17 @@
         "statut": "analyse",
         "resume": "Le prix vient de toucher les 47.1k et je vise l'objectif des 47k.\n\nJe suis l'évolution du marché sans mentionner de nouvelle position.",
         "vu": 1798844019.5324814
+      },
+      {
+        "tweet_id": "tg-10444",
+        "url": "https://t.me/AstronomerZero/10444",
+        "image": "",
+        "date": "2027-01-01T22:53:40+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Psychologiquement, la meilleure chose a faire est de tenir et d'attendre. Je surveille la force d'un potentiel rebond local qui pourrais initier une phase de range avant la suite des mouvements.",
+        "vu": 1798844087.8457673
       }
     ]
   },
