@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10293",
-      "tg-10294",
       "tg-10295",
       "tg-10296",
       "tg-10297",
@@ -200,11 +198,11 @@
       "1976037735640203318",
       "1976238680709968048",
       "tg-10401",
-      "2138908345058857002"
+      "2138908345058857002",
+      "tg-10402",
+      "tg-10404"
     ],
     "empreintes": [
-      "img:G3GLZ1wXIAA_MW4",
-      "img:G3Mg8OSaIAAC3uT",
       "txt:298741895c85a023",
       "img:G3ZUqAOWIAIZcYn",
       "img:G3clD-NWkAA52w_",
@@ -402,7 +400,9 @@
       "img:G2sBVrhaUAAf2Tj",
       "img:G2xK9wXaQAA21JS",
       "img:G20COuVaAAIeqYM",
-      "img:Ha7oxMQbkAA0HGu"
+      "img:Ha7oxMQbkAA0HGu",
+      "txt:195dba5673906141",
+      "txt:ab67209d5511f969"
     ],
     "trades": [
       {
@@ -1609,17 +1609,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10337",
-        "url": "https://t.me/AstronomerZero/10337",
-        "image": "",
-        "date": "2026-12-30T22:36:04+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je fais le bilan de mon dernier trade qui n'a pas atteint le ratio risque-rendement espere.\n\nLa dynamique initiale visait plus haut mais le mouvement s'est essouffle.",
-        "vu": 1798670264.79114
-      },
-      {
         "tweet_id": "tg-10339",
         "url": "https://t.me/AstronomerZero/10339",
         "image": "",
@@ -2047,6 +2036,17 @@
         "statut": "analyse",
         "resume": "Je célèbre aujourd'hui le cap des 80k abonnés.\n\nJe suis parti pour documenter mon parcours, mais j'ai finalement trouvé une grande satisfaction à partager ma vision du marché et à aider la communauté à progresser.\n\nMerci à tous pour votre soutien et votre enthousiasme au quotidien.",
         "vu": 1798790489.5826352
+      },
+      {
+        "tweet_id": "tg-10402",
+        "url": "https://t.me/AstronomerZero/10402",
+        "image": "",
+        "date": "2027-01-01T08:01:29+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je m'excuse pour mon retard sur ces commentaires et je constate que le marché a déjà dépassé les 70k sans moi.",
+        "vu": 1798790555.173677
       }
     ]
   },
