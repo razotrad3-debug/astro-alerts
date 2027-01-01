@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1967025520266408177",
       "1969717906255863910",
       "1972534321664979269",
       "1972778512462623026",
@@ -200,10 +199,10 @@
       "tg-10391",
       "2138725830549496038",
       "2138731326069215705",
-      "2138743949695295522"
+      "2138743949695295522",
+      "2138790320846598524"
     ],
     "empreintes": [
-      "img:GzIpJOQbQAAR8gf",
       "txt:58f78e6538924ae7",
       "img:GzKQgyWbIAAoSYj",
       "img:GzRAu6_bYAAW6IP",
@@ -402,7 +401,8 @@
       "txt:c23ecb7ef24049f5",
       "img:Ha5Hib_aMAAPG21",
       "txt:39354876d17b174e",
-      "txt:e2e5f74c8871c544"
+      "txt:e2e5f74c8871c544",
+      "txt:7b4672751cb96dd7"
     ],
     "trades": [
       {
@@ -1609,17 +1609,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2138011964043628637",
-        "url": "https://x.com/astronomer_zero/status/2138011964043628637",
-        "image": "https://pbs.twimg.com/media/Hau9gXVakAAF_iD?format=jpg&name=orig",
-        "date": "Tue Dec 29 20:39:09 +0000 2026",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prends le temps de discuter de la frustration et de l'inconfort psychologique quand on passe du trading de range à l'attente d'un grand mouvement.\n\nLe marché passe l'essentiel de son temps en range et il faut savoir adapter son approche, accepter de rater certains mouvements intermédiaires et gérer ce changement de mentalité.\n\nJe ne dévoile pas encore mon trade exact pour l'instant, je partagerai le plan en temps voulu quand le sentiment de marché sera mûr.",
-        "vu": 1798577168.6810048
-      },
-      {
         "tweet_id": "2138021608401043482",
         "url": "https://x.com/astronomer_zero/status/2138021608401043482",
         "image": "",
@@ -2047,6 +2036,17 @@
         "statut": "analyse",
         "resume": "J'ai commence l'annee avec des shorts qui me permettent deja de capturer une belle baisse de 4%.\n\nFélicitations à ceux qui suivent et bonne annee a tous !",
         "vu": 1798751773.4912086
+      },
+      {
+        "tweet_id": "2138790320846598524",
+        "url": "https://x.com/astronomer_zero/status/2138790320846598524",
+        "image": "",
+        "date": "Fri Jan 01 00:12:03 +0000 2027",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "analyse",
+        "resume": "Je salue ceux qui ont devancé ce gros mouvement baissier depuis les 50k.\n\nLe timing respecte la saisonnalité avec des shorts en début de mois puis des longs avant ce pic.\n\nMon entrée live à 51k s'inscrit logiquement dans cette vision.",
+        "vu": 1798762561.850077
       }
     ]
   },
