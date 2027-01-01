@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10333",
-      "tg-10335",
       "tg-10336",
       "tg-10337",
       "tg-10338",
@@ -200,11 +198,11 @@
       "tg-10445",
       "tg-10446",
       "tg-10448",
-      "2139145688655311090"
+      "2139145688655311090",
+      "tg-10450",
+      "tg-10451"
     ],
     "empreintes": [
-      "txt:f57f03f0c04064d9",
-      "txt:a58c6d866832d614",
       "txt:3be54649da355acb",
       "img:HarFuruaYAAqF3J",
       "txt:ab7cbb22f5d17309",
@@ -402,7 +400,9 @@
       "txt:7e9edc346b18054c",
       "txt:06ebea7722c82025",
       "txt:e25dd65a445d2a6e",
-      "img:Ha_CgYCb0AElgEK"
+      "img:Ha_CgYCb0AElgEK",
+      "txt:7004bfa5f6371532",
+      "txt:522bc7f6e5f3fbcd"
     ],
     "trades": [
       {
@@ -1605,17 +1605,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2138651703499194577",
-        "url": "https://x.com/astronomer_zero/status/2138651703499194577",
-        "image": "https://pbs.twimg.com/media/Ha4EY1KakAAe60Y?format=jpg&name=orig",
-        "date": "Thu Dec 31 15:01:14 +0000 2026",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "analyse",
-        "resume": "Je suis positionné en short depuis la zone des 50k, et c'est ma septième victoire consécutive dans cette série. Le prix fait un faux mouvement haussier classique en début de session de New York avant la baisse attendue.\n\nJe vois déjà une réaction positive de plus de 1% sur mon entrée, mais je ne suis pas là pour célébrer ces petits mouvements. Je vise un objectif beaucoup plus bas vers les 40k pour cette position de plus grande envergure.\n\nLa gestion psychologique est bien plus difficile sur ce type de trade à fort enjeu, mais la récompense à long terme en vaut la peine.",
-        "vu": 1798729288.1193895
-      },
-      {
         "tweet_id": "tg-10388",
         "url": "https://t.me/AstronomerZero/10388",
         "image": "",
@@ -2043,6 +2032,17 @@
         "statut": "analyse",
         "resume": "Je partage les differents elements que j'analyse en utilisant mon systeme de trading de reference avant de prendre une position.\n\nC'est la methode que j'applique pour chaque trade.",
         "vu": 1798844158.4276981
+      },
+      {
+        "tweet_id": "tg-10451",
+        "url": "https://t.me/AstronomerZero/10451",
+        "image": "",
+        "date": "2027-01-01T23:45:27+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je sécurise mes gains en atteignant les 47k, même si je garde en tête mon objectif final plus bas à 40k.\n\nJe protège ainsi une partie de mon trade en cours.",
+        "vu": 1798847161.0197744
       }
     ]
   },
