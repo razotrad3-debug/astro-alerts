@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10297",
       "tg-10298",
       "2137144265683939677",
       "2137156500300918942",
@@ -200,10 +199,10 @@
       "tg-10402",
       "tg-10404",
       "tg-10405",
-      "tg-10406"
+      "tg-10406",
+      "tg-10408"
     ],
     "empreintes": [
-      "img:G3clD-NWkAA52w_",
       "img:G3imVOuXoAA-cRc",
       "img:G3nm9C5XwAAMiz_",
       "txt:09aa65d8bce71b73",
@@ -402,7 +401,8 @@
       "txt:195dba5673906141",
       "txt:ab67209d5511f969",
       "txt:8dd64ff260b7e36f",
-      "txt:823ddb955f880fa0"
+      "txt:823ddb955f880fa0",
+      "txt:f33d19b931795b0b"
     ],
     "trades": [
       {
@@ -1609,17 +1609,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10340",
-        "url": "https://t.me/AstronomerZero/10340",
-        "image": "",
-        "date": "2026-12-30T22:37:24+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je rappelle simplement mon analyse precedente concernant un possible pullback sur signal d'absorption. \n\nAucun trade n'est pris ou annonce dans ce message.",
-        "vu": 1798670331.0497463
-      },
-      {
         "tweet_id": "tg-10341",
         "url": "https://t.me/AstronomerZero/10341",
         "image": "https://cdn4.telesco.pe/file/iLatpdDb-nm5HcMzhVdn1fxxNMK5zMavgkbqJ7nSAMVEgtULtcNQZ2z7arm7f1_fRm67QpXMcw0wZkFVyi3kEm_SY-Sv9OXQpdXP3spwurgtAhBXK0Dgwctd35Bph5n2PkEljtysUOaXSJ8Sa_dx9tz-kUgMfIBpD-3Bl6eHVW5xxnKUm6Pq4MMevuwIw9v7sApc66uJKk0p8gLqU_-wafcMneiAUG1DmBaUkeYmAMc2P6IzOomth854TqCzWG5AivxtIRUb-lK6-32Kqr-tVKHfHHVHpOUsU-ylctCXMe55NgEe2zk5f6UU7IZMfDJTJSLdh-LEA1AUg4-W6XeDGQ.jpg",
@@ -2047,12 +2036,23 @@
         "statut": "analyse",
         "resume": "Je remercie ma communaute pour leur soutien.\n\nJe continue l'aventure.",
         "vu": 1798790683.7820945
+      },
+      {
+        "tweet_id": "tg-10408",
+        "url": "https://t.me/AstronomerZero/10408",
+        "image": "",
+        "date": "2027-01-01T08:06:17+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je mets de côté les partages et les analyses pour me concentrer uniquement sur le trading et l'exécution pure.",
+        "vu": 1798790845.2779055
       }
     ]
   },
   "_horodatages": {
     "apify": 1797512804.0419562,
-    "x_429": 1798790122.144483
+    "x_429": 1798790841.6496274
   },
   "_compteurs": {
     "astronomer_zero@fxtwitter": 21991,
