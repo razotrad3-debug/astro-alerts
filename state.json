@@ -1,10 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10324",
-      "tg-10325",
-      "tg-10326",
-      "tg-10327",
       "tg-10328",
       "tg-10329",
       "2137739091102085533",
@@ -200,13 +196,13 @@
       "tg-10424",
       "2139008390768816198",
       "2139022824941764883",
-      "tg-10425"
+      "tg-10425",
+      "tg-10426",
+      "tg-10427",
+      "tg-10428",
+      "tg-10429"
     ],
     "empreintes": [
-      "img:HanF6NiaEAEp4ei",
-      "txt:d3b62943fcbec5f1",
-      "img:HaoDR_vbkAAbP5S",
-      "txt:8b631a02f9fcd1d7",
       "img:HaoUo2qaYAAQd3H",
       "txt:896ed481960e3211",
       "txt:cd7959e523dfdaf1",
@@ -402,7 +398,11 @@
       "txt:7aac7f757479b91f",
       "img:Ha9HUQca0AA5Rhz",
       "img:Ha9VWu6aAAEiu85",
-      "txt:08add91a9e5da519"
+      "txt:08add91a9e5da519",
+      "txt:c94e78bb56c30fdc",
+      "txt:ef1d3fc56776cf04",
+      "txt:c0549d1595866539",
+      "txt:352c331a2a23031a"
     ],
     "trades": [
       {
@@ -1608,17 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10358",
-        "url": "https://t.me/AstronomerZero/10358",
-        "image": "",
-        "date": "2026-12-31T00:47:58+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Le niveau des 51k vient d'etre atteint, ce qui nettoie toute la liquidite presente sur le carnet d'ordres.\n\nJ'observe la reaction du marche sur cette zone pour la suite.",
-        "vu": 1798678134.0360172
-      },
-      {
         "tweet_id": "tg-10360",
         "url": "https://t.me/AstronomerZero/10360",
         "image": "",
@@ -2046,6 +2035,17 @@
         "statut": "analyse",
         "resume": "Le trading n'est ni simpliste ni excessivement compliqué, il y a un juste milieu à trouver. Trop d'outils mènent à la paralysie, il faut se limiter à une poignée d'indicateurs maîtrisés à la perfection.\n\nUn bon plan donne la direction, tandis que les outils annexes affinent l'exécution pour obtenir des entrées chirurgicales.",
         "vu": 1798817798.0965922
+      },
+      {
+        "tweet_id": "tg-10428",
+        "url": "https://t.me/AstronomerZero/10428",
+        "image": "",
+        "date": "2027-01-01T15:45:29+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je conseille de vous limiter a quelques actifs que vous connaissez parfaitement plutot que de vous eparpiller sur des centaines.\n\nLa specialisation reste la cle pour eviter les erreurs.",
+        "vu": 1798818406.9262831
       }
     ]
   },
