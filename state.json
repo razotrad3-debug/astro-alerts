@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10336",
       "tg-10337",
       "tg-10338",
       "tg-10339",
@@ -200,10 +199,10 @@
       "tg-10448",
       "2139145688655311090",
       "tg-10450",
-      "tg-10451"
+      "tg-10451",
+      "tg-10452"
     ],
     "empreintes": [
-      "txt:3be54649da355acb",
       "img:HarFuruaYAAqF3J",
       "txt:ab7cbb22f5d17309",
       "txt:a76ee6f741b59ded",
@@ -402,7 +401,8 @@
       "txt:e25dd65a445d2a6e",
       "img:Ha_CgYCb0AElgEK",
       "txt:7004bfa5f6371532",
-      "txt:522bc7f6e5f3fbcd"
+      "txt:522bc7f6e5f3fbcd",
+      "txt:934916c853568bcf"
     ],
     "trades": [
       {
@@ -1605,17 +1605,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10388",
-        "url": "https://t.me/AstronomerZero/10388",
-        "image": "",
-        "date": "2026-12-31T19:58:02+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je constate le mouvement baissier matinal avec cette baisse rapide sur le marché.\n\nOn observe comment les prix réagissent après ce mouvement.",
-        "vu": 1798747187.193681
-      },
-      {
         "tweet_id": "tg-10389",
         "url": "https://t.me/AstronomerZero/10389",
         "image": "",
@@ -2043,6 +2032,17 @@
         "statut": "analyse",
         "resume": "Je sécurise mes gains en atteignant les 47k, même si je garde en tête mon objectif final plus bas à 40k.\n\nJe protège ainsi une partie de mon trade en cours.",
         "vu": 1798847161.0197744
+      },
+      {
+        "tweet_id": "tg-10452",
+        "url": "https://t.me/AstronomerZero/10452",
+        "image": "",
+        "date": "2027-01-01T23:45:45+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "J'évoque un scénario majeur sur le marché avec ce niveau des 40k qui pourrait transformer la situation en un gros trade gagnant. \n\nIl s'agit d'une simple projection de prix sans position ouverte pour l'instant.",
+        "vu": 1798847197.0678833
       }
     ]
   },
