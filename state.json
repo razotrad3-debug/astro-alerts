@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2136783660116595192",
-      "1977514997581594891",
       "1977961794577772720",
       "1978403635274104926",
       "1978862177974116498",
@@ -200,11 +198,11 @@
       "tg-10394",
       "2138845509389299714",
       "tg-10396",
-      "tg-10397"
+      "tg-10397",
+      "tg-10399",
+      "tg-10400"
     ],
     "empreintes": [
-      "img:G0CthWxacAA3xqW",
-      "img:G0FanUya0AAs-g9",
       "img:G0RiiJJaoAAd0aK",
       "img:G0ZaAe_bkAAZCyg",
       "img:G0m1UScaUAA_sEt",
@@ -402,7 +400,9 @@
       "img:GzteZjYa8AA2ifY",
       "img:Ha6wn27bkAAGxgM",
       "txt:04ffb0b7a78b7bec",
-      "txt:f95efec08265bca1"
+      "txt:f95efec08265bca1",
+      "txt:2d135424052001c8",
+      "txt:1a10f903780a9197"
     ],
     "trades": [
       {
@@ -1609,17 +1609,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2138232545431187577",
-        "url": "https://x.com/astronomer_zero/status/2138232545431187577",
-        "image": "",
-        "date": "Wed Dec 30 11:15:39 +0000 2026",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "analyse",
-        "resume": "Je rappelle mon plan de trading sur les timeframes superieurs pour garder le cap.\n\nJe suis long localement et je vise plus haut sur les timeframes inferieurs, malgre la tendance de fond plus large.\n\nNe vous laissez pas effrayer par la lenteur du marche et prenez vos trades independamment.",
-        "vu": 1798629360.2617705
-      },
-      {
         "tweet_id": "tg-10333",
         "url": "https://t.me/AstronomerZero/10333",
         "image": "",
@@ -2047,6 +2036,17 @@
         "statut": "analyse",
         "resume": "J'explique comment les elements techniques se sont alignes pour former le point d'entree.\n\nJe mets en avant la confluence entre le POI, la VAH macro et la deviation de liquidite.",
         "vu": 1798775747.5997572
+      },
+      {
+        "tweet_id": "tg-10400",
+        "url": "https://t.me/AstronomerZero/10400",
+        "image": "",
+        "date": "2027-01-01T03:56:36+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prends un moment pour souffler, taper les mêmes explications en boucle devient épuisant.\n\nJe reviens plus tard pour la suite.",
+        "vu": 1798775875.3150492
       }
     ]
   },
