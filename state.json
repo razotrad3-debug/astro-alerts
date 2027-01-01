@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2138011964043628637",
       "2138021608401043482",
       "2138027036941926621",
       "2138110876947566704",
@@ -200,10 +199,10 @@
       "tg-10433",
       "2139107459327500790",
       "2139108532628906489",
-      "tg-10436"
+      "tg-10436",
+      "2139114212639281222"
     ],
     "empreintes": [
-      "txt:d0aa24b32231fea7",
       "txt:5fea8fec5bed4913",
       "img:HaqdqTnbUAAKJQu",
       "img:HaqqRFrbcAAa2sx",
@@ -402,7 +401,8 @@
       "txt:2266d68fc24f50aa",
       "txt:393d6603f5b8fa0b",
       "img:Ha-j3iIbYAA_JbB",
-      "txt:ce4055437cc8e2ee"
+      "txt:ce4055437cc8e2ee",
+      "img:Ha-oNYla8AAqaBm"
     ],
     "trades": [
       {
@@ -768,28 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2136408247070331135",
-        "url": "https://x.com/astronomer_zero/status/2136408247070331135",
-        "image": "https://pbs.twimg.com/media/HaYLmhCagAA5IoX.jpg?name=orig",
-        "date": "2026-12-25T10:27:42+00:00",
-        "texte": "$eth\n\nETH longs \n\nUp 4.48 RR✅, up 4%. My next limit TP orders are set.\n\nQuite thrilled by this trade, gave you the entry less than 12 hours ago and it's already up 4% giving it a \"still higher\" flag.\n\nMost importantly, we acted on it, with 1.8x account leverage with gives this a substantial bump to the account.\n\nNow, it's time for the next move: to set limits to close half of the runners just above the wick.\n\nWhich I do think will be hit, and turning this into a nice, medium size move, a solid bump to the account.\n\nI will see you at the next target soon.",
-        "ticker": "ETH",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 1537.78,
-        "zone_entree": null,
-        "stop": 1524.28,
-        "stop_source": "chart",
-        "take_profits": [
-          1604.02
-        ],
-        "cloture_pct": 50,
-        "resume": "Je suis en train de gerer mon trade actuel qui affiche deja une belle performance de 4%. La tendance de fond reste haussiere, ce qui me conforte dans ma position.\n\nJe place mes ordres limites pour cloturer la moitie de ma position juste au-dessus de la meche actuelle. Je m'attends a ce que ce niveau soit atteint rapidement pour verrouiller une partie de mes gains.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>ETH : LONG</b> · <i>suivi</i>\nEntry : <b>1 537.78</b> <i>(chart)</i>\nStop : <b>1 524.28</b> <i>(chart)</i>\nTP : 1 604.02 <i>(chart)</i>\n\nJe suis en train de gerer mon trade actuel qui affiche deja une belle performance de 4%. La tendance de fond reste haussiere, ce qui me conforte dans ma position.\n\nJe place mes ordres limites pour cloturer la moitie de ma position juste au-dessus de la meche actuelle. Je m'attends a ce que ce niveau soit atteint rapidement pour verrouiller une partie de mes gains.\n\n<a href=\"https://x.com/astronomer_zero/status/2136408247070331135\">X</a>  ·  <i>25/12/2026 a 11h27</i>",
-        "vu": 1798194559.8750575
-      },
       {
         "tweet_id": "2136562027166585279",
         "url": "https://x.com/astronomer_zero/status/2136562027166585279",
@@ -1604,6 +1582,29 @@
         "confiance": "moyenne",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>51 000</b>\nStop : <b>52 081.3</b> <i>(chart)</i>\nTP : 48 087.3 <i>(chart)</i>\n\nJe fais le bilan de fin d'année et de cette série de six trades gagnants d'affilée sur les longs.\n\nJ'ai retourné mes positions à l'achat pour shorter les 51k comme prévu, et je tiens ce short en cherchant une extension vers les 46/47k.\n\nJe gère ce nouveau trade sans risque après avoir pris mes premiers TP, prêt pour le gros mouvement de ce début d'année 2027.\n\n<a href=\"https://x.com/astronomer_zero/status/2138952835681181696\">X</a>  ·  <i>01/01/2027 a 11h58</i>",
         "vu": 1798801189.150495
+      },
+      {
+        "tweet_id": "2139114212639281222",
+        "url": "https://x.com/astronomer_zero/status/2139114212639281222",
+        "image": "https://pbs.twimg.com/media/Ha-oNYla8AAqaBm?format=jpg&name=orig",
+        "date": "Fri Jan 01 21:39:05 +0000 2027",
+        "texte": "$btc \n\nAfter weeks of preparation and preparing my audience, I shorted 51k for the first time LIVE.\n\nPrice is now at 48k just 2 days later, getting close to my first target, 47k.\n\nThe journey is still long, but we already discovered a third of the distance in price in just 2 days. \n\nMy final target is 40k sub. It will be ugly, and it will turn into a time where no one wants to buy btc again.\n\nAnd at that moment, I will become very bullish, put in big longs and expect the actual bottom of btc.\n\nThat's my Q1 of 2027.",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "en_cours",
+        "entree": 51000,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [
+          47000,
+          40000
+        ],
+        "cloture_pct": null,
+        "resume": "Je suis en position depuis les 51k et le trade se déroule comme prévu avec une belle accélération baissière. Je me rapproche de mon premier TP à 47k.\n\nJe vise les 40k pour la suite. Une fois ce niveau atteint, je m'attends à un sentiment de marché exécrable, ce qui sera pour moi le signal idéal pour passer massivement long et chercher le bottom.",
+        "confiance": "haute",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>51 000</b>\nTP : 47 000 · 40 000\n\nJe suis en position depuis les 51k et le trade se déroule comme prévu avec une belle accélération baissière. Je me rapproche de mon premier TP à 47k.\n\nJe vise les 40k pour la suite. Une fois ce niveau atteint, je m'attends à un sentiment de marché exécrable, ce qui sera pour moi le signal idéal pour passer massivement long et chercher le bottom.\n\n<a href=\"https://x.com/astronomer_zero/status/2139114212639281222\">X</a>  ·  <i>01/01/2027 a 22h39</i>",
+        "vu": 1798839955.5088735
       }
     ],
     "analyses": [
