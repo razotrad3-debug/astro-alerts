@@ -1,10 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1976238680709968048",
-      "2136548818380521851",
-      "2136562027166585279",
-      "2136689547438445019",
       "2136770147386093959",
       "2136776049170002049",
       "2136783660116595192",
@@ -200,10 +196,13 @@
       "1960712018119549333",
       "1960736163515523337",
       "1961430550843207831",
-      "1962271190703382932"
+      "1962271190703382932",
+      "tg-10392",
+      "tg-10393",
+      "tg-10394",
+      "2138845509389299714"
     ],
     "empreintes": [
-      "img:GzwpUT6a0AAGioq",
       "img:Gz0YutpbIAA4CiZ",
       "img:Gz4Y4VybsAAzRpE",
       "img:G0CthWxacAA3xqW",
@@ -402,7 +401,8 @@
       "img:GzXW9Uaa4AIfTnd",
       "img:GzXbuB8acAAV3k1",
       "img:GzhmUnzbkAUA2pL",
-      "img:GzteZjYa8AA2ifY"
+      "img:GzteZjYa8AA2ifY",
+      "img:Ha6wn27bkAAGxgM"
     ],
     "trades": [
       {
@@ -1609,28 +1609,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2138021608401043482",
-        "url": "https://x.com/astronomer_zero/status/2138021608401043482",
-        "image": "",
-        "date": "Tue Dec 29 21:17:28 +0000 2026",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je trouve hilarantes les rumeurs qui font de moi un market maker. Mes sondages ne sont pas la pour vous aider a reflechir avant le move, je suis directement apres vos stops.\n\nAucun trade n'est annonce dans ce message.",
-        "vu": 1798579062.8187706
-      },
-      {
-        "tweet_id": "2138027036941926621",
-        "url": "https://x.com/astronomer_zero/status/2138027036941926621",
-        "image": "",
-        "date": "Tue Dec 29 21:39:02 +0000 2026",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prépare un nouveau setup et je partagerai bientôt un nouvel indice pour affiner les pistes.\n\nRestez connectés pour la suite.",
-        "vu": 1798580781.213821
-      },
-      {
         "tweet_id": "2138186334347186253",
         "url": "https://x.com/astronomer_zero/status/2138186334347186253",
         "image": "",
@@ -2047,12 +2025,34 @@
         "statut": "analyse",
         "resume": "Je salue ceux qui ont devancé ce gros mouvement baissier depuis les 50k.\n\nLe timing respecte la saisonnalité avec des shorts en début de mois puis des longs avant ce pic.\n\nMon entrée live à 51k s'inscrit logiquement dans cette vision.",
         "vu": 1798762561.850077
+      },
+      {
+        "tweet_id": "tg-10393",
+        "url": "https://t.me/AstronomerZero/10393",
+        "image": "",
+        "date": "2027-01-01T03:52:40+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je donne simplement un point rapide sur l'evolution de mon trade numero 7.\n\nJe n'ouvre ni ne ferme de position dans ce message.",
+        "vu": 1798775615.8379776
+      },
+      {
+        "tweet_id": "2138845509389299714",
+        "url": "https://x.com/astronomer_zero/status/2138845509389299714",
+        "image": "https://pbs.twimg.com/media/Ha6wn27bkAAGxgM.jpg?name=orig",
+        "date": "2027-01-01T03:52:50+00:00",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "analyse",
+        "resume": "Mes shorts pris sur les 51k se déroulent bien et affichent une belle avance après 17 heures de patience. J'ai pris un premier allègement sur les niveaux intermédiaires mais je garde le gros de la position.\n\nLe biais macro reste fermement baissier tant que la zone des 40k n'est pas atteinte. La patience prime sur les unités de temps supérieures.\n\nJe continue de tenir mes shorts avec un premier objectif majeur vers 46/47k.",
+        "vu": 1798775634.0993176
       }
     ]
   },
   "_horodatages": {
     "apify": 1797512804.0419562,
-    "x_429": 1798774942.2446187
+    "x_429": 1798775604.2634833
   },
   "_compteurs": {
     "astronomer_zero@fxtwitter": 21991,
