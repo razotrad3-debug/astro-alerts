@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10337",
       "tg-10338",
       "tg-10339",
       "tg-10340",
@@ -200,10 +199,10 @@
       "2139145688655311090",
       "tg-10450",
       "tg-10451",
-      "tg-10452"
+      "tg-10452",
+      "tg-10453"
     ],
     "empreintes": [
-      "img:HarFuruaYAAqF3J",
       "txt:ab7cbb22f5d17309",
       "txt:a76ee6f741b59ded",
       "img:HasKUVvasAAsl1E",
@@ -402,7 +401,8 @@
       "img:Ha_CgYCb0AElgEK",
       "txt:7004bfa5f6371532",
       "txt:522bc7f6e5f3fbcd",
-      "txt:934916c853568bcf"
+      "txt:934916c853568bcf",
+      "txt:f5167ef08a0e6b6c"
     ],
     "trades": [
       {
@@ -768,26 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2136839075512623508",
-        "url": "https://x.com/astronomer_zero/status/2136839075512623508",
-        "image": "https://pbs.twimg.com/media/HaeTac5bcAEFoSG?format=jpg&name=orig",
-        "date": "Sat Dec 26 14:58:30 +0000 2026",
-        "texte": "$btc\n\nDaily view\n\nLow timeframe: I am in the process of  a long capturing local upside. But higher timeframe...\n\n... I remind you how my last move off 44.6k is done in it's high timeframe perspective, and I expect a rotation back down on high timeframes soon.\n\nSo please do not think that the long I am in, is for a big move. It is not.\n\nAn entry is an entry and a local move is a gain none the less.\n\nBut my overall plan of 90% longs, is fading out. And soon we trade back down.\n\nSo as some of you like to use my long entries as inspiration to enter spot, this long isn't one.\n\nAnd if you wonder why",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 42700,
-        "zone_entree": null,
-        "stop": null,
-        "stop_source": null,
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Je suis toujours en position sur mon long ouvert à 42.7k, mais il ne me reste plus que 10% de la taille initiale. Je traite ce trade comme une opportunité locale de court terme et non comme un mouvement majeur.\n\nJe reste prudent car ma vision sur les unités de temps supérieures devient baissière. Je prends mes TP rapidement car je ne souhaite pas conserver ces longs sur la durée dans le contexte actuel du marché.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>42 700</b> <i>(chart)</i>\n\nJe suis toujours en position sur mon long ouvert à 42.7k, mais il ne me reste plus que 10% de la taille initiale. Je traite ce trade comme une opportunité locale de court terme et non comme un mouvement majeur.\n\nJe reste prudent car ma vision sur les unités de temps supérieures devient baissière. Je prends mes TP rapidement car je ne souhaite pas conserver ces longs sur la durée dans le contexte actuel du marché.\n\n<a href=\"https://x.com/astronomer_zero/status/2136839075512623508\">X</a>  ·  <i>26/12/2026 a 15h58</i>",
-        "vu": 1798297287.3379729
-      },
       {
         "tweet_id": "2137107506094887087",
         "url": "https://x.com/astronomer_zero/status/2137107506094887087",
@@ -1601,6 +1581,29 @@
         "confiance": "moyenne",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>51 000</b>\nTP : 46 500 · 43 500 · 40 000\n\nJ'ai atteint mon premier objectif sur mon short et je sécurise un tiers de ma position. C'est ma septième victoire consécutive sur ce mouvement.\n\nLe trade est désormais sans risque et verrouillé en gain. Je laisse courir les deux tiers restants vers les prochains objectifs plus bas.\n\nC'est du travail propre, partagé en direct. Félicitations à ceux qui ont eu la patience de tenir le trade.\n\n<a href=\"https://x.com/astronomer_zero/status/2139145688655311090\">X</a>  ·  <i>02/01/2027 a 00h44</i>",
         "vu": 1798847090.0706022
+      },
+      {
+        "tweet_id": "tg-10453",
+        "url": "https://t.me/AstronomerZero/10453",
+        "image": "",
+        "date": "2027-01-01T23:46:33+00:00",
+        "texte": "The big shorts (51k) (#7)  Trim: feel free to thank me for the risk free✅ ➡️TP1: Win locked in, celebrations and pnl sharing allowed: at 46/47k ⏳ ➡️TP2: loading ⏳ ➡️TP3: 40k final. ⏳",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "en_cours",
+        "entree": 51000,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [
+          46500,
+          40000
+        ],
+        "cloture_pct": null,
+        "resume": "Mes gros shorts pris à 51k se déroulent comme prévu. Le premier TP est atteint et sécurisé, on valide les gains avant de viser la suite.\n\nJe laisse charger le deuxième objectif pendant que la baisse poursuit son chemin vers le palier final.",
+        "confiance": "haute",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>51 000</b>\nTP : 46 500 · 40 000\n\nMes gros shorts pris à 51k se déroulent comme prévu. Le premier TP est atteint et sécurisé, on valide les gains avant de viser la suite.\n\nJe laisse charger le deuxième objectif pendant que la baisse poursuit son chemin vers le palier final.\n\n<a href=\"https://t.me/AstronomerZero/10453\">X</a>  ·  <i>02/01/2027 a 00h46</i>",
+        "vu": 1798847334.9107492
       }
     ],
     "analyses": [
