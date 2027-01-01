@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2136776049170002049",
       "2136783660116595192",
       "1977514997581594891",
       "1977961794577772720",
@@ -200,10 +199,10 @@
       "tg-10393",
       "tg-10394",
       "2138845509389299714",
-      "tg-10396"
+      "tg-10396",
+      "tg-10397"
     ],
     "empreintes": [
-      "img:Gz4Y4VybsAAzRpE",
       "img:G0CthWxacAA3xqW",
       "img:G0FanUya0AAs-g9",
       "img:G0RiiJJaoAAd0aK",
@@ -402,7 +401,8 @@
       "img:GzhmUnzbkAUA2pL",
       "img:GzteZjYa8AA2ifY",
       "img:Ha6wn27bkAAGxgM",
-      "txt:04ffb0b7a78b7bec"
+      "txt:04ffb0b7a78b7bec",
+      "txt:f95efec08265bca1"
     ],
     "trades": [
       {
@@ -1609,17 +1609,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2138187246813819058",
-        "url": "https://x.com/astronomer_zero/status/2138187246813819058",
-        "image": "",
-        "date": "Wed Dec 30 08:15:39 +0000 2026",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "J'explique pourquoi je n'utilise pas de stop loss rigide au debut de mes trades pour eviter d'exposer mes niveaux aux market makers.\n\nJe prefere une approche basee sur une invalidation douce au depart, quitte a placer un stop dur une fois que le prix s'est eloigne ou pour parer aux imprevus.",
-        "vu": 1798618577.7128873
-      },
-      {
         "tweet_id": "2138232545431187577",
         "url": "https://x.com/astronomer_zero/status/2138232545431187577",
         "image": "",
@@ -2047,6 +2036,17 @@
         "statut": "analyse",
         "resume": "Je partage une mise a jour du graphique pour rappeler mes cibles et montrer comment mon canal fetiche a forme le top.\n\nC'est un point technique pour illustrer la structure du marche en cours.",
         "vu": 1798775660.5179024
+      },
+      {
+        "tweet_id": "tg-10397",
+        "url": "https://t.me/AstronomerZero/10397",
+        "image": "",
+        "date": "2027-01-01T03:54:13+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "J'explique comment les elements techniques se sont alignes pour former le point d'entree.\n\nJe mets en avant la confluence entre le POI, la VAH macro et la deviation de liquidite.",
+        "vu": 1798775747.5997572
       }
     ]
   },
