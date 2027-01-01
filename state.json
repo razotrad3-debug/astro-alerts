@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2137813805967331519",
       "2137862662294007865",
       "2138011964043628637",
       "2138021608401043482",
@@ -200,10 +199,10 @@
       "tg-10431",
       "tg-10432",
       "tg-10433",
-      "2139107459327500790"
+      "2139107459327500790",
+      "2139108532628906489"
     ],
     "empreintes": [
-      "txt:13e1e4aa1d24957f",
       "txt:562b64c6482a841c",
       "txt:d0aa24b32231fea7",
       "txt:5fea8fec5bed4913",
@@ -402,7 +401,8 @@
       "txt:b82fd9e3e908871d",
       "txt:f7aa858da7ae33f6",
       "txt:2266d68fc24f50aa",
-      "txt:393d6603f5b8fa0b"
+      "txt:393d6603f5b8fa0b",
+      "img:Ha-j3iIbYAA_JbB"
     ],
     "trades": [
       {
@@ -1608,17 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10365",
-        "url": "https://t.me/AstronomerZero/10365",
-        "image": "",
-        "date": "2026-12-31T00:51:28+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je reviens sur le travail de fond et la patience necessaires pour tenir des positions acheteuses sur la duree.\n\nIl faut savoir capitaliser sur les mouvements haussiers sans precipiter ses sorties.",
-        "vu": 1798678308.0576372
-      },
-      {
         "tweet_id": "tg-10366",
         "url": "https://t.me/AstronomerZero/10366",
         "image": "",
@@ -2046,6 +2035,17 @@
         "statut": "analyse",
         "resume": "Je fais le point sur mes anticipations macro et le déroulement de mes derniers trades. Trois mouvements sur quatre ont déjà payé, il ne reste plus que le dernier objectif à aller chercher.\n\nJe reste attentif à la réaction du marché sur ces niveaux pour préparer la suite.",
         "vu": 1798838156.3035448
+      },
+      {
+        "tweet_id": "2139108532628906489",
+        "url": "https://x.com/astronomer_zero/status/2139108532628906489",
+        "image": "https://pbs.twimg.com/media/Ha-j3iIbYAA_JbB?format=jpg&name=orig",
+        "date": "Fri Jan 01 21:16:31 +0000 2027",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "analyse",
+        "resume": "Je rentre au bureau et je constate que le marché continue de chuter comme prévu.\n\nMes objectifs se rapprochent à grands pas, je laisse courir.",
+        "vu": 1798838266.4380527
       }
     ]
   },
