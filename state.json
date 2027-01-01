@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2137659933483225132",
-      "2137696037339058219",
-      "2137716129464463840",
       "tg-10315",
       "tg-10317",
       "2137719865482084632",
@@ -200,12 +197,12 @@
       "tg-10414",
       "tg-10415",
       "tg-10416",
-      "2138952835681181696"
+      "2138952835681181696",
+      "tg-10418",
+      "tg-10419",
+      "tg-10420"
     ],
     "empreintes": [
-      "txt:614bc45aea109bbe",
-      "txt:47cae9f06c8214c7",
-      "txt:645260a4d8b91ba0",
       "txt:0721ab2869fd4fde",
       "txt:343e6a5912ba49f3",
       "txt:7c04d8b7528ab6cc",
@@ -402,7 +399,10 @@
       "img:G5WEhFYboAAbtSt",
       "txt:c026d315ec64646e",
       "txt:6d04613b1730d03a",
-      "img:Ha8SgMcaYAAKtUP"
+      "img:Ha8SgMcaYAAKtUP",
+      "txt:79a211cfec6de235",
+      "txt:c889ee3738b578c7",
+      "txt:e605c8dd1055ff7d"
     ],
     "trades": [
       {
@@ -1608,39 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10344",
-        "url": "https://t.me/AstronomerZero/10344",
-        "image": "",
-        "date": "2026-12-30T22:38:19+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Si le trade te met mal a l'aise, abandonne l'execution et contente-toi d'apprendre.\n\nLa gestion du stress prime toujours sur l'envie de forcer une position.",
-        "vu": 1798670406.5382109
-      },
-      {
-        "tweet_id": "tg-10346",
-        "url": "https://t.me/AstronomerZero/10346",
-        "image": "",
-        "date": "2026-12-30T22:38:32+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je partage une reflexion personnelle sur ma presence ici, sans aucun lien avec le marche ou le trading.",
-        "vu": 1798670420.9806082
-      },
-      {
-        "tweet_id": "tg-10347",
-        "url": "https://t.me/AstronomerZero/10347",
-        "image": "",
-        "date": "2026-12-30T22:38:44+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je célèbre ma série de six wins d'affilée, partagées en direct.\n\nLe trading se déroule bien en ce moment.",
-        "vu": 1798670428.3038235
-      },
-      {
         "tweet_id": "tg-10349",
         "url": "https://t.me/AstronomerZero/10349",
         "image": "",
@@ -2046,6 +2013,39 @@
         "statut": "analyse",
         "resume": "Je constate la clôture de la bougie hebdomadaire, mensuelle et annuelle sur le marché.\n\nC'est un moment charnière pour analyser les nouvelles structures de prix.",
         "vu": 1798801166.2925675
+      },
+      {
+        "tweet_id": "tg-10418",
+        "url": "https://t.me/AstronomerZero/10418",
+        "image": "",
+        "date": "2027-01-01T10:58:46+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je partage mon véritable historique de trading, sans artifice. Vous avez pu suivre chaque mouvement en direct.\n\nC'est la preuve de mes performances réelles sur le marché.",
+        "vu": 1798801237.0698783
+      },
+      {
+        "tweet_id": "tg-10419",
+        "url": "https://t.me/AstronomerZero/10419",
+        "image": "",
+        "date": "2027-01-01T10:58:53+00:00",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "analyse",
+        "resume": "Je confirme que mon entrée sur le niveau des 51k était bien en direct.\n\nLe trade évolue parfaitement après cette prise de position.",
+        "vu": 1798801246.7774599
+      },
+      {
+        "tweet_id": "tg-10420",
+        "url": "https://t.me/AstronomerZero/10420",
+        "image": "",
+        "date": "2027-01-01T10:59:16+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prends des partiels en cours de route, ce qui fait que le ratio risque-rendement final a l'air plus petit que sur l'outil de position d'origine.\n\nJe représente ainsi le vrai ratio que je ramène à la maison.",
+        "vu": 1798801254.27013
       }
     ]
   },
