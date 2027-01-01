@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2138187246813819058",
-      "2138232545431187577",
       "2138402463501946986",
       "tg-10332",
       "tg-10333",
@@ -200,11 +198,11 @@
       "tg-10441",
       "tg-10442",
       "tg-10443",
-      "tg-10444"
+      "tg-10444",
+      "tg-10445",
+      "tg-10446"
     ],
     "empreintes": [
-      "txt:7f2d20f2becde90b",
-      "txt:0882ef84b29db674",
       "txt:48edce64f888dfd6",
       "txt:f57f03f0c04064d9",
       "txt:a58c6d866832d614",
@@ -402,7 +400,9 @@
       "txt:58a1b8a61ad13b90",
       "txt:976356bece450a3c",
       "txt:09ed5d2cdbac407b",
-      "txt:7e9edc346b18054c"
+      "txt:7e9edc346b18054c",
+      "txt:06ebea7722c82025",
+      "txt:e25dd65a445d2a6e"
     ],
     "trades": [
       {
@@ -1603,28 +1603,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10378",
-        "url": "https://t.me/AstronomerZero/10378",
-        "image": "",
-        "date": "2026-12-31T09:27:33+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je partage un résumé pour faciliter la lecture de mon analyse détaillée.",
-        "vu": 1798709339.1797452
-      },
-      {
-        "tweet_id": "tg-10386",
-        "url": "https://t.me/AstronomerZero/10386",
-        "image": "",
-        "date": "2026-12-31T10:29:43+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "J'attends une confirmation potentielle avant d'ajouter de la taille a mon trade en cours.\n\nJe surveille l'evolution du prix pour decider du bon moment.",
-        "vu": 1798713078.8611896
-      },
-      {
         "tweet_id": "2138651703499194577",
         "url": "https://x.com/astronomer_zero/status/2138651703499194577",
         "image": "https://pbs.twimg.com/media/Ha4EY1KakAAe60Y?format=jpg&name=orig",
@@ -2041,6 +2019,28 @@
         "statut": "analyse",
         "resume": "Psychologiquement, la meilleure chose a faire est de tenir et d'attendre. Je surveille la force d'un potentiel rebond local qui pourrais initier une phase de range avant la suite des mouvements.",
         "vu": 1798844087.8457673
+      },
+      {
+        "tweet_id": "tg-10445",
+        "url": "https://t.me/AstronomerZero/10445",
+        "image": "",
+        "date": "2027-01-01T22:54:20+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je discute de ma gestion des take-profits lors d'un retest local vers les 47.2k.\n\nJe prefere sortir legerement en avance pour securiser mes gains sur le mouvement.",
+        "vu": 1798844148.4935882
+      },
+      {
+        "tweet_id": "tg-10446",
+        "url": "https://t.me/AstronomerZero/10446",
+        "image": "",
+        "date": "2027-01-01T22:54:50+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je partage les differents elements que j'analyse en utilisant mon systeme de trading de reference avant de prendre une position.\n\nC'est la methode que j'applique pour chaque trade.",
+        "vu": 1798844158.4276981
       }
     ]
   },
