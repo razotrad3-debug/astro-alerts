@@ -1,10 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10312",
-      "2137545119998054907",
-      "tg-10313",
-      "tg-10314",
       "2137659933483225132",
       "2137696037339058219",
       "2137716129464463840",
@@ -200,12 +196,13 @@
       "1985684822711550228",
       "1985828599258366279",
       "1987080148408279325",
-      "1987656589478871342"
+      "1987656589478871342",
+      "tg-10414",
+      "tg-10415",
+      "tg-10416",
+      "2138952835681181696"
     ],
     "empreintes": [
-      "img:HaioquAbQAAhhSL",
-      "img:Hai0gHNaMAALKsm",
-      "txt:478f25d41e314482",
       "txt:614bc45aea109bbe",
       "txt:47cae9f06c8214c7",
       "txt:645260a4d8b91ba0",
@@ -402,7 +399,10 @@
       "img:G46NT4fbQAMUbXW",
       "img:G48T5-Yb0AAk8o7",
       "img:G5OCkCwbwAAAAi4",
-      "img:G5WEhFYboAAbtSt"
+      "img:G5WEhFYboAAbtSt",
+      "txt:c026d315ec64646e",
+      "txt:6d04613b1730d03a",
+      "img:Ha8SgMcaYAAKtUP"
     ],
     "trades": [
       {
@@ -768,29 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2136331440384258210",
-        "url": "https://x.com/astronomer_zero/status/2136331440384258210",
-        "image": "https://pbs.twimg.com/media/HaXF-slbUAAxDWG?format=jpg&name=orig",
-        "date": "Fri Dec 25 05:21:21 +0000 2026",
-        "texte": "$eth ETH longs\n\nGave a second chance on TP2 here.\n\nAs per my last message, ride the uptrend, no major pivots expected.\n\nRunners left (20%). https://t.co/0szuSXjIq8",
-        "ticker": "ETH",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 1537.78,
-        "zone_entree": null,
-        "stop": 1524.28,
-        "stop_source": "chart",
-        "take_profits": [
-          1565.0,
-          1572.27
-        ],
-        "cloture_pct": 80,
-        "resume": "J'ai pris une deuxieme chance sur le TP2 pour mes longs.\n\nLa tendance globale reste haussiere et aucun pivot majeur n'est attendu pour l'instant.\n\nJe ne garde plus que 20% de la position en runners.",
-        "confiance": null,
-        "alerte": "🟢 <b>ETH : LONG</b> · <i>suivi</i>\nEntry : <b>1 537.78</b> <i>(chart)</i>\nStop : <b>1 524.28</b> <i>(chart)</i>\nTP : 1 565 · 1 572.27 <i>(chart)</i>\n\nJ'ai pris une deuxieme chance sur le TP2 pour mes longs.\n\nLa tendance globale reste haussiere et aucun pivot majeur n'est attendu pour l'instant.\n\nJe ne garde plus que 20% de la position en runners.\n\n<a href=\"https://x.com/astronomer_zero/status/2136331440384258210\">X</a>  ·  <i>25/12/2026 a 06h21</i>",
-        "vu": 1798176674.1154647
-      },
       {
         "tweet_id": "2136408247070331135",
         "url": "https://x.com/astronomer_zero/status/2136408247070331135",
@@ -1605,20 +1582,31 @@
         "confiance": "moyenne",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>51 000</b> <i>(chart)</i>\nStop : <b>52 081</b>\nTP : 46 500 · 40 000\n\nJe commente mon short ouvert sur les 51k, qui affiche deja 2000 points de gain apres une belle baisse de 4%.\n\nLe trade atteint un premier support local et la zone de trim, me permettant de securiser la position tout en visant les prochains TP vers 46-47k puis 40k.\n\nJe garde mon biais baissier intact malgre la secousse et je continue de surfer cette belle tendance.\n\n<a href=\"https://x.com/astronomer_zero/status/2138725830549496038\">X</a>  ·  <i>31/12/2026 a 20h57</i>",
         "vu": 1798747228.0390608
+      },
+      {
+        "tweet_id": "2138952835681181696",
+        "url": "https://x.com/astronomer_zero/status/2138952835681181696",
+        "image": "https://pbs.twimg.com/media/Ha8SgMcaYAAKtUP.jpg?name=orig",
+        "date": "2027-01-01T10:58:18+00:00",
+        "texte": "$btc recap\n\nWeekly (and end of year) recap: Rolling longs completed at 51k. ✅ Now in the big 51k short.⌛\n\n6 wins without losing, all called live. With #7 loading (the big one).\n\nWith the week closing, but more importantly the year closing, quick recap time again as price is still holding still at our local inflexion waiting for retraction first, before seeing target of 46/47k next , to no surprise.\n\nThis is not a clout farm. This is simply my weekly recap I do regardless if I win or lose.\n\nFor this recap, not much to say since last week, plan went \"exactly as predicted\".\n\nThe final review was ",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "en_cours",
+        "entree": 51000,
+        "zone_entree": null,
+        "stop": 52081.3,
+        "stop_source": "chart",
+        "take_profits": [
+          48087.3
+        ],
+        "cloture_pct": null,
+        "resume": "Je fais le bilan de fin d'année et de cette série de six trades gagnants d'affilée sur les longs.\n\nJ'ai retourné mes positions à l'achat pour shorter les 51k comme prévu, et je tiens ce short en cherchant une extension vers les 46/47k.\n\nJe gère ce nouveau trade sans risque après avoir pris mes premiers TP, prêt pour le gros mouvement de ce début d'année 2027.",
+        "confiance": "moyenne",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>51 000</b>\nStop : <b>52 081.3</b> <i>(chart)</i>\nTP : 48 087.3 <i>(chart)</i>\n\nJe fais le bilan de fin d'année et de cette série de six trades gagnants d'affilée sur les longs.\n\nJ'ai retourné mes positions à l'achat pour shorter les 51k comme prévu, et je tiens ce short en cherchant une extension vers les 46/47k.\n\nJe gère ce nouveau trade sans risque après avoir pris mes premiers TP, prêt pour le gros mouvement de ce début d'année 2027.\n\n<a href=\"https://x.com/astronomer_zero/status/2138952835681181696\">X</a>  ·  <i>01/01/2027 a 11h58</i>",
+        "vu": 1798801189.150495
       }
     ],
     "analyses": [
-      {
-        "tweet_id": "tg-10343",
-        "url": "https://t.me/AstronomerZero/10343",
-        "image": "",
-        "date": "2026-12-30T22:38:05+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je n'etais pas devant mes ecrans pendant le mouvement car je dormais. Ceux qui connaissent mon systeme savent comment j'aurais pu reagir.",
-        "vu": 1798670398.8501031
-      },
       {
         "tweet_id": "tg-10344",
         "url": "https://t.me/AstronomerZero/10344",
@@ -2047,12 +2035,23 @@
         "statut": "analyse",
         "resume": "Je partage ma philosophie sur le trading et la nature des marchés. Pour moi, le trading est une opportunité de redistribuer la richesse des acteurs les plus fortunés.",
         "vu": 1798791358.190949
+      },
+      {
+        "tweet_id": "tg-10414",
+        "url": "https://t.me/AstronomerZero/10414",
+        "image": "",
+        "date": "2027-01-01T10:58:10+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je constate la clôture de la bougie hebdomadaire, mensuelle et annuelle sur le marché.\n\nC'est un moment charnière pour analyser les nouvelles structures de prix.",
+        "vu": 1798801166.2925675
       }
     ]
   },
   "_horodatages": {
     "apify": 1797512804.0419562,
-    "x_429": 1798800499.6436634
+    "x_429": 1798801160.0378475
   },
   "_compteurs": {
     "astronomer_zero@fxtwitter": 21991,
