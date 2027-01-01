@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2138402463501946986",
-      "tg-10332",
       "tg-10333",
       "tg-10335",
       "tg-10336",
@@ -200,10 +198,11 @@
       "tg-10443",
       "tg-10444",
       "tg-10445",
-      "tg-10446"
+      "tg-10446",
+      "tg-10448",
+      "2139145688655311090"
     ],
     "empreintes": [
-      "txt:48edce64f888dfd6",
       "txt:f57f03f0c04064d9",
       "txt:a58c6d866832d614",
       "txt:3be54649da355acb",
@@ -402,7 +401,8 @@
       "txt:09ed5d2cdbac407b",
       "txt:7e9edc346b18054c",
       "txt:06ebea7722c82025",
-      "txt:e25dd65a445d2a6e"
+      "txt:e25dd65a445d2a6e",
+      "img:Ha_CgYCb0AElgEK"
     ],
     "trades": [
       {
@@ -768,48 +768,6 @@
     ],
     "essais": {},
     "signaux": [
-      {
-        "tweet_id": "2136776049170002049",
-        "url": "https://x.com/astronomer_zero/status/2136776049170002049",
-        "image": "https://pbs.twimg.com/media/HadafOfbQAA0Lbi?format=jpg&name=orig",
-        "date": "Sat Dec 26 10:48:04 +0000 2026",
-        "texte": "$btc \n\nStarted longing here again. Win streak counter 3 with last $eth long. If successful, we will be at 4.\n\nLeverage currently is 0.8x which is on the low side given it's weekend and holiday period as stated and local levels might not be as strong.\n\nBut levels are hit, downside is low probability, upside is high probability.\n\nTo be on the right side of the trade",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "ouverture",
-        "entree": 48997,
-        "zone_entree": null,
-        "stop": 48550,
-        "stop_source": "estime",
-        "take_profits": [],
-        "cloture_pct": null,
-        "resume": "Je reprends un long ici. C'est ma tentative pour atteindre une serie de 4 trades gagnants consecutifs.\n\nJ'utilise un levier tres faible de 0.8x compte tenu du week-end et de la periode de vacances, ce qui rend les niveaux techniques potentiellement moins fiables.\n\nLes niveaux sont atteints et je considere que la probabilite d'une hausse est bien superieure a celle d'une baisse. Je me positionne pour rester du bon cote du marche.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b>\nEntry : <b>48 997</b> <i>(chart)</i>\nStop : <b>~48 550</b> <i>(est. 0,9 %)</i>\n\nJe reprends un long ici. C'est ma tentative pour atteindre une serie de 4 trades gagnants consecutifs.\n\nJ'utilise un levier tres faible de 0.8x compte tenu du week-end et de la periode de vacances, ce qui rend les niveaux techniques potentiellement moins fiables.\n\nLes niveaux sont atteints et je considere que la probabilite d'une hausse est bien superieure a celle d'une baisse. Je me positionne pour rester du bon cote du marche.\n\n<a href=\"https://x.com/astronomer_zero/status/2136776049170002049\">X</a>  ·  <i>26/12/2026 a 11h48</i>",
-        "vu": 1798282123.6922657
-      },
-      {
-        "tweet_id": "2136783660116595192",
-        "url": "https://x.com/astronomer_zero/status/2136783660116595192",
-        "image": "https://pbs.twimg.com/media/Hadf6JQbgAEBk9B?format=jpg&name=orig",
-        "date": "Sat Dec 26 11:18:18 +0000 2026",
-        "texte": "$btc late longs \n\nAlright, nice first push. Enough for TP1 during a weekend/holiday period.\n\nGave the entry live as fast as I can so had no time to show you the chart.\n\nMost confluences are added here now aside from the behind-the-screens.\n\nWe are now up ~1% ~ 1/3rd of the way to target. Good spot for TP1.\n\nObviously this is not \"the big one\" since I would have announced that clearly. This is an intraday, but a trade none the less.\n\nThe high is coming, I am very sure. But all good practises are put in place given how it's weekend + holiday in case stop hunts arise.\n\nAnd, we are happy with the ",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "en_cours",
-        "entree": 48994.1,
-        "zone_entree": null,
-        "stop": 48434.5,
-        "stop_source": "chart",
-        "take_profits": [
-          49405.7
-        ],
-        "cloture_pct": 33,
-        "resume": "C'est un trade intraday pris pour profiter de cette première impulsion malgré le week-end et la période de fêtes.\n\nJe prends mes profits sur un tiers de la position pour sécuriser le trade pendant que le prix atteint le premier objectif.\n\nJe reste prudent face aux risques de stop hunts en cette période creuse, tout en attendant le mouvement principal plus haut.",
-        "confiance": "moyenne",
-        "alerte": "🟢 <b>BTC : LONG</b> · <i>suivi</i>\nEntry : <b>48 994.1</b> <i>(chart)</i>\nStop : <b>48 434.5</b> <i>(chart)</i>\nTP : 49 405.7 <i>(chart)</i>\n\nC'est un trade intraday pris pour profiter de cette première impulsion malgré le week-end et la période de fêtes.\n\nJe prends mes profits sur un tiers de la position pour sécuriser le trade pendant que le prix atteint le premier objectif.\n\nJe reste prudent face aux risques de stop hunts en cette période creuse, tout en attendant le mouvement principal plus haut.\n\n<a href=\"https://x.com/astronomer_zero/status/2136783660116595192\">X</a>  ·  <i>26/12/2026 a 12h18</i>",
-        "vu": 1798283926.0273144
-      },
       {
         "tweet_id": "2136839075512623508",
         "url": "https://x.com/astronomer_zero/status/2136839075512623508",
@@ -1599,6 +1557,50 @@
         "confiance": "moyenne",
         "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\n\nLe prix chute de près de 4000 points, mais mes shorts encaissent le mouvement sans avoir encore touché le premier TP.\n\nJe laisse courir la position en attendant que les objectifs intermédiaires soient atteints.\n\n<a href=\"https://t.me/AstronomerZero/10441\">X</a>  ·  <i>01/01/2027 a 23h52</i>",
         "vu": 1798843971.4525013
+      },
+      {
+        "tweet_id": "tg-10448",
+        "url": "https://t.me/AstronomerZero/10448",
+        "image": "",
+        "date": "2027-01-01T23:44:22+00:00",
+        "texte": "Took the TP here at 47k",
+        "ticker": "BTC",
+        "sens": "long",
+        "statut": "cloture",
+        "entree": null,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [],
+        "cloture_pct": 100,
+        "resume": "Je prends mes profits sur ce niveau des 47k.\n\nJe cloture la totalite de ma position pour securiser mes gains.\n\nJ'attends une nouvelle opportunite.",
+        "confiance": "haute",
+        "alerte": "🟢 <b>BTC : LONG</b> · <i>cloture</i>\n\nJe prends mes profits sur ce niveau des 47k.\n\nJe cloture la totalite de ma position pour securiser mes gains.\n\nJ'attends une nouvelle opportunite.\n\n<a href=\"https://t.me/AstronomerZero/10448\">X</a>  ·  <i>02/01/2027 a 00h44</i>",
+        "vu": 1798847079.1040294
+      },
+      {
+        "tweet_id": "2139145688655311090",
+        "url": "https://x.com/astronomer_zero/status/2139145688655311090",
+        "image": "https://pbs.twimg.com/media/Ha_CgYCb0AElgEK.jpg?name=orig",
+        "date": "2027-01-01T23:44:23+00:00",
+        "texte": "$btc 50k+ ➡️ 40k- shorts - the 7th win in the streak\n\nLive price: 47k\n\nThat's target 1! ✅ 7th win in a row, official.\n\nJournal notes: #6: And, here we are, we are now at target 1. I closed a third of what  I am holding, leaving two thirds for target 2, and target 3.\n\nThat completes stage 1 of the story, hitting this target next, as promised in last journal notes.\n\nAs you know, TP1, locks in the W. I already revealed the 47/46k target a while ago, and I reveal the rest here.\n\n✅Entry: 51k\n✅TP1: 46/47k region (secured)\n➡️TP2: 44k/43k region\n➡️TP3: sub 40k\n\nSo indeed, after hitting first target, t",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "en_cours",
+        "entree": 51000,
+        "zone_entree": null,
+        "stop": null,
+        "stop_source": null,
+        "take_profits": [
+          46500,
+          43500,
+          40000
+        ],
+        "cloture_pct": 33,
+        "resume": "J'ai atteint mon premier objectif sur mon short et je sécurise un tiers de ma position. C'est ma septième victoire consécutive sur ce mouvement.\n\nLe trade est désormais sans risque et verrouillé en gain. Je laisse courir les deux tiers restants vers les prochains objectifs plus bas.\n\nC'est du travail propre, partagé en direct. Félicitations à ceux qui ont eu la patience de tenir le trade.",
+        "confiance": "moyenne",
+        "alerte": "🔴 <b>BTC : SHORT</b> · <i>suivi</i>\nEntry : <b>51 000</b>\nTP : 46 500 · 43 500 · 40 000\n\nJ'ai atteint mon premier objectif sur mon short et je sécurise un tiers de ma position. C'est ma septième victoire consécutive sur ce mouvement.\n\nLe trade est désormais sans risque et verrouillé en gain. Je laisse courir les deux tiers restants vers les prochains objectifs plus bas.\n\nC'est du travail propre, partagé en direct. Félicitations à ceux qui ont eu la patience de tenir le trade.\n\n<a href=\"https://x.com/astronomer_zero/status/2139145688655311090\">X</a>  ·  <i>02/01/2027 a 00h44</i>",
+        "vu": 1798847090.0706022
       }
     ],
     "analyses": [
