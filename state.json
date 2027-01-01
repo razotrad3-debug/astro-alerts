@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10298",
       "2137144265683939677",
       "2137156500300918942",
       "2137250641617784861",
@@ -200,10 +199,10 @@
       "tg-10404",
       "tg-10405",
       "tg-10406",
-      "tg-10408"
+      "tg-10408",
+      "tg-10409"
     ],
     "empreintes": [
-      "img:G3imVOuXoAA-cRc",
       "img:G3nm9C5XwAAMiz_",
       "txt:09aa65d8bce71b73",
       "img:G30MaYdW4AI2yRj",
@@ -402,7 +401,8 @@
       "txt:ab67209d5511f969",
       "txt:8dd64ff260b7e36f",
       "txt:823ddb955f880fa0",
-      "txt:f33d19b931795b0b"
+      "txt:f33d19b931795b0b",
+      "txt:d9b7944f4e53c2d6"
     ],
     "trades": [
       {
@@ -1609,17 +1609,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10341",
-        "url": "https://t.me/AstronomerZero/10341",
-        "image": "https://cdn4.telesco.pe/file/iLatpdDb-nm5HcMzhVdn1fxxNMK5zMavgkbqJ7nSAMVEgtULtcNQZ2z7arm7f1_fRm67QpXMcw0wZkFVyi3kEm_SY-Sv9OXQpdXP3spwurgtAhBXK0Dgwctd35Bph5n2PkEljtysUOaXSJ8Sa_dx9tz-kUgMfIBpD-3Bl6eHVW5xxnKUm6Pq4MMevuwIw9v7sApc66uJKk0p8gLqU_-wafcMneiAUG1DmBaUkeYmAMc2P6IzOomth854TqCzWG5AivxtIRUb-lK6-32Kqr-tVKHfHHVHpOUsU-ylctCXMe55NgEe2zk5f6UU7IZMfDJTJSLdh-LEA1AUg4-W6XeDGQ.jpg",
-        "date": "2026-12-30T22:37:41+00:00",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "analyse",
-        "resume": "Le long pris sur le dernier support se developpe bien apres la forte bougie haussiere.\n\nJ'ai securise le trade en mettant mon stop a break-even et j'ai commence a prendre des benefices sur les objectifs intermediaires.",
-        "vu": 1798670340.3889227
-      },
-      {
         "tweet_id": "tg-10342",
         "url": "https://t.me/AstronomerZero/10342",
         "image": "",
@@ -2047,6 +2036,17 @@
         "statut": "analyse",
         "resume": "Je mets de côté les partages et les analyses pour me concentrer uniquement sur le trading et l'exécution pure.",
         "vu": 1798790845.2779055
+      },
+      {
+        "tweet_id": "tg-10409",
+        "url": "https://t.me/AstronomerZero/10409",
+        "image": "",
+        "date": "2027-01-01T08:07:23+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prends l'habitude de relire mes messages avant de les publier pour éviter d'avoir à les modifier ensuite.\n\nC'est plus propre et ça évite les frustrations avec la gestion des éditions sur X.",
+        "vu": 1798790913.5486665
       }
     ]
   },
