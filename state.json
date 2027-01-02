@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10364",
       "tg-10365",
       "tg-10366",
       "tg-10367",
@@ -200,10 +199,10 @@
       "tg-10475",
       "tg-10476",
       "tg-10477",
-      "tg-10479"
+      "tg-10479",
+      "2139309064236790000"
     ],
     "empreintes": [
-      "txt:01e1612b253b2e34",
       "txt:4e95703f9aa349a7",
       "txt:97c35e46df9e810f",
       "img:Ha04cxzaIAAoDpS",
@@ -402,7 +401,8 @@
       "txt:f782cee0a3d5a38b",
       "txt:7eb337f1c0f758d3",
       "txt:f1af2b4445101d1c",
-      "txt:36527be9370cd9ab"
+      "txt:36527be9370cd9ab",
+      "img:HbBaPw6bMAADJ-e"
     ],
     "trades": [
       {
@@ -1608,17 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10419",
-        "url": "https://t.me/AstronomerZero/10419",
-        "image": "",
-        "date": "2027-01-01T10:58:53+00:00",
-        "ticker": "BTC",
-        "sens": "long",
-        "statut": "analyse",
-        "resume": "Je confirme que mon entrée sur le niveau des 51k était bien en direct.\n\nLe trade évolue parfaitement après cette prise de position.",
-        "vu": 1798801246.7774599
-      },
-      {
         "tweet_id": "tg-10420",
         "url": "https://t.me/AstronomerZero/10420",
         "image": "",
@@ -2046,6 +2035,17 @@
         "statut": "analyse",
         "resume": "Je pose les bases pour les annees a venir et prepare la suite des mouvements de fond sur le marche.",
         "vu": 1798881295.681196
+      },
+      {
+        "tweet_id": "2139309064236790000",
+        "url": "https://x.com/astronomer_zero/status/2139309064236790000",
+        "image": "https://pbs.twimg.com/media/HbBaPw6bMAADJ-e?format=jpg&name=orig",
+        "date": "Sat Jan 02 10:33:22 +0000 2027",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "analyse",
+        "resume": "J'ajoute un septième trade gagnant à la liste après l'atteinte de mon premier objectif au niveau de la Macro range POC.\n\nLe prix réagit bien sur ce niveau de confluence avec le carnet d'ordres.\n\nJe reste positionné pour chercher les objectifs suivants tout en gérant cette première réaction.",
+        "vu": 1798886754.8243248
       }
     ]
   },
