@@ -1,15 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "2138549113461338117",
-      "tg-10376",
-      "tg-10377",
-      "tg-10378",
-      "2138567377906553204",
-      "tg-10380",
-      "2138570893203046588",
-      "tg-10382",
-      "2138582391124037810",
       "tg-10384",
       "tg-10386",
       "1790757634133667981",
@@ -200,16 +191,18 @@
       "tg-10489",
       "tg-10490",
       "tg-10492",
-      "tg-10493"
+      "tg-10493",
+      "tg-10494",
+      "tg-10495",
+      "tg-10496",
+      "tg-10497",
+      "tg-10498",
+      "tg-10499",
+      "tg-10500",
+      "tg-10501",
+      "tg-10502"
     ],
     "empreintes": [
-      "txt:ad80822212032a0f",
-      "txt:e6cd78d78248f555",
-      "txt:3fb6121439536e4a",
-      "txt:c641d2da744c9c1d",
-      "txt:3eae1e5de3c2a91f",
-      "txt:e7e0d2c168549470",
-      "txt:522e7fd6642fc253",
       "txt:8395b73170caa03e",
       "txt:ab4335bcd40dffcb",
       "txt:ce3ce21c7223c3d8",
@@ -402,7 +395,14 @@
       "txt:91bd3879d1b1bd50",
       "txt:11288eea42783c79",
       "txt:b757aaa964c4b9b0",
-      "txt:95c70b5d2d703f49"
+      "txt:95c70b5d2d703f49",
+      "txt:28524885600a8076",
+      "txt:e758b9554a4829e0",
+      "txt:e3b72ebfda980577",
+      "txt:8001582746e40a82",
+      "txt:23bfdd4272b73fc5",
+      "txt:642a0ec563c3c6ac",
+      "txt:3bd99fc1cc2c937d"
     ],
     "trades": [
       {
@@ -1608,61 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2139107459327500790",
-        "url": "https://x.com/astronomer_zero/status/2139107459327500790",
-        "image": "",
-        "date": "Fri Jan 01 21:12:15 +0000 2027",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je fais le point sur mes anticipations macro et le déroulement de mes derniers trades. Trois mouvements sur quatre ont déjà payé, il ne reste plus que le dernier objectif à aller chercher.\n\nJe reste attentif à la réaction du marché sur ces niveaux pour préparer la suite.",
-        "vu": 1798838156.3035448
-      },
-      {
-        "tweet_id": "2139108532628906489",
-        "url": "https://x.com/astronomer_zero/status/2139108532628906489",
-        "image": "https://pbs.twimg.com/media/Ha-j3iIbYAA_JbB?format=jpg&name=orig",
-        "date": "Fri Jan 01 21:16:31 +0000 2027",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "analyse",
-        "resume": "Je rentre au bureau et je constate que le marché continue de chuter comme prévu.\n\nMes objectifs se rapprochent à grands pas, je laisse courir.",
-        "vu": 1798838266.4380527
-      },
-      {
-        "tweet_id": "tg-10436",
-        "url": "https://t.me/AstronomerZero/10436",
-        "image": "",
-        "date": "2027-01-01T21:19:17+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je partage les larmes de joie et de rouge avec la communaute pendant que le marche bouge.\n\nOn encaisse les mouvements du moment ensemble.",
-        "vu": 1798838424.7300649
-      },
-      {
-        "tweet_id": "tg-10440",
-        "url": "https://t.me/AstronomerZero/10440",
-        "image": "",
-        "date": "2027-01-01T22:51:48+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prends mes TP progressivement pour sécuriser mes gains tout en laissant courir le reste de ma position, même si mon objectif final reste les 40k.\n\nJ'ai déjà commencé à encaisser, mais je le fais de manière plus lente que prévu pour maximiser le rendement.",
-        "vu": 1798843963.8147676
-      },
-      {
-        "tweet_id": "tg-10442",
-        "url": "https://t.me/AstronomerZero/10442",
-        "image": "",
-        "date": "2027-01-01T22:52:22+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Psychologiquement, c'est dur parce qu'on s'approche tres pres du premier TP. \n\nJe tiens bon sur mes positions en attendant d'atteindre l'objectif.",
-        "vu": 1798844012.0441842
-      },
-      {
         "tweet_id": "tg-10443",
         "url": "https://t.me/AstronomerZero/10443",
         "image": "",
@@ -2046,12 +1991,67 @@
         "statut": "analyse",
         "resume": "Je maintiens mon plan initial : le marche devrait corriger vers les 40k prochainement.",
         "vu": 1798890532.8165228
+      },
+      {
+        "tweet_id": "tg-10495",
+        "url": "https://t.me/AstronomerZero/10495",
+        "image": "",
+        "date": "2027-01-02T11:49:22+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Pendant que nos trades continuent de payer, je veux juste attirer votre attention quelques secondes pour vous partager un petit projet que j'ai prepare pour vous.\n\nRestez connectes.",
+        "vu": 1798890705.844321
+      },
+      {
+        "tweet_id": "tg-10496",
+        "url": "https://t.me/AstronomerZero/10496",
+        "image": "",
+        "date": "2027-01-02T11:49:52+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je reviens sur mes prévisions concernant le palier des 80k, sans pour autant annoncer de nouveau trade sur le marché pour le moment.\n\nJe fais simplement le point sur la situation actuelle sans prendre de position.",
+        "vu": 1798890713.4373558
+      },
+      {
+        "tweet_id": "tg-10497",
+        "url": "https://t.me/AstronomerZero/10497",
+        "image": "",
+        "date": "2027-01-02T11:50:15+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Le passage des 80k m'a fait realiser l'ampleur que cela prend, tout en restant dans des proportions raisonnables.\n\nC'est une simple reflexion sur l'evolution du marche sans position annoncee.",
+        "vu": 1798890720.7279027
+      },
+      {
+        "tweet_id": "tg-10500",
+        "url": "https://t.me/AstronomerZero/10500",
+        "image": "https://cdn4.telesco.pe/file/k2Kv-XqrPxAxf_8ce1wsnVmyh3EnL_EcRgmMnnVrXKtDAEt8AUbiD-VkcKSVN1ke_8AJJ_hoSpRZWNPBmvdA4gXn8hgUHjVJVyPCME9i8zTCldWO0qZbTYfPMqrUYmNB-kiLhPJ0DeoC80E0CsPD7Nxj5E1SX5X9IIryLe7qsAutOXFgMxG3k7Cr1IojvkmaeIfTEgmxYXTs3krJ4eOmimPAtqJdGG3IGI9opROh15GoTf-EXoTt5mc9bM3U5ACv-rUrPZO0xBLEU9sGGaTZXNFrVHz7NoBFkufp5i7-g5z9rrJlEAixeGtATOk1-qo6Ne_4zPqMuP--PZjHhe-2RQ.jpg",
+        "date": "2027-01-02T11:51:02+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je partage cette compilation des nombreux messages de remerciements et de demandes d'accès privé que je reçois de votre part.\n\nC'est gratifiant de voir que mes partages publics vous aident à progresser et à améliorer vos résultats sur le marché.",
+        "vu": 1798890741.330856
+      },
+      {
+        "tweet_id": "tg-10502",
+        "url": "https://t.me/AstronomerZero/10502",
+        "image": "",
+        "date": "2027-01-02T11:51:34+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je parle rarement de mon groupe de mentorat privé que je garde secret et exclusif, mais c'est là que j'accompends en petit comité.\n\nAucun trade n'est mentionné dans ce message.",
+        "vu": 1798890755.1742425
       }
     ]
   },
   "_horodatages": {
     "apify": 1797512804.0419562,
-    "x_429": 1798889658.895787
+    "x_429": 1798890698.3725262
   },
   "_compteurs": {
     "astronomer_zero@fxtwitter": 21991,
