@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10373",
-      "tg-10375",
-      "2138451945711137007",
       "2138460799329001894",
       "2138486659159343585",
       "2138549113461338117",
@@ -200,12 +197,12 @@
       "tg-10484",
       "tg-10485",
       "tg-10486",
-      "tg-10487"
+      "tg-10487",
+      "tg-10488",
+      "tg-10489",
+      "tg-10490"
     ],
     "empreintes": [
-      "txt:c72f54b8f8f8ed7f",
-      "txt:896ed24ba098cb02",
-      "txt:e9c1777e16b3a5b3",
       "img:Ha08Me_aEAA5Zi_",
       "img:Ha1Aj2gaEAAe-tJ",
       "txt:ad80822212032a0f",
@@ -402,7 +399,10 @@
       "txt:e86e76673b61bf93",
       "txt:13baa8a0abc6642c",
       "txt:bf180acd39b1a55d",
-      "txt:890f8ea3f5ee9efa"
+      "txt:890f8ea3f5ee9efa",
+      "txt:9303d1a1358fdc1a",
+      "txt:91bd3879d1b1bd50",
+      "txt:11288eea42783c79"
     ],
     "trades": [
       {
@@ -1608,28 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10428",
-        "url": "https://t.me/AstronomerZero/10428",
-        "image": "",
-        "date": "2027-01-01T15:45:29+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je conseille de vous limiter a quelques actifs que vous connaissez parfaitement plutot que de vous eparpiller sur des centaines.\n\nLa specialisation reste la cle pour eviter les erreurs.",
-        "vu": 1798818406.9262831
-      },
-      {
-        "tweet_id": "tg-10430",
-        "url": "https://t.me/AstronomerZero/10430",
-        "image": "",
-        "date": "2027-01-01T15:46:26+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "J'accorde la priorite aux charts pour anticiper les mouvements de prix.\n\nAnalyser la liquidite rend le trading bien plus interessant.",
-        "vu": 1798818467.485071
-      },
-      {
         "tweet_id": "2139107459327500790",
         "url": "https://x.com/astronomer_zero/status/2139107459327500790",
         "image": "",
@@ -2046,6 +2024,28 @@
         "statut": "analyse",
         "resume": "Je savoure ce mouvement de marché en tendance et la vitesse à laquelle tout se met en place. C'est un plaisir de vous faire vivre cette évolution.\n\nRestez concentrés pour la suite.",
         "vu": 1798890474.4871309
+      },
+      {
+        "tweet_id": "tg-10489",
+        "url": "https://t.me/AstronomerZero/10489",
+        "image": "",
+        "date": "2027-01-02T11:47:21+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je fais le bilan de mes récents trades en réussissant mes shorts puis mes longs.\n\nJe m'attends maintenant à un gros rebond vers les 51k.",
+        "vu": 1798890524.263075
+      },
+      {
+        "tweet_id": "tg-10490",
+        "url": "https://t.me/AstronomerZero/10490",
+        "image": "",
+        "date": "2027-01-02T11:47:30+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je maintiens mon plan initial : le marche devrait corriger vers les 40k prochainement.",
+        "vu": 1798890532.8165228
       }
     ]
   },
