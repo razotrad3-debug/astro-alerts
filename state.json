@@ -1,10 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10355",
-      "tg-10356",
-      "2138432031537369172",
-      "2138436720077238672",
       "tg-10358",
       "tg-10359",
       "tg-10360",
@@ -200,13 +196,13 @@
       "tg-10465",
       "tg-10466",
       "tg-10467",
-      "tg-10468"
+      "tg-10468",
+      "tg-10469",
+      "tg-10470",
+      "tg-10471",
+      "tg-10472"
     ],
     "empreintes": [
-      "img:Ha0gj4jbEAAJlF3",
-      "txt:ccde6aea58553283",
-      "txt:067722b12fe1f65d",
-      "txt:6ec8fa6d6be66bc7",
       "txt:0925120b9881a5ab",
       "txt:723d1437e658a5c0",
       "txt:497845bd0acb1aa7",
@@ -402,7 +398,11 @@
       "txt:9cfa0bffebe6fb2c",
       "txt:496d0654007eedeb",
       "txt:4da28c8e87b21956",
-      "txt:3a890b5d66061302"
+      "txt:3a890b5d66061302",
+      "txt:b80ae3011896e601",
+      "txt:465c44bb648f2e88",
+      "txt:e3b2e5d269119845",
+      "txt:8a564bd998694ff4"
     ],
     "trades": [
       {
@@ -1608,50 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2138908345058857002",
-        "url": "https://x.com/astronomer_zero/status/2138908345058857002",
-        "image": "https://pbs.twimg.com/media/Ha7oxMQbkAA0HGu?format=jpg&name=orig",
-        "date": "Fri Jan 01 08:01:03 +0000 2027",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je célèbre aujourd'hui le cap des 80k abonnés.\n\nJe suis parti pour documenter mon parcours, mais j'ai finalement trouvé une grande satisfaction à partager ma vision du marché et à aider la communauté à progresser.\n\nMerci à tous pour votre soutien et votre enthousiasme au quotidien.",
-        "vu": 1798790489.5826352
-      },
-      {
-        "tweet_id": "tg-10402",
-        "url": "https://t.me/AstronomerZero/10402",
-        "image": "",
-        "date": "2027-01-01T08:01:29+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je m'excuse pour mon retard sur ces commentaires et je constate que le marché a déjà dépassé les 70k sans moi.",
-        "vu": 1798790555.173677
-      },
-      {
-        "tweet_id": "tg-10406",
-        "url": "https://t.me/AstronomerZero/10406",
-        "image": "",
-        "date": "2027-01-01T08:03:56+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je remercie ma communaute pour leur soutien.\n\nJe continue l'aventure.",
-        "vu": 1798790683.7820945
-      },
-      {
-        "tweet_id": "tg-10408",
-        "url": "https://t.me/AstronomerZero/10408",
-        "image": "",
-        "date": "2027-01-01T08:06:17+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je mets de côté les partages et les analyses pour me concentrer uniquement sur le trading et l'exécution pure.",
-        "vu": 1798790845.2779055
-      },
-      {
         "tweet_id": "tg-10409",
         "url": "https://t.me/AstronomerZero/10409",
         "image": "",
@@ -2046,6 +2002,50 @@
         "statut": "analyse",
         "resume": "Je constate que depuis trois ans, de plus en plus de traders, qu'ils soient petits ou gros, commencent enfin à partager leurs historiques de trades réels.",
         "vu": 1798880975.8123264
+      },
+      {
+        "tweet_id": "tg-10469",
+        "url": "https://t.me/AstronomerZero/10469",
+        "image": "",
+        "date": "2027-01-02T09:08:54+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Le trading est un apprentissage constant et aucun parcours n'est linéaire.\n\nObserver et suivre d'autres traders reste toujours extrêmement instructif, même sans chercher forcément la perfection.",
+        "vu": 1798881056.3673277
+      },
+      {
+        "tweet_id": "tg-10470",
+        "url": "https://t.me/AstronomerZero/10470",
+        "image": "",
+        "date": "2027-01-02T09:09:22+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je constate que les prédictions des autres traders se réalisent souvent, mais que leurs trades concrets ne semblent pas suivre la même réussite.",
+        "vu": 1798881065.0068705
+      },
+      {
+        "tweet_id": "tg-10471",
+        "url": "https://t.me/AstronomerZero/10471",
+        "image": "",
+        "date": "2027-01-02T09:09:49+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Avoir un bon plan ne suffit pas pour gagner, il faut un plan précis et actionnable.\n\nC'est la rigueur dans l'exécution qui fait la différence sur les marchés.",
+        "vu": 1798881072.6928244
+      },
+      {
+        "tweet_id": "tg-10472",
+        "url": "https://t.me/AstronomerZero/10472",
+        "image": "",
+        "date": "2027-01-02T09:10:29+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je vous accompagne à nouveau à travers les marchés jusqu'en 2027, avec encore plus de transparence, d'explications et une meilleure stratégie.\n\nRestez connectés pour suivre mes analyses.",
+        "vu": 1798881080.3791678
       }
     ]
   },
