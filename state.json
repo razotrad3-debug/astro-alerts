@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10353",
       "tg-10355",
       "tg-10356",
       "2138432031537369172",
@@ -200,10 +199,10 @@
       "tg-10464",
       "tg-10465",
       "tg-10466",
-      "tg-10467"
+      "tg-10467",
+      "tg-10468"
     ],
     "empreintes": [
-      "txt:50011c3b018c9727",
       "img:Ha0gj4jbEAAJlF3",
       "txt:ccde6aea58553283",
       "txt:067722b12fe1f65d",
@@ -402,7 +401,8 @@
       "txt:8011e51a5767a780",
       "txt:9cfa0bffebe6fb2c",
       "txt:496d0654007eedeb",
-      "txt:4da28c8e87b21956"
+      "txt:4da28c8e87b21956",
+      "txt:3a890b5d66061302"
     ],
     "trades": [
       {
@@ -1608,17 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10401",
-        "url": "https://t.me/AstronomerZero/10401",
-        "image": "",
-        "date": "2027-01-01T08:01:15+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "On vient de franchir la barre des 80k.\n\nLe marché continue sa progression sans s'arrêter en route.",
-        "vu": 1798790481.098353
-      },
-      {
         "tweet_id": "2138908345058857002",
         "url": "https://x.com/astronomer_zero/status/2138908345058857002",
         "image": "https://pbs.twimg.com/media/Ha7oxMQbkAA0HGu?format=jpg&name=orig",
@@ -2046,6 +2035,17 @@
         "statut": "analyse",
         "resume": "Je pousse un coup de gueule contre ceux qui affichent des captures de leurs trades en faisant croire que c'est simple, sans jamais prouver une quelconque régularité.\n\nMontrer ses victoires ne vaut rien s'il n'y a pas de constance derrière.",
         "vu": 1798880859.1132812
+      },
+      {
+        "tweet_id": "tg-10468",
+        "url": "https://t.me/AstronomerZero/10468",
+        "image": "",
+        "date": "2027-01-02T09:08:35+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je constate que depuis trois ans, de plus en plus de traders, qu'ils soient petits ou gros, commencent enfin à partager leurs historiques de trades réels.",
+        "vu": 1798880975.8123264
       }
     ]
   },
