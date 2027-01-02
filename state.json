@@ -1,14 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1933000437374071290",
-      "1933136701565919601",
-      "1933667783700836610",
-      "1934229106440458509",
-      "1935150100088766935",
-      "1943447683483816025",
-      "1945600334812111107",
-      "1947540261271420998",
       "1948397797633564896",
       "1951417950113767840",
       "1951715673694159247",
@@ -200,16 +192,17 @@
       "tg-10512",
       "tg-10513",
       "tg-10515",
-      "tg-10516"
+      "tg-10516",
+      "2138549113461338117",
+      "tg-10517",
+      "tg-10518",
+      "tg-10519",
+      "tg-10520",
+      "tg-10521",
+      "tg-10522",
+      "2139331072966209748"
     ],
     "empreintes": [
-      "txt:1700be5a969d6de8",
-      "txt:2622f11c3787bd71",
-      "img:Ha3DB5Va0AAjua7",
-      "txt:9615744143c9ab1c",
-      "txt:0638374f4cda8fb2",
-      "img:GNnuoZla0AANHHC",
-      "img:GcLRM-ba0AAnvYQ",
       "img:Gj5vuugb0AAnlcR",
       "img:GkBp0yeaAAI5xyb",
       "img:Glu0v0aa0AAvQ4m",
@@ -402,7 +395,14 @@
       "txt:23fa6df40bb29dfe",
       "txt:f4ad304723c712cd",
       "txt:f38bcc02bcf2cddb",
-      "txt:6351da05e80dd88f"
+      "txt:6351da05e80dd88f",
+      "img:Ha2nDBmaQAEhtji",
+      "txt:d8b3fbd6a03501fb",
+      "txt:673ba54c81dfee70",
+      "txt:675cfae640a67dbb",
+      "txt:2dcce00477c12458",
+      "txt:efbaa36914e60e18",
+      "img:HbBTx4JaUAAg3HE"
     ],
     "trades": [
       {
@@ -1608,39 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2139285402385285565",
-        "url": "https://x.com/astronomer_zero/status/2139285402385285565",
-        "image": "",
-        "date": "Sat Jan 02 08:59:20 +0000 2027",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prends le temps de partager ma vision pour les annees a venir et l'importance de maitriser les mouvements intermediaires du marche plutot que de se reposer uniquement sur de l'investissement passif.\n\nMa technique de liquidite en HTF porte ses fruits, et j'ai hate d'exploiter toutes les opportunites que cette approche va continuer de m'offrir.\n\nSavoir naviguer dans la finance est une competence essentielle pour eviter de devenir la liquidite des institutions.",
-        "vu": 1798880483.1433904
-      },
-      {
-        "tweet_id": "tg-10459",
-        "url": "https://t.me/AstronomerZero/10459",
-        "image": "",
-        "date": "2027-01-02T09:02:59+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "On me traite parfois de market maker et on remet en cause mes motivations sur ces réseaux, comme si je cherchais à liquider qui que ce soit. \n\nCe genre de reproche n'a aucun sens, je partage simplement ma vision et mes trades en toute transparence.",
-        "vu": 1798880675.0187662
-      },
-      {
-        "tweet_id": "tg-10460",
-        "url": "https://t.me/AstronomerZero/10460",
-        "image": "",
-        "date": "2027-01-02T09:03:31+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Le marché fonctionne souvent de manière ironique. Quand les gens voient quelqu'un réussir, ils cherchent à le faire tomber. C'est exactement ce que font les market makers lorsqu'ils repèrent un bon trader : ils cherchent d'abord à chasser son stop.",
-        "vu": 1798880683.5438473
-      },
-      {
         "tweet_id": "tg-10461",
         "url": "https://t.me/AstronomerZero/10461",
         "image": "",
@@ -2046,6 +2013,39 @@
         "statut": "analyse",
         "resume": "Je ferme définitivement ce chapitre et je ne rouvrirai plus rien au-delà. J'ai partagé l'intégralité de mon cadre de trading institutionnel, c'est la dernière pièce du puzzle.\n\nIl n'y aura plus de nouvelles analyses ou de partages de positions à l'avenir.",
         "vu": 1798891176.7522337
+      },
+      {
+        "tweet_id": "tg-10521",
+        "url": "https://t.me/AstronomerZero/10521",
+        "image": "",
+        "date": "2027-01-02T12:00:54+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je préviens tout le monde 24 heures à l'avance avant mon prochain mouvement sur le marché.\n\nRestez à l'écoute pour la suite.",
+        "vu": 1798891310.0931597
+      },
+      {
+        "tweet_id": "tg-10522",
+        "url": "https://t.me/AstronomerZero/10522",
+        "image": "",
+        "date": "2027-01-02T12:01:00+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je préviens à l'avance sans donner trop de détails pour éviter que trop de battage médiatique ne se construise autour du mouvement.\n\nJe préfère garder les choses discrètes avant d'exécuter mon plan.",
+        "vu": 1798891317.732732
+      },
+      {
+        "tweet_id": "2139331072966209748",
+        "url": "https://x.com/astronomer_zero/status/2139331072966209748",
+        "image": "https://pbs.twimg.com/media/HbBTx4JaUAAg3HE?format=jpg&name=orig",
+        "date": "Sat Jan 02 12:00:49 +0000 2027",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "J'ouvre les portes de mon groupe de mentorat pour une toute derniere fois ce dimanche, suite aux nombreuses demandes que j'ai recues. C'est l'ultime opportunite de rejoindre le programme a vie avant de fermer definitivement les inscriptions.\n\nLe prix reste fixe a 422 USDT pour preserver les standards de qualite et l'engagement de la communaute. Ce cadre partage l'integralite de mes methodes d'entree, de gestion du risque et de suivi des liquidites.",
+        "vu": 1798891325.700355
       }
     ]
   },
