@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10343",
       "tg-10344",
       "tg-10345",
       "tg-10346",
@@ -200,10 +199,10 @@
       "tg-10455",
       "tg-10457",
       "2139219739927056892",
-      "tg-10458"
+      "tg-10458",
+      "2139285402385285565"
     ],
     "empreintes": [
-      "txt:895d15e942dddcff",
       "img:Hau9gXVakAAF_iD",
       "txt:e798f63148343547",
       "txt:fbaa5241bca49f03",
@@ -402,7 +401,8 @@
       "txt:f5167ef08a0e6b6c",
       "txt:6912f06e6f4735f6",
       "img:HbAI9isbUAApu7M",
-      "txt:1263eb124504138d"
+      "txt:1263eb124504138d",
+      "txt:2bc0a55bb85055f3"
     ],
     "trades": [
       {
@@ -1608,17 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2138731326069215705",
-        "url": "https://x.com/astronomer_zero/status/2138731326069215705",
-        "image": "",
-        "date": "Thu Dec 31 20:17:38 +0000 2026",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prends le temps de remercier ma communauté pour son soutien indéfectible dans cette aventure en live. \n\nMon objectif reste d'expliquer comment fonctionne la dynamique des marchés et de partager mes compétences avec vous tous.\n\nMalgré les difficultés personnelles rencontrées en chemin, je ne regrette rien et je continue d'avancer avec vous.",
-        "vu": 1798748274.594479
-      },
-      {
         "tweet_id": "2138743949695295522",
         "url": "https://x.com/astronomer_zero/status/2138743949695295522",
         "image": "",
@@ -2046,6 +2035,17 @@
         "statut": "analyse",
         "resume": "Mes petites souris ont bien bossé et ont sécurisé deux charges de fromage, mais le chemin du retour est encore long.\n\nOn a fait 45% du trajet sur ce mouvement, la route continue tranquillement avant la suite.",
         "vu": 1798864799.121013
+      },
+      {
+        "tweet_id": "2139285402385285565",
+        "url": "https://x.com/astronomer_zero/status/2139285402385285565",
+        "image": "",
+        "date": "Sat Jan 02 08:59:20 +0000 2027",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prends le temps de partager ma vision pour les annees a venir et l'importance de maitriser les mouvements intermediaires du marche plutot que de se reposer uniquement sur de l'investissement passif.\n\nMa technique de liquidite en HTF porte ses fruits, et j'ai hate d'exploiter toutes les opportunites que cette approche va continuer de m'offrir.\n\nSavoir naviguer dans la finance est une competence essentielle pour eviter de devenir la liquidite des institutions.",
+        "vu": 1798880483.1433904
       }
     ]
   },
