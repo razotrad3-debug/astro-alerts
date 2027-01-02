@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1908757460212736280",
-      "1910202783560843602",
-      "2138593440200020042",
       "1913749381477728764",
       "1917160471230321012",
       "1933000437374071290",
@@ -200,12 +197,12 @@
       "tg-10507",
       "tg-10508",
       "tg-10509",
-      "tg-10510"
+      "tg-10510",
+      "tg-10511",
+      "tg-10512",
+      "tg-10513"
     ],
     "empreintes": [
-      "img:Ha2nDBmaQAEhtji",
-      "txt:dbe0a68ee4603a17",
-      "txt:6dcbd65ee7771ec9",
       "txt:14546e672a814358",
       "img:Ha23kL1aUAAfujP",
       "txt:1700be5a969d6de8",
@@ -402,7 +399,10 @@
       "txt:b530d4a56dc8e220",
       "txt:908829eac8e40db5",
       "txt:2d41e805ea860bbe",
-      "txt:0735df8915987841"
+      "txt:0735df8915987841",
+      "txt:53abd83f539f4042",
+      "txt:23fa6df40bb29dfe",
+      "txt:f4ad304723c712cd"
     ],
     "trades": [
       {
@@ -1608,28 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10452",
-        "url": "https://t.me/AstronomerZero/10452",
-        "image": "",
-        "date": "2027-01-01T23:45:45+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "J'évoque un scénario majeur sur le marché avec ce niveau des 40k qui pourrait transformer la situation en un gros trade gagnant. \n\nIl s'agit d'une simple projection de prix sans position ouverte pour l'instant.",
-        "vu": 1798847197.0678833
-      },
-      {
-        "tweet_id": "tg-10454",
-        "url": "https://t.me/AstronomerZero/10454",
-        "image": "https://cdn4.telesco.pe/file/EhkcoL_NzeQqBwpgZPci9Mob0ZrRRhscbyb8t3QQsRPc6UQevEYIIAezegQPYquA_EWhXWMBZp250xhXmFjS8hL8h1otJ-XEbvG5AxjmlGBhfN1DZdoIfzuNk4q5Zi3wvt6BlX6tJwfEO5gmn6b0vPSKZew1HocHkcXO3i4q2dHFHvlViO5CxfTzF3BKApdTvw3sV3GTUJcCu1IaL6VEeWLXkBEYqXLGkXpTQAWsmIsIm6LTUHDrTgJ6JoyPG4v9VEUGajWuuQ3O-DqF-2yt_KoAWc5aLsqZk9Bzlgob8rrKfwes4P9jpz-UX08-8rwKSVur9zeF0sDL8inX9et_fw.jpg",
-        "date": "2027-01-02T00:26:26+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je partage une analyse graphique de long terme avec mes projections de mouvements à venir.\n\nJe reste attentif aux zones clés pour anticiper les retournements de tendance.",
-        "vu": 1798849670.1830285
-      },
-      {
         "tweet_id": "tg-10455",
         "url": "https://t.me/AstronomerZero/10455",
         "image": "",
@@ -2046,6 +2024,28 @@
         "statut": "analyse",
         "resume": "Je célèbre le cap des 80 000 abonnés et je souhaite offrir une dernière chance à ceux qui ont manqué le lancement initial de me rejoindre avant d'atteindre les 100 000.",
         "vu": 1798891050.717173
+      },
+      {
+        "tweet_id": "tg-10511",
+        "url": "https://t.me/AstronomerZero/10511",
+        "image": "",
+        "date": "2027-01-02T11:57:14+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je partage un cadre de travail qui contient tout ce dont vous avez besoin pour compléter mes publications publiques.\n\nServez-vous-en pour affiner votre lecture du marché.",
+        "vu": 1798891137.8253715
+      },
+      {
+        "tweet_id": "tg-10512",
+        "url": "https://t.me/AstronomerZero/10512",
+        "image": "",
+        "date": "2027-01-02T11:57:33+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je partage en detail ma methodologie pour trouver mes entrees, gerer mes TP et suivre mes trades. \n\nJ'explique comment je surveille la liquidite et comment je vois mes positions jusqu'au bout.",
+        "vu": 1798891145.686431
       }
     ]
   },
