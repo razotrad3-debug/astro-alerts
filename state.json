@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10340",
-      "tg-10341",
       "tg-10342",
       "tg-10343",
       "tg-10344",
@@ -200,10 +198,11 @@
       "tg-10452",
       "tg-10453",
       "tg-10454",
-      "tg-10455"
+      "tg-10455",
+      "tg-10457",
+      "2139219739927056892"
     ],
     "empreintes": [
-      "txt:a76ee6f741b59ded",
       "img:HasKUVvasAAsl1E",
       "txt:895d15e942dddcff",
       "img:Hau9gXVakAAF_iD",
@@ -402,7 +401,8 @@
       "txt:522bc7f6e5f3fbcd",
       "txt:934916c853568bcf",
       "txt:f5167ef08a0e6b6c",
-      "txt:6912f06e6f4735f6"
+      "txt:6912f06e6f4735f6",
+      "img:HbAI9isbUAApu7M"
     ],
     "trades": [
       {
@@ -1608,17 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10391",
-        "url": "https://t.me/AstronomerZero/10391",
-        "image": "",
-        "date": "2026-12-31T19:58:40+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je souligne ma série de six wins d'affilée partagés en direct, pour illustrer la fiabilité de mes analyses.\n\nJe rappelle que mes trades sont pris et annoncés en temps réel.",
-        "vu": 1798747217.2433844
-      },
-      {
         "tweet_id": "2138731326069215705",
         "url": "https://x.com/astronomer_zero/status/2138731326069215705",
         "image": "",
@@ -2046,6 +2035,17 @@
         "statut": "analyse",
         "resume": "J'analyse le graphique journalier qui approche rapidement d'une zone importante. Je surveille ce gros niveau de liquidité sous les 40k.",
         "vu": 1798849678.5523956
+      },
+      {
+        "tweet_id": "2139219739927056892",
+        "url": "https://x.com/astronomer_zero/status/2139219739927056892",
+        "image": "https://pbs.twimg.com/media/HbAI9isbUAApu7M.jpg?name=orig",
+        "date": "2027-01-02T04:38:39+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Mes petites souris ont bien bossé et ont sécurisé deux charges de fromage, mais le chemin du retour est encore long.\n\nOn a fait 45% du trajet sur ce mouvement, la route continue tranquillement avant la suite.",
+        "vu": 1798864799.121013
       }
     ]
   },
