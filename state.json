@@ -1,10 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1856280432620515734",
-      "1891084337778745686",
-      "1891652214328082847",
-      "1899317290681925730",
       "1906605081711296939",
       "1908757460212736280",
       "1910202783560843602",
@@ -200,12 +196,13 @@
       "tg-10502",
       "tg-10503",
       "tg-10504",
-      "tg-10505"
+      "tg-10505",
+      "tg-10506",
+      "tg-10507",
+      "tg-10508",
+      "tg-10509"
     ],
     "empreintes": [
-      "txt:b4a5432af1059096",
-      "img:Ha1Lx6KbwAAzDVz",
-      "txt:37ee876a087f8cd3",
       "img:Ha1tvU3bUAADuNH",
       "img:Ha2nDBmaQAEhtji",
       "txt:dbe0a68ee4603a17",
@@ -402,7 +399,10 @@
       "txt:3bd99fc1cc2c937d",
       "txt:2a7e9fbca1fe1f11",
       "txt:f6e049a63ce939ef",
-      "txt:2fed72a465f56aa9"
+      "txt:2fed72a465f56aa9",
+      "txt:b530d4a56dc8e220",
+      "txt:908829eac8e40db5",
+      "txt:2d41e805ea860bbe"
     ],
     "trades": [
       {
@@ -1608,39 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10444",
-        "url": "https://t.me/AstronomerZero/10444",
-        "image": "",
-        "date": "2027-01-01T22:53:40+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Psychologiquement, la meilleure chose a faire est de tenir et d'attendre. Je surveille la force d'un potentiel rebond local qui pourrais initier une phase de range avant la suite des mouvements.",
-        "vu": 1798844087.8457673
-      },
-      {
-        "tweet_id": "tg-10445",
-        "url": "https://t.me/AstronomerZero/10445",
-        "image": "",
-        "date": "2027-01-01T22:54:20+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je discute de ma gestion des take-profits lors d'un retest local vers les 47.2k.\n\nJe prefere sortir legerement en avance pour securiser mes gains sur le mouvement.",
-        "vu": 1798844148.4935882
-      },
-      {
-        "tweet_id": "tg-10446",
-        "url": "https://t.me/AstronomerZero/10446",
-        "image": "",
-        "date": "2027-01-01T22:54:50+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je partage les differents elements que j'analyse en utilisant mon systeme de trading de reference avant de prendre une position.\n\nC'est la methode que j'applique pour chaque trade.",
-        "vu": 1798844158.4276981
-      },
-      {
         "tweet_id": "tg-10451",
         "url": "https://t.me/AstronomerZero/10451",
         "image": "",
@@ -2046,6 +2013,39 @@
         "statut": "analyse",
         "resume": "Je prends un moment pour parler de ma plus grande fierté, le développement de mon cadre institutionnel et d'order flow au cours des derniers mois.\n\nCe travail représente une étape majeure dans mon approche des marchés.",
         "vu": 1798890788.7860672
+      },
+      {
+        "tweet_id": "tg-10506",
+        "url": "https://t.me/AstronomerZero/10506",
+        "image": "",
+        "date": "2027-01-02T11:54:02+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je fais la promotion de mon espace de mentorat où je partage mes outils, mes stratégies et ma méthodologie de trading pour former des traders précis.",
+        "vu": 1798890962.4372487
+      },
+      {
+        "tweet_id": "tg-10507",
+        "url": "https://t.me/AstronomerZero/10507",
+        "image": "",
+        "date": "2027-01-02T11:54:30+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "J'ai réalisé une manipulation risquée suite à vos demandes, après avoir validé le processus auprès de mes mentors.\n\nGrâce à mon système et à des efforts constants, j'ai réussi à tout contenir sans aucun problème.",
+        "vu": 1798890969.992597
+      },
+      {
+        "tweet_id": "tg-10509",
+        "url": "https://t.me/AstronomerZero/10509",
+        "image": "",
+        "date": "2027-01-02T11:54:41+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je poste une simple remarque sans lien avec un trade ou une position en cours.",
+        "vu": 1798890983.1376998
       }
     ]
   },
