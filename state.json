@@ -1,10 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10360",
-      "tg-10361",
-      "tg-10362",
-      "tg-10363",
       "tg-10364",
       "tg-10365",
       "tg-10366",
@@ -200,13 +196,13 @@
       "tg-10471",
       "tg-10472",
       "tg-10473",
-      "tg-10474"
+      "tg-10474",
+      "tg-10475",
+      "tg-10476",
+      "tg-10477",
+      "tg-10479"
     ],
     "empreintes": [
-      "txt:497845bd0acb1aa7",
-      "txt:c6d3e40433aa3087",
-      "txt:6d22342934334f88",
-      "txt:b49c4ae9bf0bee4f",
       "txt:01e1612b253b2e34",
       "txt:4e95703f9aa349a7",
       "txt:97c35e46df9e810f",
@@ -402,7 +398,11 @@
       "txt:e3b2e5d269119845",
       "txt:8a564bd998694ff4",
       "txt:447da2e630e3b338",
-      "txt:9844388f00e1ef2e"
+      "txt:9844388f00e1ef2e",
+      "txt:f782cee0a3d5a38b",
+      "txt:7eb337f1c0f758d3",
+      "txt:f1af2b4445101d1c",
+      "txt:36527be9370cd9ab"
     ],
     "trades": [
       {
@@ -1608,39 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10411",
-        "url": "https://t.me/AstronomerZero/10411",
-        "image": "",
-        "date": "2027-01-01T08:14:15+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je partage ma philosophie sur le trading et la nature des marchés. Pour moi, le trading est une opportunité de redistribuer la richesse des acteurs les plus fortunés.",
-        "vu": 1798791358.190949
-      },
-      {
-        "tweet_id": "tg-10414",
-        "url": "https://t.me/AstronomerZero/10414",
-        "image": "",
-        "date": "2027-01-01T10:58:10+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je constate la clôture de la bougie hebdomadaire, mensuelle et annuelle sur le marché.\n\nC'est un moment charnière pour analyser les nouvelles structures de prix.",
-        "vu": 1798801166.2925675
-      },
-      {
-        "tweet_id": "tg-10418",
-        "url": "https://t.me/AstronomerZero/10418",
-        "image": "",
-        "date": "2027-01-01T10:58:46+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je partage mon véritable historique de trading, sans artifice. Vous avez pu suivre chaque mouvement en direct.\n\nC'est la preuve de mes performances réelles sur le marché.",
-        "vu": 1798801237.0698783
-      },
-      {
         "tweet_id": "tg-10419",
         "url": "https://t.me/AstronomerZero/10419",
         "image": "",
@@ -2046,6 +2013,39 @@
         "statut": "analyse",
         "resume": "Je regarde deja tres loin en avant en imaginant ce que sera le marche en 2027. Les investisseurs vont souffrir face a l'inflation, mais les traders vont se regaler avec de gros mouvements de prix.",
         "vu": 1798881158.318581
+      },
+      {
+        "tweet_id": "tg-10475",
+        "url": "https://t.me/AstronomerZero/10475",
+        "image": "",
+        "date": "2027-01-02T09:12:57+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Le trading est un métier qui demande un apprentissage rigoureux et un mentorat de qualité. Tous les traders performants que je connais ont bénéficié d'un accompagnement exceptionnel pour progresser.",
+        "vu": 1798881274.93623
+      },
+      {
+        "tweet_id": "tg-10477",
+        "url": "https://t.me/AstronomerZero/10477",
+        "image": "",
+        "date": "2027-01-02T09:13:55+00:00",
+        "ticker": "BTC",
+        "sens": "short",
+        "statut": "analyse",
+        "resume": "Je commente mon short ouvert sur le mouvement baissier depuis les 51k vers les 40k. Une bonne partie du mouvement est dejà jouée.\n\nLe marché montre bien le sérieux des attentes après avoir enchaîné les derniers retournements.",
+        "vu": 1798881288.5046852
+      },
+      {
+        "tweet_id": "tg-10479",
+        "url": "https://t.me/AstronomerZero/10479",
+        "image": "",
+        "date": "2027-01-02T09:14:05+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je pose les bases pour les annees a venir et prepare la suite des mouvements de fond sur le marche.",
+        "vu": 1798881295.681196
       }
     ]
   },
