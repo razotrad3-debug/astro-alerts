@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1913749381477728764",
-      "1917160471230321012",
       "1933000437374071290",
       "1933136701565919601",
       "1933667783700836610",
@@ -200,11 +198,11 @@
       "tg-10510",
       "tg-10511",
       "tg-10512",
-      "tg-10513"
+      "tg-10513",
+      "tg-10515",
+      "tg-10516"
     ],
     "empreintes": [
-      "txt:14546e672a814358",
-      "img:Ha23kL1aUAAfujP",
       "txt:1700be5a969d6de8",
       "txt:2622f11c3787bd71",
       "img:Ha3DB5Va0AAjua7",
@@ -402,7 +400,9 @@
       "txt:0735df8915987841",
       "txt:53abd83f539f4042",
       "txt:23fa6df40bb29dfe",
-      "txt:f4ad304723c712cd"
+      "txt:f4ad304723c712cd",
+      "txt:f38bcc02bcf2cddb",
+      "txt:6351da05e80dd88f"
     ],
     "trades": [
       {
@@ -1608,28 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10455",
-        "url": "https://t.me/AstronomerZero/10455",
-        "image": "",
-        "date": "2027-01-02T00:26:48+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "J'analyse le graphique journalier qui approche rapidement d'une zone importante. Je surveille ce gros niveau de liquidité sous les 40k.",
-        "vu": 1798849678.5523956
-      },
-      {
-        "tweet_id": "2139219739927056892",
-        "url": "https://x.com/astronomer_zero/status/2139219739927056892",
-        "image": "https://pbs.twimg.com/media/HbAI9isbUAApu7M.jpg?name=orig",
-        "date": "2027-01-02T04:38:39+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Mes petites souris ont bien bossé et ont sécurisé deux charges de fromage, mais le chemin du retour est encore long.\n\nOn a fait 45% du trajet sur ce mouvement, la route continue tranquillement avant la suite.",
-        "vu": 1798864799.121013
-      },
-      {
         "tweet_id": "2139285402385285565",
         "url": "https://x.com/astronomer_zero/status/2139285402385285565",
         "image": "",
@@ -2046,6 +2024,28 @@
         "statut": "analyse",
         "resume": "Je partage en detail ma methodologie pour trouver mes entrees, gerer mes TP et suivre mes trades. \n\nJ'explique comment je surveille la liquidite et comment je vois mes positions jusqu'au bout.",
         "vu": 1798891145.686431
+      },
+      {
+        "tweet_id": "tg-10515",
+        "url": "https://t.me/AstronomerZero/10515",
+        "image": "",
+        "date": "2027-01-02T11:58:42+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je m'exprime sur un sujet personnel qui me tient particulièrement à cœur, en insistant sur le sens des mots que j'emploie.\n\nAucun trade n'est en cours pour le moment.",
+        "vu": 1798891169.099678
+      },
+      {
+        "tweet_id": "tg-10516",
+        "url": "https://t.me/AstronomerZero/10516",
+        "image": "",
+        "date": "2027-01-02T11:59:17+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je ferme définitivement ce chapitre et je ne rouvrirai plus rien au-delà. J'ai partagé l'intégralité de mon cadre de trading institutionnel, c'est la dernière pièce du puzzle.\n\nIl n'y aura plus de nouvelles analyses ou de partages de positions à l'avenir.",
+        "vu": 1798891176.7522337
       }
     ]
   },
