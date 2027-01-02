@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10358",
-      "tg-10359",
       "tg-10360",
       "tg-10361",
       "tg-10362",
@@ -200,11 +198,11 @@
       "tg-10469",
       "tg-10470",
       "tg-10471",
-      "tg-10472"
+      "tg-10472",
+      "tg-10473",
+      "tg-10474"
     ],
     "empreintes": [
-      "txt:0925120b9881a5ab",
-      "txt:723d1437e658a5c0",
       "txt:497845bd0acb1aa7",
       "txt:c6d3e40433aa3087",
       "txt:6d22342934334f88",
@@ -402,7 +400,9 @@
       "txt:b80ae3011896e601",
       "txt:465c44bb648f2e88",
       "txt:e3b2e5d269119845",
-      "txt:8a564bd998694ff4"
+      "txt:8a564bd998694ff4",
+      "txt:447da2e630e3b338",
+      "txt:9844388f00e1ef2e"
     ],
     "trades": [
       {
@@ -1608,17 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10409",
-        "url": "https://t.me/AstronomerZero/10409",
-        "image": "",
-        "date": "2027-01-01T08:07:23+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prends l'habitude de relire mes messages avant de les publier pour éviter d'avoir à les modifier ensuite.\n\nC'est plus propre et ça évite les frustrations avec la gestion des éditions sur X.",
-        "vu": 1798790913.5486665
-      },
-      {
         "tweet_id": "tg-10411",
         "url": "https://t.me/AstronomerZero/10411",
         "image": "",
@@ -2046,6 +2035,17 @@
         "statut": "analyse",
         "resume": "Je vous accompagne à nouveau à travers les marchés jusqu'en 2027, avec encore plus de transparence, d'explications et une meilleure stratégie.\n\nRestez connectés pour suivre mes analyses.",
         "vu": 1798881080.3791678
+      },
+      {
+        "tweet_id": "tg-10473",
+        "url": "https://t.me/AstronomerZero/10473",
+        "image": "",
+        "date": "2027-01-02T09:11:14+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je regarde deja tres loin en avant en imaginant ce que sera le marche en 2027. Les investisseurs vont souffrir face a l'inflation, mais les traders vont se regaler avec de gros mouvements de prix.",
+        "vu": 1798881158.318581
       }
     ]
   },
