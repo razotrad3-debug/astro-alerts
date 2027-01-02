@@ -1,10 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10368",
-      "tg-10369",
-      "tg-10370",
-      "tg-10372",
       "tg-10373",
       "tg-10375",
       "2138451945711137007",
@@ -200,12 +196,13 @@
       "2139309064236790000",
       "tg-10480",
       "tg-10482",
-      "tg-10483"
+      "tg-10483",
+      "tg-10484",
+      "tg-10485",
+      "tg-10486",
+      "tg-10487"
     ],
     "empreintes": [
-      "img:Ha04cxzaIAAoDpS",
-      "txt:5f31c6cf01622769",
-      "txt:13352bd434ab31c1",
       "txt:c72f54b8f8f8ed7f",
       "txt:896ed24ba098cb02",
       "txt:e9c1777e16b3a5b3",
@@ -402,7 +399,10 @@
       "txt:36527be9370cd9ab",
       "img:HbBaPw6bMAADJ-e",
       "txt:af4d5404e5a7f07c",
-      "txt:e86e76673b61bf93"
+      "txt:e86e76673b61bf93",
+      "txt:13baa8a0abc6642c",
+      "txt:bf180acd39b1a55d",
+      "txt:890f8ea3f5ee9efa"
     ],
     "trades": [
       {
@@ -1608,39 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10423",
-        "url": "https://t.me/AstronomerZero/10423",
-        "image": "",
-        "date": "2027-01-01T11:00:38+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je discute ici de la gestion de mes trades et de la structure de mes prises de profits selon la taille des mouvements de marché.\n\nJ'explique en détail mes choix tactiques pour adapter mes TP et optimiser mes sorties.",
-        "vu": 1798801299.9244242
-      },
-      {
-        "tweet_id": "2139008390768816198",
-        "url": "https://x.com/astronomer_zero/status/2139008390768816198",
-        "image": "https://pbs.twimg.com/media/Ha9HUQca0AA5Rhz?format=jpg&name=orig",
-        "date": "Fri Jan 01 14:38:35 +0000 2027",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "analyse",
-        "resume": "Je suis en plein milieu de mon 'Big Move 4', le short que j'avais anticipé pour clôturer cette séquence. Le marché réagit exactement comme je l'espérais après le SFP.\n\nJe reste focalisé sur mon objectif final à 40k. Le plan se déroule parfaitement selon ma thèse initiale.",
-        "vu": 1798814759.4704258
-      },
-      {
-        "tweet_id": "2139022824941764883",
-        "url": "https://x.com/astronomer_zero/status/2139022824941764883",
-        "image": "https://pbs.twimg.com/media/Ha9VWu6aAAEiu85?format=jpg&name=orig",
-        "date": "Fri Jan 01 15:35:57 +0000 2027",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Le trading n'est ni simpliste ni excessivement compliqué, il y a un juste milieu à trouver. Trop d'outils mènent à la paralysie, il faut se limiter à une poignée d'indicateurs maîtrisés à la perfection.\n\nUn bon plan donne la direction, tandis que les outils annexes affinent l'exécution pour obtenir des entrées chirurgicales.",
-        "vu": 1798817798.0965922
-      },
-      {
         "tweet_id": "tg-10428",
         "url": "https://t.me/AstronomerZero/10428",
         "image": "",
@@ -2046,6 +2013,39 @@
         "statut": "analyse",
         "resume": "Je prends mes profits sur mes positions en cours comme prevu.\n\nC'est le moment de securiser du gain.",
         "vu": 1798890369.9546533
+      },
+      {
+        "tweet_id": "tg-10484",
+        "url": "https://t.me/AstronomerZero/10484",
+        "image": "",
+        "date": "2027-01-02T11:45:57+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "J'observe la vive réaction du marché sur le niveau clé.\n\nCeux qui n'ont pas pris leurs profits doivent déjà le regretter.",
+        "vu": 1798890453.4867513
+      },
+      {
+        "tweet_id": "tg-10485",
+        "url": "https://t.me/AstronomerZero/10485",
+        "image": "",
+        "date": "2027-01-02T11:46:15+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "La liquidité finit toujours par être balayée sur le marché, c'est une constante incontournable.\n\nJe reste observateur des mouvements de prix en attendant de voir comment les excès sont purgés.",
+        "vu": 1798890460.965636
+      },
+      {
+        "tweet_id": "tg-10487",
+        "url": "https://t.me/AstronomerZero/10487",
+        "image": "",
+        "date": "2027-01-02T11:46:46+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je savoure ce mouvement de marché en tendance et la vitesse à laquelle tout se met en place. C'est un plaisir de vous faire vivre cette évolution.\n\nRestez concentrés pour la suite.",
+        "vu": 1798890474.4871309
       }
     ]
   },
