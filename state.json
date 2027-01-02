@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10365",
-      "tg-10366",
-      "tg-10367",
       "tg-10368",
       "tg-10369",
       "tg-10370",
@@ -200,11 +197,12 @@
       "tg-10476",
       "tg-10477",
       "tg-10479",
-      "2139309064236790000"
+      "2139309064236790000",
+      "tg-10480",
+      "tg-10482",
+      "tg-10483"
     ],
     "empreintes": [
-      "txt:4e95703f9aa349a7",
-      "txt:97c35e46df9e810f",
       "img:Ha04cxzaIAAoDpS",
       "txt:5f31c6cf01622769",
       "txt:13352bd434ab31c1",
@@ -402,7 +400,9 @@
       "txt:7eb337f1c0f758d3",
       "txt:f1af2b4445101d1c",
       "txt:36527be9370cd9ab",
-      "img:HbBaPw6bMAADJ-e"
+      "img:HbBaPw6bMAADJ-e",
+      "txt:af4d5404e5a7f07c",
+      "txt:e86e76673b61bf93"
     ],
     "trades": [
       {
@@ -1608,39 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10420",
-        "url": "https://t.me/AstronomerZero/10420",
-        "image": "",
-        "date": "2027-01-01T10:59:16+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prends des partiels en cours de route, ce qui fait que le ratio risque-rendement final a l'air plus petit que sur l'outil de position d'origine.\n\nJe représente ainsi le vrai ratio que je ramène à la maison.",
-        "vu": 1798801254.27013
-      },
-      {
-        "tweet_id": "tg-10421",
-        "url": "https://t.me/AstronomerZero/10421",
-        "image": "",
-        "date": "2027-01-01T10:59:51+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je partage ma gestion du risque et ma vision du sizing, qui dependent de mon levier global et non d'une taille de stop fixe.\n\nJe prefere baser mes entrees sur ma conviction du moment plutot que sur la largeur des niveaux d'invalidation.",
-        "vu": 1798801285.125699
-      },
-      {
-        "tweet_id": "tg-10422",
-        "url": "https://t.me/AstronomerZero/10422",
-        "image": "",
-        "date": "2027-01-01T11:00:08+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je commente un récapitulatif de trading qui regroupe des profils de trades très variés.",
-        "vu": 1798801292.543571
-      },
-      {
         "tweet_id": "tg-10423",
         "url": "https://t.me/AstronomerZero/10423",
         "image": "",
@@ -2046,6 +2013,39 @@
         "statut": "analyse",
         "resume": "J'ajoute un septième trade gagnant à la liste après l'atteinte de mon premier objectif au niveau de la Macro range POC.\n\nLe prix réagit bien sur ce niveau de confluence avec le carnet d'ordres.\n\nJe reste positionné pour chercher les objectifs suivants tout en gérant cette première réaction.",
         "vu": 1798886754.8243248
+      },
+      {
+        "tweet_id": "tg-10480",
+        "url": "https://t.me/AstronomerZero/10480",
+        "image": "",
+        "date": "2027-01-02T11:44:33+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Le niveau des 46/47k vient d'etre atteint et je valide mon premier TP. C'est le septieme objectif que j'ajoute a mon chart sur ce mouvement.\n\nJe fais le point sur la progression de mes trades en cours.",
+        "vu": 1798890354.8429265
+      },
+      {
+        "tweet_id": "tg-10482",
+        "url": "https://t.me/AstronomerZero/10482",
+        "image": "",
+        "date": "2027-01-02T11:44:43+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je rappelle que mon objectif de fond sur les 40k reste d'actualite pour la suite.\n\nIl faut savoir couper et prendre ses profits en route sans oublier de celebrer les TP.",
+        "vu": 1798890362.4733076
+      },
+      {
+        "tweet_id": "tg-10483",
+        "url": "https://t.me/AstronomerZero/10483",
+        "image": "",
+        "date": "2027-01-02T11:44:51+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prends mes profits sur mes positions en cours comme prevu.\n\nC'est le moment de securiser du gain.",
+        "vu": 1798890369.9546533
       }
     ]
   },
