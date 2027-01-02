@@ -1,10 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10348",
-      "tg-10349",
-      "2138428347155886124",
-      "tg-10351",
       "tg-10352",
       "tg-10353",
       "tg-10355",
@@ -200,13 +196,13 @@
       "tg-10459",
       "tg-10460",
       "tg-10461",
-      "tg-10462"
+      "tg-10462",
+      "tg-10463",
+      "tg-10464",
+      "tg-10465",
+      "tg-10466"
     ],
     "empreintes": [
-      "img:HawxUEKa0AAYq7h",
-      "img:HaxARVMasAENqNE",
-      "img:HaxLD0ibEAAGdio",
-      "txt:2e78b6b7aa1b8a29",
       "txt:9ef2e9414c01c2b5",
       "txt:50011c3b018c9727",
       "img:Ha0gj4jbEAAJlF3",
@@ -402,7 +398,11 @@
       "txt:4455b9134f261082",
       "txt:848ce8ed41416ded",
       "txt:e6bb3deb990afb8d",
-      "txt:d3a122f960baa6a0"
+      "txt:d3a122f960baa6a0",
+      "txt:e31dbd9a04a76c3d",
+      "txt:8011e51a5767a780",
+      "txt:9cfa0bffebe6fb2c",
+      "txt:496d0654007eedeb"
     ],
     "trades": [
       {
@@ -1608,39 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10396",
-        "url": "https://t.me/AstronomerZero/10396",
-        "image": "",
-        "date": "2027-01-01T03:53:38+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je partage une mise a jour du graphique pour rappeler mes cibles et montrer comment mon canal fetiche a forme le top.\n\nC'est un point technique pour illustrer la structure du marche en cours.",
-        "vu": 1798775660.5179024
-      },
-      {
-        "tweet_id": "tg-10397",
-        "url": "https://t.me/AstronomerZero/10397",
-        "image": "",
-        "date": "2027-01-01T03:54:13+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "J'explique comment les elements techniques se sont alignes pour former le point d'entree.\n\nJe mets en avant la confluence entre le POI, la VAH macro et la deviation de liquidite.",
-        "vu": 1798775747.5997572
-      },
-      {
-        "tweet_id": "tg-10400",
-        "url": "https://t.me/AstronomerZero/10400",
-        "image": "",
-        "date": "2027-01-01T03:56:36+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je prends un moment pour souffler, taper les mêmes explications en boucle devient épuisant.\n\nJe reviens plus tard pour la suite.",
-        "vu": 1798775875.3150492
-      },
-      {
         "tweet_id": "tg-10401",
         "url": "https://t.me/AstronomerZero/10401",
         "image": "",
@@ -2046,12 +2013,45 @@
         "statut": "analyse",
         "resume": "Je reviens sur le short pris plus tot a 51k.\n\nLe trade se deroule bien puisque le prix est descendu a 46k, validant largement l'idee de depart.",
         "vu": 1798880753.3643782
+      },
+      {
+        "tweet_id": "tg-10463",
+        "url": "https://t.me/AstronomerZero/10463",
+        "image": "",
+        "date": "2027-01-02T09:05:07+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je tiens à maintenir un historique parfaitement propre, en direct et transparent pour tous mes trades.\n\nC'est une exigence personnelle qui m'importe énormément.",
+        "vu": 1798880844.0279276
+      },
+      {
+        "tweet_id": "tg-10464",
+        "url": "https://t.me/AstronomerZero/10464",
+        "image": "",
+        "date": "2027-01-02T09:05:46+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je rappelle que la seule façon de prouver ses compétences de trader est par les résultats, et mes comptes parlent d'eux-mêmes.\n\nJe n'ai pas besoin de chercher à prouver quoi que ce soit aux autres, les performances parlent.",
+        "vu": 1798880851.6738489
+      },
+      {
+        "tweet_id": "tg-10465",
+        "url": "https://t.me/AstronomerZero/10465",
+        "image": "",
+        "date": "2027-01-02T09:06:17+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je pousse un coup de gueule contre ceux qui affichent des captures de leurs trades en faisant croire que c'est simple, sans jamais prouver une quelconque régularité.\n\nMontrer ses victoires ne vaut rien s'il n'y a pas de constance derrière.",
+        "vu": 1798880859.1132812
       }
     ]
   },
   "_horodatages": {
     "apify": 1797512804.0419562,
-    "x_429": 1798880190.3344266
+    "x_429": 1798880840.9458559
   },
   "_compteurs": {
     "astronomer_zero@fxtwitter": 21991,
