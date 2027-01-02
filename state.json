@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10338",
-      "tg-10339",
       "tg-10340",
       "tg-10341",
       "tg-10342",
@@ -200,10 +198,11 @@
       "tg-10450",
       "tg-10451",
       "tg-10452",
-      "tg-10453"
+      "tg-10453",
+      "tg-10454",
+      "tg-10455"
     ],
     "empreintes": [
-      "txt:ab7cbb22f5d17309",
       "txt:a76ee6f741b59ded",
       "img:HasKUVvasAAsl1E",
       "txt:895d15e942dddcff",
@@ -402,7 +401,8 @@
       "txt:7004bfa5f6371532",
       "txt:522bc7f6e5f3fbcd",
       "txt:934916c853568bcf",
-      "txt:f5167ef08a0e6b6c"
+      "txt:f5167ef08a0e6b6c",
+      "txt:6912f06e6f4735f6"
     ],
     "trades": [
       {
@@ -1608,28 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10389",
-        "url": "https://t.me/AstronomerZero/10389",
-        "image": "",
-        "date": "2026-12-31T19:58:12+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je commente le bon déroulement de mon trade en cours et la souplesse que cela m'offre pour la suite de la gestion.\n\nAucune nouvelle position n'est ouverte ici.",
-        "vu": 1798747197.109983
-      },
-      {
-        "tweet_id": "tg-10390",
-        "url": "https://t.me/AstronomerZero/10390",
-        "image": "",
-        "date": "2026-12-31T19:58:18+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "J'enchaine une septimaine série de trades gagnants d'affilée.\n\nLa dynamique du marché reste excellente pour mes positions.",
-        "vu": 1798747206.947563
-      },
-      {
         "tweet_id": "tg-10391",
         "url": "https://t.me/AstronomerZero/10391",
         "image": "",
@@ -2046,6 +2024,28 @@
         "statut": "analyse",
         "resume": "J'évoque un scénario majeur sur le marché avec ce niveau des 40k qui pourrait transformer la situation en un gros trade gagnant. \n\nIl s'agit d'une simple projection de prix sans position ouverte pour l'instant.",
         "vu": 1798847197.0678833
+      },
+      {
+        "tweet_id": "tg-10454",
+        "url": "https://t.me/AstronomerZero/10454",
+        "image": "https://cdn4.telesco.pe/file/EhkcoL_NzeQqBwpgZPci9Mob0ZrRRhscbyb8t3QQsRPc6UQevEYIIAezegQPYquA_EWhXWMBZp250xhXmFjS8hL8h1otJ-XEbvG5AxjmlGBhfN1DZdoIfzuNk4q5Zi3wvt6BlX6tJwfEO5gmn6b0vPSKZew1HocHkcXO3i4q2dHFHvlViO5CxfTzF3BKApdTvw3sV3GTUJcCu1IaL6VEeWLXkBEYqXLGkXpTQAWsmIsIm6LTUHDrTgJ6JoyPG4v9VEUGajWuuQ3O-DqF-2yt_KoAWc5aLsqZk9Bzlgob8rrKfwes4P9jpz-UX08-8rwKSVur9zeF0sDL8inX9et_fw.jpg",
+        "date": "2027-01-02T00:26:26+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je partage une analyse graphique de long terme avec mes projections de mouvements à venir.\n\nJe reste attentif aux zones clés pour anticiper les retournements de tendance.",
+        "vu": 1798849670.1830285
+      },
+      {
+        "tweet_id": "tg-10455",
+        "url": "https://t.me/AstronomerZero/10455",
+        "image": "",
+        "date": "2027-01-02T00:26:48+00:00",
+        "ticker": "BTC",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "J'analyse le graphique journalier qui approche rapidement d'une zone importante. Je surveille ce gros niveau de liquidité sous les 40k.",
+        "vu": 1798849678.5523956
       }
     ]
   },
