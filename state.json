@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1951715673694159247",
-      "1951996881279815895",
       "1952316884344304005",
       "1952742463069995426",
       "1953089404488303071",
@@ -200,11 +198,11 @@
       "tg-10522",
       "2139331072966209748",
       "2138570893203046588",
-      "2138582391124037810"
+      "2138582391124037810",
+      "tg-10523",
+      "tg-10524"
     ],
     "empreintes": [
-      "img:Glu0v0aa0AAvQ4m",
-      "img:GnWWTCnaoAAfb-B",
       "img:Gn0-NhVbYAMJqQ2",
       "img:GoJh2K9aUAAkxqQ",
       "img:Ha3O-sVaIAATHNU",
@@ -402,7 +400,9 @@
       "txt:efbaa36914e60e18",
       "img:HbBTx4JaUAAg3HE",
       "txt:2622f11c3787bd71",
-      "img:Ha3DB5Va0AAjua7"
+      "img:Ha3DB5Va0AAjua7",
+      "txt:da37aba60f196691",
+      "txt:047b722cc253718a"
     ],
     "trades": [
       {
@@ -1608,28 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10461",
-        "url": "https://t.me/AstronomerZero/10461",
-        "image": "",
-        "date": "2027-01-02T09:04:10+00:00",
-        "ticker": "",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je partage simplement mon historique sans forcer personne à suivre mes trades.\n\nAvec une série de sept wins d'affilée sans la moindre perte, les commentaires sceptiques me font bien rire.",
-        "vu": 1798880745.7434177
-      },
-      {
-        "tweet_id": "tg-10462",
-        "url": "https://t.me/AstronomerZero/10462",
-        "image": "",
-        "date": "2027-01-02T09:04:26+00:00",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "analyse",
-        "resume": "Je reviens sur le short pris plus tot a 51k.\n\nLe trade se deroule bien puisque le prix est descendu a 46k, validant largement l'idee de depart.",
-        "vu": 1798880753.3643782
-      },
-      {
         "tweet_id": "tg-10463",
         "url": "https://t.me/AstronomerZero/10463",
         "image": "",
@@ -2046,6 +2024,28 @@
         "statut": "analyse",
         "resume": "J'ouvre les portes de mon groupe de mentorat pour une toute derniere fois ce dimanche, suite aux nombreuses demandes que j'ai recues. C'est l'ultime opportunite de rejoindre le programme a vie avant de fermer definitivement les inscriptions.\n\nLe prix reste fixe a 422 USDT pour preserver les standards de qualite et l'engagement de la communaute. Ce cadre partage l'integralite de mes methodes d'entree, de gestion du risque et de suivi des liquidites.",
         "vu": 1798891325.700355
+      },
+      {
+        "tweet_id": "tg-10523",
+        "url": "https://t.me/AstronomerZero/10523",
+        "image": "",
+        "date": "2027-01-02T12:04:02+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je vous invite a me poser autant de questions que vous le souhaitez.",
+        "vu": 1798891474.8270738
+      },
+      {
+        "tweet_id": "tg-10524",
+        "url": "https://t.me/AstronomerZero/10524",
+        "image": "",
+        "date": "2027-01-02T12:04:07+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je communique sur la disponibilite de mes ouvertures, qui se sont vendues tres rapidement.",
+        "vu": 1798891482.3884392
       }
     ]
   },
