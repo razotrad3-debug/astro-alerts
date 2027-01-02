@@ -1,7 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "1906605081711296939",
       "1908757460212736280",
       "1910202783560843602",
       "2138593440200020042",
@@ -200,10 +199,10 @@
       "tg-10506",
       "tg-10507",
       "tg-10508",
-      "tg-10509"
+      "tg-10509",
+      "tg-10510"
     ],
     "empreintes": [
-      "img:Ha1tvU3bUAADuNH",
       "img:Ha2nDBmaQAEhtji",
       "txt:dbe0a68ee4603a17",
       "txt:6dcbd65ee7771ec9",
@@ -402,7 +401,8 @@
       "txt:2fed72a465f56aa9",
       "txt:b530d4a56dc8e220",
       "txt:908829eac8e40db5",
-      "txt:2d41e805ea860bbe"
+      "txt:2d41e805ea860bbe",
+      "txt:0735df8915987841"
     ],
     "trades": [
       {
@@ -1608,17 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10451",
-        "url": "https://t.me/AstronomerZero/10451",
-        "image": "",
-        "date": "2027-01-01T23:45:27+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Je sécurise mes gains en atteignant les 47k, même si je garde en tête mon objectif final plus bas à 40k.\n\nJe protège ainsi une partie de mon trade en cours.",
-        "vu": 1798847161.0197744
-      },
-      {
         "tweet_id": "tg-10452",
         "url": "https://t.me/AstronomerZero/10452",
         "image": "",
@@ -2046,6 +2035,17 @@
         "statut": "analyse",
         "resume": "Je poste une simple remarque sans lien avec un trade ou une position en cours.",
         "vu": 1798890983.1376998
+      },
+      {
+        "tweet_id": "tg-10510",
+        "url": "https://t.me/AstronomerZero/10510",
+        "image": "",
+        "date": "2027-01-02T11:56:38+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je célèbre le cap des 80 000 abonnés et je souhaite offrir une dernière chance à ceux qui ont manqué le lancement initial de me rejoindre avant d'atteindre les 100 000.",
+        "vu": 1798891050.717173
       }
     ]
   },
