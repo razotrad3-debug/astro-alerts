@@ -1,8 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10344",
-      "tg-10345",
       "tg-10346",
       "tg-10347",
       "tg-10348",
@@ -200,11 +198,11 @@
       "tg-10457",
       "2139219739927056892",
       "tg-10458",
-      "2139285402385285565"
+      "2139285402385285565",
+      "tg-10459",
+      "tg-10460"
     ],
     "empreintes": [
-      "img:Hau9gXVakAAF_iD",
-      "txt:e798f63148343547",
       "txt:fbaa5241bca49f03",
       "img:HawYEPaasAAN3eI",
       "img:HawxUEKa0AAYq7h",
@@ -402,7 +400,9 @@
       "txt:6912f06e6f4735f6",
       "img:HbAI9isbUAApu7M",
       "txt:1263eb124504138d",
-      "txt:2bc0a55bb85055f3"
+      "txt:2bc0a55bb85055f3",
+      "txt:4455b9134f261082",
+      "txt:848ce8ed41416ded"
     ],
     "trades": [
       {
@@ -1608,28 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "2138743949695295522",
-        "url": "https://x.com/astronomer_zero/status/2138743949695295522",
-        "image": "",
-        "date": "Thu Dec 31 21:07:48 +0000 2026",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "analyse",
-        "resume": "J'ai commence l'annee avec des shorts qui me permettent deja de capturer une belle baisse de 4%.\n\nFélicitations à ceux qui suivent et bonne annee a tous !",
-        "vu": 1798751773.4912086
-      },
-      {
-        "tweet_id": "2138790320846598524",
-        "url": "https://x.com/astronomer_zero/status/2138790320846598524",
-        "image": "",
-        "date": "Fri Jan 01 00:12:03 +0000 2027",
-        "ticker": "BTC",
-        "sens": "short",
-        "statut": "analyse",
-        "resume": "Je salue ceux qui ont devancé ce gros mouvement baissier depuis les 50k.\n\nLe timing respecte la saisonnalité avec des shorts en début de mois puis des longs avant ce pic.\n\nMon entrée live à 51k s'inscrit logiquement dans cette vision.",
-        "vu": 1798762561.850077
-      },
-      {
         "tweet_id": "tg-10393",
         "url": "https://t.me/AstronomerZero/10393",
         "image": "",
@@ -2046,6 +2024,28 @@
         "statut": "analyse",
         "resume": "Je prends le temps de partager ma vision pour les annees a venir et l'importance de maitriser les mouvements intermediaires du marche plutot que de se reposer uniquement sur de l'investissement passif.\n\nMa technique de liquidite en HTF porte ses fruits, et j'ai hate d'exploiter toutes les opportunites que cette approche va continuer de m'offrir.\n\nSavoir naviguer dans la finance est une competence essentielle pour eviter de devenir la liquidite des institutions.",
         "vu": 1798880483.1433904
+      },
+      {
+        "tweet_id": "tg-10459",
+        "url": "https://t.me/AstronomerZero/10459",
+        "image": "",
+        "date": "2027-01-02T09:02:59+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "On me traite parfois de market maker et on remet en cause mes motivations sur ces réseaux, comme si je cherchais à liquider qui que ce soit. \n\nCe genre de reproche n'a aucun sens, je partage simplement ma vision et mes trades en toute transparence.",
+        "vu": 1798880675.0187662
+      },
+      {
+        "tweet_id": "tg-10460",
+        "url": "https://t.me/AstronomerZero/10460",
+        "image": "",
+        "date": "2027-01-02T09:03:31+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Le marché fonctionne souvent de manière ironique. Quand les gens voient quelqu'un réussir, ils cherchent à le faire tomber. C'est exactement ce que font les market makers lorsqu'ils repèrent un bon trader : ils cherchent d'abord à chasser son stop.",
+        "vu": 1798880683.5438473
       }
     ]
   },
