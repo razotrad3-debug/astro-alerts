@@ -1,9 +1,6 @@
 {
   "astronomer_zero@fusion": {
     "ids": [
-      "tg-10384",
-      "tg-10386",
-      "1790757634133667981",
       "1856280432620515734",
       "1891084337778745686",
       "1891652214328082847",
@@ -200,12 +197,12 @@
       "tg-10499",
       "tg-10500",
       "tg-10501",
-      "tg-10502"
+      "tg-10502",
+      "tg-10503",
+      "tg-10504",
+      "tg-10505"
     ],
     "empreintes": [
-      "txt:8395b73170caa03e",
-      "txt:ab4335bcd40dffcb",
-      "txt:ce3ce21c7223c3d8",
       "txt:b4a5432af1059096",
       "img:Ha1Lx6KbwAAzDVz",
       "txt:37ee876a087f8cd3",
@@ -402,7 +399,10 @@
       "txt:8001582746e40a82",
       "txt:23bfdd4272b73fc5",
       "txt:642a0ec563c3c6ac",
-      "txt:3bd99fc1cc2c937d"
+      "txt:3bd99fc1cc2c937d",
+      "txt:2a7e9fbca1fe1f11",
+      "txt:f6e049a63ce939ef",
+      "txt:2fed72a465f56aa9"
     ],
     "trades": [
       {
@@ -1608,17 +1608,6 @@
     ],
     "analyses": [
       {
-        "tweet_id": "tg-10443",
-        "url": "https://t.me/AstronomerZero/10443",
-        "image": "",
-        "date": "2027-01-01T22:52:54+00:00",
-        "ticker": "BTC",
-        "sens": "",
-        "statut": "analyse",
-        "resume": "Le prix vient de toucher les 47.1k et je vise l'objectif des 47k.\n\nJe suis l'évolution du marché sans mentionner de nouvelle position.",
-        "vu": 1798844019.5324814
-      },
-      {
         "tweet_id": "tg-10444",
         "url": "https://t.me/AstronomerZero/10444",
         "image": "",
@@ -2046,6 +2035,17 @@
         "statut": "analyse",
         "resume": "Je parle rarement de mon groupe de mentorat privé que je garde secret et exclusif, mais c'est là que j'accompends en petit comité.\n\nAucun trade n'est mentionné dans ce message.",
         "vu": 1798890755.1742425
+      },
+      {
+        "tweet_id": "tg-10505",
+        "url": "https://t.me/AstronomerZero/10505",
+        "image": "",
+        "date": "2027-01-02T11:52:36+00:00",
+        "ticker": "",
+        "sens": "",
+        "statut": "analyse",
+        "resume": "Je prends un moment pour parler de ma plus grande fierté, le développement de mon cadre institutionnel et d'order flow au cours des derniers mois.\n\nCe travail représente une étape majeure dans mon approche des marchés.",
+        "vu": 1798890788.7860672
       }
     ]
   },
